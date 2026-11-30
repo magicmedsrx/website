@@ -28,8 +28,8 @@
       "label": "Xarelto",
       "detail": "15/20 mg (30 tabs)",
       "mfp2027": false,
-      "base30": 600.0,
-      "basis": "Deselected Jan 1, 2027 \u2014 est. ~$600 post-MFP retail (verify on Medicare.gov)"
+      "base30": 639.45,
+      "basis": "Deselected Jan 1, 2027 \u2014 live Medicare.gov 34239 retail ~$635\u2013$644 (CVS/Walgreens)"
     },
     {
       "key": "stiolto",
@@ -84,7 +84,7 @@
         1,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-146-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-146-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -123,9 +123,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T2)"
         },
         "stiolto": {
@@ -197,7 +197,7 @@
       "premium": 7.3,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-083-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-083-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -236,9 +236,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T2)"
         },
         "stiolto": {
@@ -310,7 +310,7 @@
       "premium": 9.3,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5715-032-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5715-032-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -393,7 +393,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-190-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-190-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -484,7 +484,7 @@
       "premium": 90.3,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-105-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-105-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -575,7 +575,7 @@
       "premium": 126.0,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5601-022-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5601-022-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -614,9 +614,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 23.0,
-          "estDollar": 138.0,
+          "estDollar": 147.07,
           "isEstimate": true,
-          "display": "~$138",
+          "display": "~$147",
           "ruleText": "23% (T3)"
         },
         "stiolto": {
@@ -681,7 +681,7 @@
         2,
         3
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-157-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-157-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -772,7 +772,7 @@
       "premium": 149.2,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-356-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-356-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -865,7 +865,7 @@
       "dedExemptTiers": [
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-001-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-001-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -904,9 +904,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 32.0,
-          "estDollar": 192.0,
+          "estDollar": 204.62,
           "isEstimate": true,
-          "display": "~$192",
+          "display": "~$205",
           "ruleText": "32% (T4)"
         },
         "stiolto": {
@@ -981,7 +981,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-383-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-383-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1087,7 +1087,7 @@
         2,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-002-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-002-0?plan_type=PLAN_TYPE_PDP&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1126,9 +1126,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 26.0,
-          "estDollar": 156.0,
+          "estDollar": 166.26,
           "isEstimate": true,
-          "display": "~$156",
+          "display": "~$166",
           "ruleText": "26% (T4)"
         },
         "stiolto": {
@@ -1205,7 +1205,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2406-009-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2406-009-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1314,7 +1314,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-710-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-710-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1353,9 +1353,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 17.0,
-          "estDollar": 102.0,
+          "estDollar": 108.71,
           "isEstimate": true,
-          "display": "~$102",
+          "display": "~$109",
           "ruleText": "17% (T3)"
         },
         "stiolto": {
@@ -1434,7 +1434,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-272-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-272-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1473,9 +1473,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 17.0,
-          "estDollar": 102.0,
+          "estDollar": 108.71,
           "isEstimate": true,
-          "display": "~$102",
+          "display": "~$109",
           "ruleText": "17% (T3)"
         },
         "stiolto": {
@@ -1555,7 +1555,7 @@
         2,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-024-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-024-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1594,9 +1594,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 28.0,
-          "estDollar": 168.0,
+          "estDollar": 179.05,
           "isEstimate": true,
-          "display": "~$168",
+          "display": "~$179",
           "ruleText": "28% (T4)"
         },
         "stiolto": {
@@ -1675,7 +1675,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H9884-016-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H9884-016-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1714,9 +1714,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T3)"
         },
         "stiolto": {
@@ -1795,7 +1795,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H7617-126-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H7617-126-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1894,7 +1894,7 @@
         2,
         3
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5216-072-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5216-072-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -1989,7 +1989,7 @@
       "premium": 35.0,
       "deductible": 700.0,
       "dedExemptTiers": [],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-074-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-074-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2088,7 +2088,7 @@
         2,
         3
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-005-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-005-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2186,7 +2186,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R0759-001-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R0759-001-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2296,7 +2296,7 @@
         2,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-002-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-002-0?plan_type=PLAN_TYPE_MAPD&fips=12081&zip=34209&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2335,9 +2335,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 26.0,
-          "estDollar": 156.0,
+          "estDollar": 166.26,
           "isEstimate": true,
-          "display": "~$156",
+          "display": "~$166",
           "ruleText": "26% (T4)"
         },
         "stiolto": {
@@ -2415,7 +2415,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-059-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-059-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2524,7 +2524,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-028-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-028-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2633,7 +2633,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-034-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-034-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2745,7 +2745,7 @@
         4,
         5
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-025-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-025-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2784,9 +2784,9 @@
           "dedApplies": false,
           "costType": "coins",
           "pct": 20.0,
-          "estDollar": 120.0,
+          "estDollar": 127.89,
           "isEstimate": true,
-          "display": "~$120",
+          "display": "~$128",
           "ruleText": "20% (T3)"
         },
         "stiolto": {
@@ -2865,7 +2865,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-028-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-028-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -2904,9 +2904,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 17.0,
-          "estDollar": 102.0,
+          "estDollar": 108.71,
           "isEstimate": true,
-          "display": "~$102",
+          "display": "~$109",
           "ruleText": "17% (T3)"
         },
         "stiolto": {
@@ -2986,7 +2986,7 @@
         2,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-019-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-019-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3025,9 +3025,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 26.0,
-          "estDollar": 156.0,
+          "estDollar": 166.26,
           "isEstimate": true,
-          "display": "~$156",
+          "display": "~$166",
           "ruleText": "26% (T4)"
         },
         "stiolto": {
@@ -3107,7 +3107,7 @@
         2,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-045-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-045-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3146,9 +3146,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 27.0,
-          "estDollar": 162.0,
+          "estDollar": 172.65,
           "isEstimate": true,
-          "display": "~$162",
+          "display": "~$173",
           "ruleText": "27% (T4)"
         },
         "stiolto": {
@@ -3227,7 +3227,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-025-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-025-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3266,9 +3266,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T3)"
         },
         "stiolto": {
@@ -3347,7 +3347,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-061-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-061-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3386,9 +3386,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T3)"
         },
         "stiolto": {
@@ -3456,7 +3456,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-032-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-032-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3495,9 +3495,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 21.0,
-          "estDollar": 126.0,
+          "estDollar": 134.28,
           "isEstimate": true,
-          "display": "~$126",
+          "display": "~$134",
           "ruleText": "21% (T3)"
         },
         "stiolto": {
@@ -3576,7 +3576,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-109-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-109-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3615,9 +3615,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T3)"
         },
         "stiolto": {
@@ -3687,7 +3687,7 @@
         3,
         4
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-060-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-060-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3785,7 +3785,7 @@
         3,
         4
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-091-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-091-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3884,7 +3884,7 @@
         3,
         4
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-103-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-103-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -3981,7 +3981,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5410-059-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5410-059-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4071,7 +4071,7 @@
         4,
         5
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-265-2?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-265-2?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4172,7 +4172,7 @@
         4,
         5
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-074-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-074-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4272,7 +4272,7 @@
         3,
         4
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5594-019-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5594-019-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4371,7 +4371,7 @@
         4,
         5
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2962-047-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2962-047-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4477,7 +4477,7 @@
         1,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-198-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-198-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4516,9 +4516,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 24.0,
-          "estDollar": 144.0,
+          "estDollar": 153.47,
           "isEstimate": true,
-          "display": "~$144",
+          "display": "~$153",
           "ruleText": "24% (T2)"
         },
         "stiolto": {
@@ -4597,7 +4597,7 @@
         1,
         6
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-199-0?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-199-0?plan_type=PLAN_TYPE_MAPD&fips=12115&zip=34239&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4636,9 +4636,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T2)"
         },
         "stiolto": {
@@ -4717,7 +4717,7 @@
         1,
         2
       ],
-      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-044-3?year=2027&lang=en",
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-044-3?plan_type=PLAN_TYPE_MAPD&fips=12081&zip=34209&lang=en&year=2027&page=1",
       "drugs": {
         "eliquis": {
           "covered": true,
@@ -4756,9 +4756,9 @@
           "dedApplies": true,
           "costType": "coins",
           "pct": 25.0,
-          "estDollar": 150.0,
+          "estDollar": 159.86,
           "isEstimate": true,
-          "display": "~$150",
+          "display": "~$160",
           "ruleText": "25% (T3)"
         },
         "stiolto": {

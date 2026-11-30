@@ -385,35 +385,39 @@ nav#navContainer {
 	border: 1.5px solid var(--border);
 	box-shadow: var(--shadow-sm);
 	overflow: hidden;
+	perspective: 900px;
 }
 
-.hero-logo-fg {
+.hero-logo-static {
 	position: relative;
-	z-index: 2;
+	z-index: 1;
 	display: block;
 	width: 100%;
 	height: auto;
 }
 
-.hero-logo-burst {
+.hero-logo-wand {
 	position: absolute;
-	z-index: 1;
-	left: calc(0.9rem + (100% - 1.8rem) * 0.156);
-	top: calc(0.85rem + (100% - 1.7rem) * 0.0088);
-	width: calc((100% - 1.8rem) * 0.388);
+	z-index: 2;
+	left: calc(0.9rem + (100% - 1.8rem) * 0.14);
+	top: 0.85rem;
+	width: calc((100% - 1.8rem) * 0.416);
 	height: auto;
 	transform-origin: center center;
-	animation: magicWandSpin 22s linear infinite;
+	transform-style: preserve-3d;
+	backface-visibility: visible;
+	animation: magicWandBottleSpin 8s linear infinite;
 	pointer-events: none;
+	will-change: transform;
 }
 
-@keyframes magicWandSpin {
-	from { transform: rotate(0deg); }
-	to { transform: rotate(360deg); }
+@keyframes magicWandBottleSpin {
+	from { transform: rotateY(0deg); }
+	to { transform: rotateY(360deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.hero-logo-burst {
+	.hero-logo-wand {
 		animation: none;
 	}
 }

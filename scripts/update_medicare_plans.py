@@ -29,7 +29,7 @@ TARGET_RXCUI = {
 DRUG_META = [
     {"key": "eliquis", "label": "Eliquis", "detail": "5 mg (60 tabs)", "mfp2027": True, "base30": 255.43, "basis": "2027 CMS MFP ($255.43 / 60 tabs)"},
     {"key": "jardiance", "label": "Jardiance", "detail": "10/25 mg (30 tabs)", "mfp2027": True, "base30": 209.33, "basis": "2027 CMS MFP ($209.33 / 30 tabs)"},
-    {"key": "xarelto", "label": "Xarelto", "detail": "15/20 mg (30 tabs)", "mfp2027": False, "base30": 600.00, "basis": "Deselected Jan 1, 2027 — est. ~$600 post-MFP retail (verify on Medicare.gov)"},
+    {"key": "xarelto", "label": "Xarelto", "detail": "15/20 mg (30 tabs)", "mfp2027": False, "base30": 639.45, "basis": "Deselected Jan 1, 2027 — live Medicare.gov 34239 retail ~$635–$644 (CVS/Walgreens)"},
     {"key": "stiolto", "label": "Stiolto Respimat", "detail": "1 inhaler", "mfp2027": False, "base30": 465.74, "basis": "CMS Q3 2026 median negotiated 30-day price (~$466)"},
     {"key": "bevespi", "label": "Bevespi Aerosphere", "detail": "1 inhaler", "mfp2027": False, "base30": 435.91, "basis": "CMS Q3 2026 median negotiated 30-day price (~$436)"},
     {"key": "breztri", "label": "Breztri Aerosphere", "detail": "1 inhaler", "mfp2027": False, "base30": 657.93, "basis": "CMS Q3 2026 median negotiated 30-day price (~$658)"},
@@ -57,8 +57,14 @@ def detect_plan_subtype(name, cid):
         return "HMO"
     return "MA-PD"
 
-def medicare_gov_url(cid, pid, seg):
-    return f"https://www.medicare.gov/plan-compare/#/plan-details/2027-{cid}-{pid}-{int(seg)}?year=2027&lang=en"
+def medicare_gov_url(cid, pid, seg, is_ma=False, counties=None):
+    ptype = "PLAN_TYPE_MAPD" if is_ma else "PLAN_TYPE_PDP"
+    # Default to Sarasota County (FIPS 12115, ZIP 34239); use Manatee (FIPS 12081, ZIP 34209) if Manatee-only
+    if counties and "34239" not in counties and "34209" in counties:
+        fips, zcode = "12081", "34209"
+    else:
+        fips, zcode = "12115", "34239"
+    return f"https://www.medicare.gov/plan-compare/#/plan-details/2027-{cid}-{pid}-{int(seg)}?plan_type={ptype}&fips={fips}&zip={zcode}&lang=en&year=2027&page=1"
 
 def main():
     plan_file = glob.glob(os.path.join(CMS_DIR, "plan information*"))[0]
@@ -193,7 +199,7 @@ def main():
             "premium": round(float(p["PREMIUM"] or 0), 2),
             "deductible": round(float(p["DEDUCTIBLE"] or 0), 2),
             "dedExemptTiers": exempt,
-            "medicareUrl": medicare_gov_url(cid, pid, seg),
+            "medicareUrl": medicare_gov_url(cid, pid, seg, is_ma=is_ma, counties=p.get("counties")),
             "drugs": drugs_out,
         }
         if is_ma:
