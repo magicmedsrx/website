@@ -1365,6 +1365,33 @@ footer#footerContainer {
 .mc-edu-wide {
 	grid-column: 1 / -1;
 }
+.mc-eh-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.1rem;
+	margin-top: 0.4rem;
+}
+.mc-eh-cols {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.75rem;
+}
+.mc-eh-subhead {
+	margin: 0 0 0.5rem;
+	font-size: 0.96rem;
+	color: var(--teal-darker);
+}
+.mc-eh-table th,
+.mc-eh-table td {
+	padding: 0.5rem 0.65rem;
+	font-size: 0.88rem;
+}
+@media (max-width: 920px) {
+	.mc-eh-grid,
+	.mc-eh-cols {
+		grid-template-columns: 1fr;
+	}
+}
 .mc-steps-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));

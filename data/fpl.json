@@ -20,5 +20,18 @@
   "notes": {
     "138": "Federal Medicaid expansion threshold",
     "150": "Medicare Part D Extra Help (LIS) threshold"
+  },
+  "extraHelp": {
+    "benefitYear": 2027,
+    "resourceLimitIndividual": 18710,
+    "resourceLimitCouple": 37340,
+    "resourceLimitIndividualNoBurial": 17210,
+    "resourceLimitCoupleNoBurial": 34340,
+    "premium": 0,
+    "deductible": 0,
+    "genericCopayMax": 5.80,
+    "brandCopayMax": 14.40,
+    "oopCap": 2400,
+    "cmsMemoDate": "2026-11-05"
   }
 }

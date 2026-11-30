@@ -274,6 +274,35 @@
 		}
 	}
 
+	function populateExtraHelp(fpl) {
+		if (!fpl) return;
+		const fmtInt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+		const fmtDec = (n) => "$" + Number(n).toFixed(2);
+		const inc1 = Math.round(fpl.baseHousehold1 * 1.5);
+		const inc2 = Math.round((fpl.baseHousehold1 + fpl.perAdditionalPerson) * 1.5);
+		const setText = (id, html) => {
+			const el = document.getElementById(id);
+			if (el) el.innerHTML = html;
+		};
+		setText("ehFplYear", esc(fpl.year));
+		setText("ehInc1", `<strong>${fmtInt(inc1)}</strong>`);
+		setText("ehInc2", `<strong>${fmtInt(inc2)}</strong>`);
+
+		const eh = fpl.extraHelp;
+		if (eh) {
+			setText("ehResYear", esc(eh.benefitYear));
+			setText("ehResYear2", esc(eh.benefitYear));
+			setText("ehCostYear", esc(eh.benefitYear));
+			setText("ehRes1", `<strong>${fmtInt(eh.resourceLimitIndividual)}</strong>`);
+			setText("ehRes2", `<strong>${fmtInt(eh.resourceLimitCouple)}</strong>`);
+			setText("ehPrem", `<strong>${fmtInt(eh.premium)}</strong>`);
+			setText("ehDed", `<strong>${fmtInt(eh.deductible)}</strong>`);
+			setText("ehGen", `<strong>Up to ${fmtDec(eh.genericCopayMax)}</strong>`);
+			setText("ehBrand", `<strong>Up to ${fmtDec(eh.brandCopayMax)}</strong>`);
+			setText("ehCap", fmtInt(eh.oopCap));
+		}
+	}
+
 	async function init() {
 		const container = document.getElementById("medicareAppBody");
 		const lepInput = document.getElementById("lepMonthsInput");
@@ -283,9 +312,15 @@
 		}
 		if (!container) return;
 		try {
-			const res = await fetch("./data/medicare_2027.json?v=1.0.0");
+			const [res, fplRes] = await Promise.all([
+				fetch("./data/medicare_2027.json?v=1.0.0"),
+				fetch("./data/fpl.json?v=1.0.0")
+			]);
 			if (!res.ok) throw new Error("Failed to load 2027 Medicare plan data");
 			STATE.data = await res.json();
+			if (fplRes.ok) {
+				populateExtraHelp(await fplRes.json());
+			}
 
 			const pdpCountEl = document.getElementById("pdpCount");
 			const maCountEl = document.getElementById("maCount");

@@ -105,20 +105,106 @@
 				</div>
 
 				<div class="mc-edu-grid">
-					<!-- 1. Medicare Extra Help (LIS) -->
-					<article class="card mc-edu-card">
-						<span class="tag">Low-Income Subsidy (LIS)</span>
-						<h3>Medicare Extra Help</h3>
+					<!-- 1. Medicare Extra Help (LIS) — Live Data-Driven Guide (replaces static PDF) -->
+					<article class="card mc-edu-card mc-edu-wide" id="extraHelpGuideCard">
+						<span class="tag">Low-Income Subsidy (LIS) · Auto-Updated from HHS FPL &amp; CMS Data</span>
+						<h3>Medicare Extra Help (Low-Income Subsidy)</h3>
 						<p>
-							Federal program that helps people with limited income and resources pay Part D monthly premiums, annual deductibles, and prescription copays — and <strong>automatically eliminates any Part D Late Enrollment Penalty</strong>.
+							A federal Medicare program that makes prescription medications more affordable for beneficiaries with limited income and resources. It works with your current Medicare Part D (PDP) or Medicare Advantage (MA-PD) plan — and if you are not yet enrolled in a drug plan, Medicare will <strong>automatically enroll you in a Part D plan</strong> upon approval. Qualifying also <strong>automatically eliminates any Part D Late Enrollment Penalty</strong>.
 						</p>
-						<ul class="mc-edu-list">
-							<li><strong>PAP note:</strong> Patients age ≥65 with income &lt;150% FPL typically need an Extra Help denial letter to qualify for BMSPAF (Eliquis) or J&amp;J (Xarelto) PAPs.</li>
-							<li>Apply online through Social Security or review our step-by-step guide below.</li>
-						</ul>
-						<div class="cta-row" style="margin-top:auto;padding-top:0.85rem;">
-							<a class="btn btn-primary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/Extrahelp03.03.26.pdf&amp;title=Medicare+Extra+Help+Guide" target="_blank" rel="noopener">Extra Help Guide (PDF)</a>
-							<a class="btn btn-secondary btn-sm" href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">Apply at SSA.gov ↗</a>
+
+						<div class="mc-eh-grid">
+							<div>
+								<h4 class="mc-eh-subhead">Who Qualifies? (150% FPL Income &amp; <span id="ehResYear">2027</span> Resources)</h4>
+								<div class="table-wrap" style="margin-bottom:0.75rem;">
+									<table class="data-table mc-eh-table">
+										<thead>
+											<tr>
+												<th>Household</th>
+												<th>Annual Income Limit (<span id="ehFplYear">2026</span> FPL)*</th>
+												<th><span id="ehResYear2">2027</span> Resource Limit†</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td><strong>1 Person (Individual)</strong></td>
+												<td id="ehInc1"><strong>$23,940</strong></td>
+												<td id="ehRes1"><strong>$18,710</strong></td>
+											</tr>
+											<tr>
+												<td><strong>2 People (Married Couple)</strong></td>
+												<td id="ehInc2"><strong>$32,460</strong></td>
+												<td id="ehRes2"><strong>$37,340</strong></td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+								<small class="muted" style="display:block;line-height:1.45;">
+									*Income limits equal 150% of HHS Federal Poverty Guidelines (updates automatically each January when new FPL guidelines are published). †2027 CMS resource limits (eff. Jan 1, 2027) include a $1,500/person burial allowance ($17,210 individual / $34,340 couple without burial allowance).
+								</small>
+
+								<div class="mc-eh-cols" style="margin-top:0.85rem;">
+									<div class="mc-step-box">
+										<strong>Counts as Resources</strong>
+										<ul class="mc-edu-list" style="margin-bottom:0;">
+											<li>Checking, savings, and retirement accounts</li>
+											<li>Stocks, bonds, and investment accounts</li>
+										</ul>
+									</div>
+									<div class="mc-step-box">
+										<strong>Does NOT Count as Resources</strong>
+										<ul class="mc-edu-list" style="margin-bottom:0;">
+											<li>Your primary home &amp; one car</li>
+											<li>Burial plot or up to $1,500 in burial expenses</li>
+											<li>Furniture &amp; personal household items</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<div>
+								<h4 class="mc-eh-subhead">What Medications Cost With Extra Help (<span id="ehCostYear">2027</span>)</h4>
+								<div class="table-wrap" style="margin-bottom:0.85rem;">
+									<table class="data-table mc-eh-table">
+										<tbody>
+											<tr>
+												<td><strong>Monthly Plan Premium</strong></td>
+												<td id="ehPrem"><strong>$0</strong></td>
+											</tr>
+											<tr>
+												<td><strong>Annual Drug Deductible</strong></td>
+												<td id="ehDed"><strong>$0</strong></td>
+											</tr>
+											<tr>
+												<td><strong>Generic Drugs (max/month)</strong></td>
+												<td id="ehGen"><strong>Up to $5.80</strong></td>
+											</tr>
+											<tr>
+												<td><strong>Brand-Name Drugs (max/month)</strong></td>
+												<td id="ehBrand"><strong>Up to $14.40</strong></td>
+											</tr>
+											<tr>
+												<td><strong>After <span id="ehCap">$2,400</span> Total Drug Costs</strong></td>
+												<td><strong>$0</strong> for covered drugs</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+
+								<div class="mc-step-box">
+									<strong>How to Apply (Free &amp; Fast)</strong>
+									<ul class="mc-edu-list" style="margin-bottom:0;">
+										<li><strong>FREE to apply online</strong> via Social Security (<a href="https://secure.ssa.gov/i1020/start" target="_blank" rel="noopener">secure.ssa.gov/i1020/start ↗</a>) — short series of questions on monthly Social Security income, bank balances, monthly expenses, real estate, and dependents.</li>
+										<li><strong>No documents needed to submit:</strong> SSA will contact you directly only if additional verification is needed.</li>
+										<li><strong>PAP clinical note:</strong> Patients age ≥65 with income &lt;150% FPL generally need an Extra Help denial letter to qualify for BMSPAF (Eliquis) or J&amp;J (Xarelto) PAPs.</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+
+						<div class="cta-row" style="margin-top:0.95rem;">
+							<a class="btn btn-primary btn-sm" href="https://secure.ssa.gov/i1020/start" target="_blank" rel="noopener">Apply Online for Extra Help (SSA.gov) ↗</a>
+							<a class="btn btn-secondary btn-sm" href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">Official Medicare.gov Extra Help Info ↗</a>
 						</div>
 					</article>
 
