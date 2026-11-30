@@ -1,47 +1,142 @@
 <!DOCTYPE html>
-<html lang="en" class="blackBackground">
+<html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Institution access to magic." />
+		<meta name="description" content="Institutional access to the MAGIC Meds Rx Patient Assistance Program directory." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.7.1" />
-		<title>INSTITUTIONAL ACCESS</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>Institutional Access — MAGIC Meds Rx</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<div id="userInput">
-			<form class="center">
-				<h1>Institution login</h1>
-				<input class="center" type="text" id="username" name="username" placeholder="Username" />
-				<input
-					class="center"
-					type="password"
-					id="password"
-					name="password"
-					placeholder="Password"
+		<!-- Institutional Login Gate (preserves existing staff credentials in js/secrets.js) -->
+		<div id="userInput" class="page-wrap">
+			<div class="login-shell">
+				<img
+					src="./img/logo.jpg.webp"
+					alt="MAGIC Meds Rx Logo"
 				/>
-				<input
-					class="center"
-					type="submit"
-					name="submit"
-					value="Login"
-					onclick="validateCredentials();return false;"
-				/>
-			</form>
+				<h1>Institutional Access</h1>
+				<p>Sign in with your organization credentials to browse the full searchable PAP directory, $35 inhaler cards, free trial cards, and FPL eligibility calculator.</p>
+				<div id="loginError" class="login-error"></div>
+				<form onsubmit="validateCredentials(); return false;">
+					<input
+						class="login-field"
+						type="text"
+						id="username"
+						name="username"
+						placeholder="Username"
+						autocomplete="username"
+						required
+					/>
+					<input
+						class="login-field"
+						type="password"
+						id="password"
+						name="password"
+						placeholder="Password"
+						autocomplete="current-password"
+						required
+					/>
+					<button class="btn btn-primary" style="width:100%;" type="submit">Sign In</button>
+				</form>
+			</div>
 		</div>
 
-		<div id="iframeContainer"></div>
+		<!-- Authenticated Interactive Directory -->
+		<main id="institutionApp" class="page-wrap wide" style="display:none;">
+			<div class="inst-header">
+				<div>
+					<h1>M.A.G.I.C. Institutional PAP Directory</h1>
+					<p id="instStats">Loading medication assistance catalog…</p>
+				</div>
+				<div class="inst-header-actions">
+					<a
+						class="btn btn-light btn-sm"
+						href="https://youtu.be/fY1GZmP2tQY"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						▶ Training Video
+					</a>
+					<a
+						class="btn btn-light btn-sm"
+						id="archivePdfLink"
+						href="./pdf/institution/MAGICFULL08.20.26.pdf"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Archive PDF ↗
+					</a>
+				</div>
+			</div>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.1"></script>
+			<div class="inst-toolbar">
+				<div class="inst-tabs" role="tablist">
+					<button class="inst-tab active" data-tab="meds" type="button">
+						All PAP Medications (<span id="tabCountMeds">…</span>)
+					</button>
+					<button class="inst-tab" data-tab="manufacturers" type="button">
+						By Manufacturer (<span id="tabCountMfrs">…</span>)
+					</button>
+					<button class="inst-tab" data-tab="inhalers" type="button">
+						$35 Inhalers (<span id="tabCountInhalers">…</span>)
+					</button>
+					<button class="inst-tab" data-tab="cards" type="button">
+						Free Trial &amp; Copay Cards
+					</button>
+					<button class="inst-tab" data-tab="fpl" type="button">
+						FPL Calculator &amp; Other Resources
+					</button>
+				</div>
+
+				<div class="search-controls">
+					<input
+						type="search"
+						id="magicSearch"
+						class="search-input"
+						placeholder="Filter all medications, generics, manufacturers, or classes (e.g. Eliquis, Xarelto, Jardiance, Trelegy)…"
+						aria-label="Filter medications"
+					/>
+					<div id="medFilterExtras" style="display:contents;">
+						<select id="diseaseFilter" class="filter-select" aria-label="Filter by disease state">
+							<option value="">All Disease States</option>
+						</select>
+						<select id="mfrFilter" class="filter-select" aria-label="Filter by manufacturer">
+							<option value="">All Manufacturers</option>
+						</select>
+						<label class="toggle-label">
+							<input type="checkbox" id="hideRemoved" />
+							Hide removed
+						</label>
+					</div>
+				</div>
+
+				<div id="azJumpBar" class="az-bar"></div>
+			</div>
+
+			<div id="instContent"></div>
+		</main>
+
+		<!-- Quick Manufacturer Criteria Modal -->
+		<div id="programModal" class="modal-backdrop" role="dialog" aria-modal="true">
+			<div class="modal-dialog">
+				<button class="modal-close" type="button" aria-label="Close" onclick="closeProgramModal()">✕</button>
+				<div id="programModalBody"></div>
+			</div>
+		</div>
+
+		<footer id="footerContainer"></footer>
+
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
 		<script src="./js/secrets.js?v=0.0.2"></script>
-		<script src="./js/include.js?v=0.1.0" onload="mkNavBar();checkCookie();"></script>
+		<script src="./js/institution.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();checkCookie();"></script>
 	</body>
 </html>

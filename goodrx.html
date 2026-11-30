@@ -1,86 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Medicare Info." />
+		<meta name="description" content="GoodRx and Mark Cuban Cost Plus Drugs cash-savings guides for generic medications." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.2" />
-		<title>GoodRx and CostPlusDrugs</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>GoodRx &amp; Cost Plus Drugs — MAGIC Meds Rx</title>
 	</head>
-    <body>
-        <nav id="navContainer"></nav>
-    
-        <div class="container">
-    
-            <!-- GOODRX SECTION -->
-            <div class="goodrx">
-                <img
-                    class="goodrx"
-                    src="./img/goodrx.jpg.webp"
-                    loading="lazy"
-                    alt="GoodRx logo"
-                />
-    
-                <a class="bigLink" href="https://goodrx.com">
-                    GoodRx prices
-                </a>
-    
-                <h3>
-                    GoodRx is NOT insurance. It is a discount program used in place of insurance.
-                    It is most useful for generic medications.
-                </h3>
-    
-                <ol>
-                    <li>GoodRx price is pharmacy dependent.</li>
-                    <li>Go to GoodRx.com and type your medication.</li>
-                    <li>Review costs at different pharmacies.</li>
-                    <li>Select how to receive the coupon.</li>
-                    <li>Present coupon at pharmacy.</li>
-                </ol>
-            </div>
-    
-            <!-- COST PLUS DRUGS SECTION -->
-            <div class="costplus">
-                <img
-                    class="costplusdrugs"
-                    src="./img/costplusdrugs.jpg.webp"
-                    width="366"
-                    height="453"
-                    loading="lazy"
-                    alt="Cost Plus Drugs logo"
-                />
-    
-                <a class="bigLink" href="https://costplusdrugs.com">
-                    Cost Plus Drugs prices
-                </a>
-    
-                <h3>
-                    Cost Plus Drugs offers significantly reduced pricing on generics shipped to your home.
-                </h3>
-    
-                <ol>
-                    <li>Create a free account.</li>
-                    <li>Review medication prices.</li>
-                    <li>Have provider send prescription.</li>
-                    <li>Add prescriptions to cart.</li>
-                    <li>Checkout (small shipping fee applies).</li>
-                    <li>Medications are shipped from the Cost Plus Drugs mail order pharmacy and can take 7-14 days to arrive</li>
-                </ol>
-            </div>
-    
-        </div>
-    
-        <footer id="footerContainer"></footer>
-    
-        <script src="./js/pdf_decorations.js?v=0.1.0"></script>
-<script
-    src="./js/include.js?v=0.1.4"
-    onload="mkNavBar();mkFooter();"
-></script>
-    </body>
+
+	<body>
+		<nav id="navContainer"></nav>
+
+		<main class="page-wrap">
+			<div class="card-sand" style="text-align:center;margin-bottom:1.5rem;">
+				<span class="badge badge-green">Cash-Pay Generic Options</span>
+				<h1 style="margin-top:0.5rem;">GoodRx &amp; Cost Plus Drugs</h1>
+				<p style="color:var(--ink-muted);max-width:680px;margin:0 auto;">
+					Both programs are cash-pay discount options used <strong>in place of insurance</strong> (purchases do not count toward insurance deductibles or Medicare Part D out-of-pocket caps). Most helpful for affordable generics.
+				</p>
+			</div>
+
+			<div class="savings-grid">
+				<section class="card savings-card">
+					<img src="./img/goodrx.jpg.webp" loading="lazy" alt="GoodRx logo" />
+					<h2 style="text-align:center;">GoodRx</h2>
+					<p style="color:var(--ink-muted);text-align:center;">
+						GoodRx is <strong>not</strong> insurance. Compare local retail pharmacy cash coupon prices before picking up generic prescriptions.
+					</p>
+					<ol>
+						<li>Pricing varies by pharmacy location — compare before transferring.</li>
+						<li>Go to GoodRx.com and search the exact medication, strength, and quantity.</li>
+						<li>Select the preferred pharmacy and retrieve the coupon.</li>
+						<li>Present the coupon (BIN/PCN/Group/ID) to the pharmacy staff.</li>
+					</ol>
+					<div style="text-align:center;margin-top:1.35rem;">
+						<a class="btn btn-primary" href="https://www.goodrx.com" target="_blank" rel="noopener noreferrer">
+							Search GoodRx Prices ↗
+						</a>
+					</div>
+				</section>
+
+				<section class="card savings-card">
+					<img src="./img/costplusdrugs.jpg.webp" loading="lazy" alt="Mark Cuban Cost Plus Drugs logo" />
+					<h2 style="text-align:center;">Cost Plus Drugs</h2>
+					<p style="color:var(--ink-muted);text-align:center;">
+						Transparent cost-plus pricing on generic medications shipped directly to your home via mail order.
+					</p>
+					<ol>
+						<li>Create a free patient account on CostPlusDrugs.com.</li>
+						<li>Look up the medication to confirm availability and pricing.</li>
+						<li>Have your prescriber send the prescription to Cost Plus Drugs.</li>
+						<li>Add the prescription to your cart and check out (small shipping fee applies).</li>
+						<li>Allow <strong>7–14 days</strong> for mail-order delivery.</li>
+					</ol>
+					<div style="text-align:center;margin-top:1.35rem;">
+						<a class="btn btn-primary" href="https://www.costplusdrugs.com" target="_blank" rel="noopener noreferrer">
+							Search Cost Plus Drugs ↗
+						</a>
+					</div>
+				</section>
+			</div>
+		</main>
+
+		<footer id="footerContainer"></footer>
+
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
+	</body>
 </html>

@@ -1,34 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="MAGIC Map." />
+		<meta name="description" content="Interactive U.S. Medicaid Preferred Drug List (PDL) directory." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.0" />
-		<title>MAGIC Map</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>Medicaid Preferred Drug Lists — MAGIC Meds Rx</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<h1 class="centerTitle darkBlue">Choose your state Medicaid Preferred Drug List (PDL)</h1>
+		<main class="page-wrap">
+			<section class="card" style="text-align:center;">
+				<span class="badge badge-teal">State Medicaid Formularies</span>
+				<h1 style="margin-top:0.5rem;">Choose Your State Medicaid Preferred Drug List (PDL)</h1>
+				<p style="color:var(--ink-muted);max-width:660px;margin:0 auto 1rem;">
+					Select a partner state below or click any state on the U.S. map to open its Medicaid Preferred Drug List.
+				</p>
 
-		<span id="mapContainer"></span>
-		<div class="container">
-			<h3 class="justifyText" id="stateName">Click a state to get information</h3>
-			<div id="stateLinks"></div>
-		</div>
+				<div class="quick-states">
+					<button class="btn btn-primary btn-sm" type="button" onclick="selectStateByAbbr('FL')">Florida (FL)</button>
+					<button class="btn btn-secondary btn-sm" type="button" onclick="selectStateByAbbr('OH')">Ohio (OH)</button>
+					<button class="btn btn-secondary btn-sm" type="button" onclick="selectStateByAbbr('SC')">South Carolina (SC)</button>
+				</div>
+
+				<div class="card-sand" style="padding:1rem 1.25rem;max-width:680px;margin:0 auto 1.25rem;">
+					<h3 id="stateName" style="margin:0;">Click a state to view its Medicaid PDL</h3>
+					<div id="stateLinks"></div>
+				</div>
+
+				<span id="mapContainer"></span>
+			</section>
+		</main>
 
 		<footer id="footerContainer"></footer>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.1"></script>
-		<script src="./js/include.js?v=0.1.2" onload="mkNavBar();mkFooter();"></script>
-		<script src="./js/map.js?v=0.1.0" onload="initializeMap();"></script>
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
+		<script src="./js/map.js?v=1.0.0" onload="initializeMap();"></script>
 	</body>
 </html>

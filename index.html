@@ -1,180 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Register for counseling." />
+		<meta name="description" content="MAGIC Meds Rx — Eliminating barriers and providing solutions to patients obtaining brand-name medications." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.7" />
-
-		<!-- https://github.com/paulirish/lite-youtube-embed -->
-		<link rel="stylesheet" href="./external/lite-yt-embed.css?v=0.3.3" />
-		<title>Magic Meds RX</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>MAGIC Meds Rx — Medication Assistance Guide for Improving Care</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<div class="container">
-			<img
-				class="center logo"
-				src="./img/logo.jpg.webp"
-				width="600"
-				height="600"
-				alt="MAGIC Meds Rx Logo. MAGIC acronym spelled out with the I replaced with a magic wand, pointing upwards in a burst of teal with a pill in the center."
-			/>
-
-			<div class="indexInfo center">
-				<h3>
-					Eliminating barriers and providing solutions to patients obtaining medications
-				</h3>
-				<ol>
-					<li>INSTITUTIONS is for your healthcare proivder</li>
-					<li>MEDICARE provides side by side comparisons of Medicare Part D and Advantage plans</li>
-					<li>MEDICAID will take you to your state's Medicaid formulary drug list for what is covered </li>
-					<li>VA will allow you to review the Veteran's Affairs formulary drug list for what is covered</li>
-					<li>Unite Us has local Florida resources for things like food, shelters, clothing, psychiatric care, etc.</li>
-					<li>GoodRx and Cost Plus Drugs are cost savings resources for generic medications to be used in place of your insurance</li>
-				</ol>
-			</div>
-
-			<div class="guideInfoContainer">
-				<picture>
-					<source
-						media="(min-width:650px)"
-						srcset="./img/pills.crop_2_06.1000x489.jpg.webp"
-						width="1000px"
-						height="486px"
-					/>
-					<img
-						class="pillImg"
-						src="./img/pills.crop_1_03_418x406.jpg.webp"
-						alt="Open pill bottle, with pills spilled on a surface."
-						width="418px"
-						height="406px"
-					/>
-				</picture>
-
-				<div class="guideInfoText">
-					<ol><strong>Not sure where to start?</strong> </ol>
-					<p>
-						M.A.G.I.C. is intended for use by persons who have trouble affording ANY of their brand
-						name medications. MAGIC includes programs offered for > 650 medications through the drug
-						manufacturers where your medication is sent to your home or your provider's office for
-						FREE for an entire year. Each program that a person may be eligible for requires the
-						following information for eligibility:
+		<main class="page-wrap">
+			<!-- Hero -->
+			<section class="hero">
+				<img
+					class="hero-logo"
+					src="./img/logo.jpg.webp"
+					width="600"
+					height="600"
+					alt="MAGIC Meds Rx Logo. MAGIC acronym spelled out with the I replaced with a magic wand, pointing upwards in a burst of teal with a pill in the center."
+				/>
+				<div>
+					<span class="badge badge-teal" style="margin-bottom:0.6rem;">Medication Assistance Guide for Improving Care</span>
+					<h1>Eliminating barriers to affordable medications</h1>
+					<p class="hero-lead">
+						M.A.G.I.C. helps clinicians and patients navigate manufacturer Patient Assistance Programs (PAPs) for 650+ brand-name medications, Medicare Part D &amp; Advantage plans, state Medicaid formularies, $35 inhaler cards, and low-cost generic options.
 					</p>
-					<ol>
-						<li>Annual Income</li>
-						<li>Number of persons in household</li>
-						<li>Insurance status</li>
-					</ol>
-					<u>Prescription insurance coverage accepted:</u>
-					<ol>
-						<li>Medicare (A, B, D and Advantage plans)</li>
-						<li>Uninsured</li>
-					</ol>
+					<div class="hero-actions">
+						<a class="btn btn-primary" href="./institution.html">Institutional PAP Directory →</a>
+						<a class="btn btn-secondary" href="./medicare.html">FL Medicare Plans</a>
+						<a class="btn btn-outline" href="./medicaid.html">State Medicaid PDLs</a>
+					</div>
 				</div>
-			</div>
-			<div class="drugImgContainer">
-				<img
-					src="./img/eliquis.png.webp"
-					width="250"
-					height="166"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Eliquis."
-				/>
-				<img
-					src="./img/entresto.png.webp"
-					width="250"
-					height="122"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Entresto."
-				/>
-				<img
-					src="./img/rybelsus.png.webp"
-					width="250"
-					height="166"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Rybelsus."
-				/>
-				<img
-					src="./img/lantus.png.webp"
-					width="250"
-					height="125"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Lantus."
-				/>
-				<img
-					src="./img/ozempic.resize.jpeg.webp"
-					width="250"
-					height="99"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Ozempic."
-				/>
-				<img
-					src="./img/trulicity.png.webp"
-					width="250"
-					height="186"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Trulicity."
-				/>
-				<img
-					src="./img/farxiga.png.webp"
-					width="250"
-					height="166"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Farxiga."
-				/>
-				<img
-					src="./img/tresiba.resize.jpeg.webp"
-					width="250"
-					height="148"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Tresiba."
-				/>
-				<img
-					src="./img/victoza.resize.jpeg.webp"
-					width="250"
-					height="118"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Victoza."
-				/>
-				<img
-					src="./img/toujeo.png.webp"
-					width="250"
-					height="187"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Toujeo."
-				/>
-				<img
-					src="./img/novolog.png.webp"
-					width="250"
-					height="79"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Novolog."
-				/>
-				<img
-					src="./img/humalog.resize.png.webp"
-					width="250"
-					height="104"
-					loading="lazy"
-					alt="Pharmaceutical company logo, Humalog."
-				/>
-			</div>
-		</div>
+			</section>
+
+			<!-- Navigation / Tool Overview Cards -->
+			<section class="feature-grid">
+				<a class="feature-card" href="./institution.html">
+					<div>
+						<span class="badge badge-teal">Healthcare Providers</span>
+						<h3 style="margin-top:0.5rem;">Institutions (PAP Directory)</h3>
+						<p>Fast, searchable catalog of 33 manufacturer PAPs, $35 inhaler cards, Eliquis &amp; Xarelto free trial cards, commercial copay cards, and live FPL eligibility calculator.</p>
+					</div>
+					<span class="feature-cta">Open Institutional Access →</span>
+				</a>
+
+				<a class="feature-card" href="./medicare.html">
+					<div>
+						<span class="badge badge-sky">Medicare</span>
+						<h3 style="margin-top:0.5rem;">Medicare Part D &amp; Advantage</h3>
+						<p>Side-by-side comparisons of Florida Medicare Part D and Medicare Advantage plans, plus Medicare Extra Help (LIS) qualification guidance.</p>
+					</div>
+					<span class="feature-cta">Compare Plans →</span>
+				</a>
+
+				<a class="feature-card" href="./medicaid.html">
+					<div>
+						<span class="badge badge-teal">State Formularies</span>
+						<h3 style="margin-top:0.5rem;">Medicaid Preferred Drug Lists</h3>
+						<p>Interactive U.S. map linking directly to state Medicaid Preferred Drug Lists (PDLs), with quick access for Florida, Ohio, and South Carolina.</p>
+					</div>
+					<span class="feature-cta">Open State Map →</span>
+				</a>
+
+				<a class="feature-card" href="./va.html">
+					<div>
+						<span class="badge badge-sky">Veterans</span>
+						<h3 style="margin-top:0.5rem;">VA Formulary</h3>
+						<p>Direct access to the Department of Veterans Affairs National Formulary Advisor plus a quick key to VA formulary abbreviations.</p>
+					</div>
+					<span class="feature-cta">Search VA Formulary →</span>
+				</a>
+
+				<a class="feature-card" href="./uniteus.html">
+					<div>
+						<span class="badge badge-teal">Community Support</span>
+						<h3 style="margin-top:0.5rem;">Unite Us (Local Resources)</h3>
+						<p>Connect patients with local Florida community resources including food assistance, housing, shelters, transportation, clothing, and mental health care.</p>
+					</div>
+					<span class="feature-cta">Explore Local Resources →</span>
+				</a>
+
+				<a class="feature-card" href="./goodrx.html">
+					<div>
+						<span class="badge badge-green">Cash Generics</span>
+						<h3 style="margin-top:0.5rem;">GoodRx &amp; Cost Plus Drugs</h3>
+						<p>Step-by-step guidance for using GoodRx and Mark Cuban Cost Plus Drugs to save on generic medications outside of insurance.</p>
+					</div>
+					<span class="feature-cta">View Savings Guides →</span>
+				</a>
+			</section>
+
+			<!-- Not Sure Where to Start -->
+			<section class="card">
+				<div class="start-grid">
+					<div>
+						<h2 class="section-heading">Not sure where to start?</h2>
+						<p>
+							M.A.G.I.C. is built for patients who have trouble affording <strong>any</strong> of their brand-name medications. Manufacturer Patient Assistance Programs cover <strong>over 650 medications</strong> — shipped directly to your home or provider's office for <strong>FREE for up to an entire year</strong>.
+						</p>
+						<p style="margin-bottom:0.4rem;"><strong>What you'll need to check eligibility:</strong></p>
+						<ol style="margin-top:0.25rem;padding-left:1.35rem;">
+							<li>Annual household gross income</li>
+							<li>Number of persons in the household</li>
+							<li>Insurance status</li>
+						</ol>
+						<div class="callout" style="margin-top:1rem;">
+							<strong>Insurance statuses accepted by most PAPs:</strong> Medicare (Parts A, B, D, and Advantage plans) or Uninsured. <em>(Patients with commercial insurance can use manufacturer copay cards and $35 inhaler programs.)</em>
+						</div>
+					</div>
+					<picture>
+						<source media="(min-width:650px)" srcset="./img/pills.crop_2_06.1000x489.jpg.webp" />
+						<img
+							src="./img/pills.crop_1_03_418x406.jpg.webp"
+							alt="Open pill bottle with pills on a surface"
+							loading="lazy"
+						/>
+					</picture>
+				</div>
+			</section>
+
+			<!-- Featured Medications Showcase -->
+			<section>
+				<h2 class="section-heading" style="text-align:center;border-bottom:none;">Commonly Assisted Brand-Name Therapies</h2>
+				<div class="drug-logo-grid">
+					<img src="./img/eliquis.png.webp" loading="lazy" alt="Eliquis" />
+					<img src="./img/Jardiance.png.webp" loading="lazy" alt="Jardiance" />
+					<img src="./img/rybelsus.png.webp" loading="lazy" alt="Rybelsus" />
+					<img src="./img/lantus.png.webp" loading="lazy" alt="Lantus" />
+					<img src="./img/ozempic.resize.jpeg.webp" loading="lazy" alt="Ozempic" />
+					<img src="./img/trulicity.png.webp" loading="lazy" alt="Trulicity" />
+					<img src="./img/tresiba.resize.jpeg.webp" loading="lazy" alt="Tresiba" />
+					<img src="./img/toujeo.png.webp" loading="lazy" alt="Toujeo" />
+					<img src="./img/novolog.png.webp" loading="lazy" alt="NovoLog" />
+					<img src="./img/humalog.resize.png.webp" loading="lazy" alt="Humalog" />
+					<img src="./img/farxiga.png.webp" loading="lazy" alt="Farxiga" />
+					<img src="./img/entresto.png.webp" loading="lazy" alt="Entresto" />
+				</div>
+			</section>
+		</main>
 
 		<footer id="footerContainer"></footer>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.0"></script>
-		<script src="./js/include.js?v=0.1.2" onload="mkNavBar();mkFooter();"></script>
-
-		<!-- https://github.com/paulirish/lite-youtube-embed -->
-		<script src="./external/lite-yt-embed.js?v=0.3.3"></script>
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
 	</body>
 </html>

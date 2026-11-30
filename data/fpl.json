@@ -1,0 +1,24 @@
+{
+  "year": 2026,
+  "source": "U.S. Department of Health & Human Services (HHS) Federal Poverty Guidelines (48 Contiguous States & D.C.)",
+  "baseHousehold1": 15960,
+  "perAdditionalPerson": 5680,
+  "percentages": [
+    100,
+    138,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    500,
+    550,
+    600,
+    700
+  ],
+  "notes": {
+    "138": "Federal Medicaid expansion threshold",
+    "150": "Medicare Part D Extra Help (LIS) threshold"
+  }
+}

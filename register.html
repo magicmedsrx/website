@@ -1,41 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Register for counseling." />
+		<meta name="description" content="Register for MAGIC Meds Rx counseling." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.0" />
-		<title>REGISTER</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>Register — MAGIC Meds Rx</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<img
-			class="center logo"
-			src="./img/logo.jpg.webp"
-			alt="MAGIC Meds Rx Logo. MAGIC acronym spelled out with the I replaced with a magic wand, pointing upwards in a burst of teal with a pill in the center."
-		/>
-
-		<iframe
-			class="center registrationForm"
-			src="https://docs.google.com/forms/d/e/1FAIpQLScyaiCy-ZqIaSalsn0RkDXhp2jBfLI6ndGKw3Kov12bBteo3w/viewform?embedded=true"
-			frameborder="0"
-			marginheight="0"
-			marginwidth="0"
-		>
-			Loading…
-		</iframe>
+		<main class="page-wrap">
+			<section class="card" style="text-align:center;">
+				<img
+					style="width:140px;border-radius:var(--radius-md);margin-bottom:0.75rem;"
+					src="./img/logo.jpg.webp"
+					alt="MAGIC Meds Rx Logo"
+				/>
+				<h1>Register for Medication Assistance Counseling</h1>
+				<iframe
+					class="registrationForm"
+					src="https://docs.google.com/forms/d/e/1FAIpQLScyaiCy-ZqIaSalsn0RkDXhp2jBfLI6ndGKw3Kov12bBteo3w/viewform?embedded=true"
+					frameborder="0"
+					marginheight="0"
+					marginwidth="0"
+				>
+					Loading…
+				</iframe>
+			</section>
+		</main>
 
 		<footer id="footerContainer"></footer>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.0"></script>
-		<script src="./js/include.js?v=0.1.2" onload="mkNavBar();mkFooter();"></script>
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
 	</body>
 </html>

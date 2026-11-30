@@ -1,0 +1,65 @@
+{
+  "lastUpdated": "2026-11-30",
+  "items": [
+    {
+      "name": "Welvista (South Carolina Residents)",
+      "fplPercent": 250,
+      "summary": "SC-based pharmacy assistance for uninsured SC residents \u2264250% FPL (10\u201314 day processing). Requires SC residency proof, Photo ID, and income proof for all household members. E-scribe to Welvista.",
+      "contact": "Phone: (803) 933-9184 | Fax: (803) 933-0489 | Email: applications@welvista.org | 121 Greystone Blvd, Columbia, SC 29210",
+      "links": [
+        {
+          "label": "Welvista Website",
+          "url": "https://www.welvista.org/"
+        },
+        {
+          "label": "Welvista Medication List",
+          "url": "https://www.welvista.org/prescription-assistance/medications-list/"
+        }
+      ]
+    },
+    {
+      "name": "RxOutreach (Nationwide Mail-Order Nonprofit)",
+      "fplPercent": 400,
+      "summary": "Nationwide nonprofit mail-order pharmacy for US residents \u2264400% FPL (no proof of income required; insured or uninsured). 7\u201310 day processing.",
+      "contact": "Phone: 1-888-796-1234 | Fax: 1-800-875-6591",
+      "links": [
+        {
+          "label": "How to Enroll in RxOutreach",
+          "url": "https://rxoutreach.org/how-to-enroll-in-rx-outreach/"
+        },
+        {
+          "label": "RxOutreach Medication Search",
+          "url": "https://rxoutreach.org/find-your-medication/"
+        }
+      ]
+    },
+    {
+      "name": "Walmart $4 Prescription List",
+      "fplPercent": null,
+      "summary": "Cash-pay generic formulary ($4 for 30-day / $10 for 90-day) for select common generics.",
+      "contact": "Any Walmart pharmacy",
+      "links": [
+        {
+          "label": "Walmart $4 Prescriptions",
+          "url": "https://www.walmart.com/cp/4-prescriptions/1078664"
+        }
+      ]
+    },
+    {
+      "name": "Care Foundations (PAN Foundation & HealthWell Foundation)",
+      "fplPercent": null,
+      "summary": "12-month disease-specific grants assisting with copays, premiums, OOP drug costs, and medical transportation (funds open/close dynamically by disease state \u2014 e.g., Heart Failure, T2D, Asthma, Hyperkalemia, Oncology, Autoimmune).",
+      "contact": "Check fund availability online prior to applying",
+      "links": [
+        {
+          "label": "PAN Foundation \u2014 Find a Disease Fund",
+          "url": "https://www.panfoundation.org/find-disease-fund/"
+        },
+        {
+          "label": "HealthWell Foundation \u2014 Providers",
+          "url": "https://www.healthwellfoundation.org/providers/"
+        }
+      ]
+    }
+  ]
+}

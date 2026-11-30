@@ -1,0 +1,396 @@
+{
+  "lastUpdated": "2026-11-30",
+  "freeTrialCards": {
+    "note": "Initial 30-day free trial offers. Currently only Eliquis and Xarelto remain active.",
+    "active": [
+      {
+        "name": "Eliquis\u00ae (apixaban)",
+        "drugClass": "Anticoagulant (DOAC)",
+        "eligibility": "Initial 30-day free trial offer (check terms on voucher for insurance eligibility)",
+        "url": "https://mprsetrial.mckesson.com/6822/landingPage.html?src=NWM"
+      },
+      {
+        "name": "Xarelto\u00ae (rivaroxaban) Tablets or Oral Suspension",
+        "drugClass": "Anticoagulant (DOAC)",
+        "eligibility": "Initial 30-day free trial offer",
+        "url": "https://sservices.trialcard.com/Coupon/xareltotrialoffer"
+      }
+    ],
+    "discontinuedOrGeneric": [
+      {
+        "name": "Brilinta\u00ae (ticagrelor)",
+        "note": "Generic ticagrelor available (as of 2025): GoodRx (~$32/mo at CVS) or Cost Plus Drugs (~$28.98 / 90 days).",
+        "links": [
+          {
+            "label": "GoodRx \u2014 Ticagrelor",
+            "url": "https://www.goodrx.com/ticagrelor"
+          },
+          {
+            "label": "Cost Plus Drugs \u2014 Ticagrelor",
+            "url": "https://www.costplusdrugs.com/medications/ticagrelor-90-mg-tablet/"
+          }
+        ]
+      },
+      {
+        "name": "Entresto\u2122 (sacubitril/valsartan)",
+        "note": "Free trial card discontinued July 2025. Generic sacubitril/valsartan available via GoodRx (~$52/mo) or Cost Plus Drugs (~$31 / 45 days).",
+        "links": [
+          {
+            "label": "GoodRx \u2014 Sacubitril/Valsartan",
+            "url": "https://www.goodrx.com/sacubitril-valsartan"
+          },
+          {
+            "label": "Cost Plus Drugs \u2014 Sacubitril/Valsartan",
+            "url": "https://www.costplusdrugs.com/medications/sacubitril-valsartan-24-26mg-tablet/"
+          }
+        ]
+      },
+      {
+        "name": "Farxiga\u00ae (dapagliflozin)",
+        "note": "Free trial card discontinued October 2025.",
+        "links": []
+      }
+    ]
+  },
+  "inhalers35": {
+    "note": "$35/month manufacturer cap cards for UNINSURED or COMMERCIALLY INSURED patients (not valid for Medicare/Medicaid; Medicare Part D negotiated MFPs apply separately: Trelegy $175 & Breo $67 starting Jan 1, 2027).",
+    "footnotes": [
+      "+ Not to be prescribed as monotherapy in COPD",
+      "* Not to be prescribed as monotherapy in Asthma",
+      "ICS = inhaled corticosteroid | LABA = long-acting beta agonist | LAMA = long-acting muscarinic antagonist | SABA/SAMA = short-acting"
+    ],
+    "items": [
+      {
+        "drugClass": "ICS+",
+        "name": "Arnuity Ellipta (fluticasone)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LAMA/LABA",
+        "name": "Anoro Ellipta (umeclidinium/vilanterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LAMA/LABA",
+        "name": "Bevespi Aerosphere (glycopyrrolate/formoterol)",
+        "manufacturer": "AstraZeneca",
+        "url": "https://www.azpatientsupport.com/home/uninsured.html?brand=BEVESPI&role=Patient"
+      },
+      {
+        "drugClass": "LAMA/LABA",
+        "name": "Stiolto Respimat (tiotropium/olodaterol)",
+        "manufacturer": "Boehringer Ingelheim",
+        "url": "https://patient.boehringer-ingelheim.com/us/products/stiolto/savings-and-support/sign-up-for-savings"
+      },
+      {
+        "drugClass": "LABA/ICS",
+        "name": "Advair Diskus / HFA (fluticasone/salmeterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LABA/ICS",
+        "name": "Breo Ellipta (fluticasone/vilanterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LABA/ICS",
+        "name": "Symbicort (budesonide/formoterol)",
+        "manufacturer": "AstraZeneca",
+        "url": "https://www.azpatientsupport.com/home/uninsured.html?brand=SYMBICORT&role=Patient"
+      },
+      {
+        "drugClass": "LABA*",
+        "name": "Serevent Diskus (salmeterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LABA*",
+        "name": "Striverdi Respimat (olodaterol)",
+        "manufacturer": "Boehringer Ingelheim",
+        "url": "https://patient.boehringer-ingelheim.com/us/products/striverdi/savings-and-support/sign-up-for-savings/register"
+      },
+      {
+        "drugClass": "LAMA",
+        "name": "Incruse Ellipta (umeclidinium)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "LAMA",
+        "name": "Spiriva Respimat (tiotropium)",
+        "manufacturer": "Boehringer Ingelheim",
+        "url": "https://patient.boehringer-ingelheim.com/us/products/spiriva/copd/savings-and-support/sign-up-for-savings"
+      },
+      {
+        "drugClass": "LAMA/LABA/ICS",
+        "name": "Breztri Aerosphere (budesonide/glycopyrrolate/formoterol)",
+        "manufacturer": "AstraZeneca",
+        "url": "https://www.azpatientsupport.com/home/uninsured.html?brand=BREZTRI&role=Patient"
+      },
+      {
+        "drugClass": "LAMA/LABA/ICS",
+        "name": "Trelegy Ellipta (fluticasone/umeclidinium/vilanterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "SABA/SAMA",
+        "name": "Combivent Respimat (ipratropium/albuterol)",
+        "manufacturer": "Boehringer Ingelheim",
+        "url": "https://patient.boehringer-ingelheim.com/us/combivent/savings-and-support/sign-up-for-savings/register"
+      },
+      {
+        "drugClass": "SABA",
+        "name": "Ventolin HFA (albuterol)",
+        "manufacturer": "GSK",
+        "url": "https://gskforyou.com/programs/gsk-coupons-results/"
+      },
+      {
+        "drugClass": "SABA/ICS",
+        "name": "Airsupra (albuterol/budesonide)",
+        "manufacturer": "AstraZeneca",
+        "url": "https://www.azpatientsupport.com/home/uninsured.html?brand=AIRSUPRA&role=Patient"
+      },
+      {
+        "drugClass": "SAMA",
+        "name": "Atrovent HFA (ipratropium)",
+        "manufacturer": "Boehringer Ingelheim",
+        "url": "https://patient.boehringer-ingelheim.com/us/products/atrovent/savings-and-support/sign-up-for-savings/register"
+      }
+    ]
+  },
+  "uninsuredInsulinCards": [
+    {
+      "manufacturer": "Lilly",
+      "medications": "Basaglar, Humalog, Lyumjev",
+      "cost": "$35/month (valid 12 mo)",
+      "url": "https://insulins.lilly.com/lilly-insulin-value-program"
+    },
+    {
+      "manufacturer": "Sanofi",
+      "medications": "Lantus, Toujeo, Toujeo Max, Apidra, Admelog",
+      "cost": "$35/month (valid 12 mo)",
+      "url": "https://www.lantus.com/sign-up-for-savings"
+    }
+  ],
+  "copayCards": {
+    "note": "For patients with COMMERCIAL insurance only (government insurance including Medicare/Medicaid is excluded under Anti-Kickback Statute). Medicare Part D insulins are automatically capped at $35/month under the IRA.",
+    "categories": [
+      {
+        "category": "Blood Thinners & Antiplatelets",
+        "items": [
+          {
+            "drugClass": "Anticoagulant",
+            "name": "Eliquis\u00ae (apixaban)",
+            "url": "https://www.eliquis.bmscustomerconnect.com/afib/savings-and-support"
+          },
+          {
+            "drugClass": "Anticoagulant",
+            "name": "Xarelto\u00ae (rivaroxaban)",
+            "url": "https://www.xarelto-us.com/xarelto-cost#commercial-insurance"
+          },
+          {
+            "drugClass": "Antiplatelet",
+            "name": "Brilinta\u00ae (ticagrelor) \u2014 generic also on GoodRx/Cost Plus",
+            "url": "https://www.brilinta.com/brilinta-coupon-savings/savings-support.html"
+          }
+        ]
+      },
+      {
+        "category": "Cardiovascular",
+        "items": [
+          {
+            "drugClass": "Heart Failure",
+            "name": "Corlanor (ivabradine)",
+            "url": "https://www.corlanor.com/corlanor-copay-card"
+          },
+          {
+            "drugClass": "Heart Failure",
+            "name": "Entresto\u2122 (sacubitril/valsartan)",
+            "url": "https://enrollsupport.entresto.com/enrollment/wizard/performer/1/"
+          },
+          {
+            "drugClass": "SGLT2i / HF / CKD",
+            "name": "Farxiga (dapagliflozin)",
+            "url": "https://www.farxiga.com/savings-support"
+          },
+          {
+            "drugClass": "SGLT2i / HF / CKD",
+            "name": "Jardiance (empagliflozin)",
+            "url": "https://www.jardiance.com/type-2-diabetes/savings/"
+          },
+          {
+            "drugClass": "Lipids (siRNA)",
+            "name": "Leqvio\u00ae (inclisiran)",
+            "url": "https://start.leqvio.com/"
+          },
+          {
+            "drugClass": "Hyperkalemia",
+            "name": "Lokelma (sodium zirconium cyclosilicate)",
+            "url": "https://www.lokelma.com/sign-up.html"
+          },
+          {
+            "drugClass": "Lipids (PCSK9)",
+            "name": "Praluent (alirocumab)",
+            "url": "https://www.praluent.com/pdfs/copay-reimbursement-form.pdf"
+          },
+          {
+            "drugClass": "Lipids (PCSK9)",
+            "name": "Repatha (evolocumab)",
+            "url": "https://www.repatha.com/patient-services-and-copay-registration"
+          },
+          {
+            "drugClass": "Antiarrhythmic",
+            "name": "Tikosyn\u00ae (dofetilide)",
+            "url": "https://www.pfizermedicalinformation.com/en-us/tikosyn"
+          },
+          {
+            "drugClass": "Heart Failure",
+            "name": "Verquvo\u2122 (vericiguat)",
+            "url": "https://www.verquvo-us.com/coupon/"
+          }
+        ]
+      },
+      {
+        "category": "Diabetes & Insulins",
+        "items": [
+          {
+            "drugClass": "GLP-1 RA",
+            "name": "Bydureon BCise (exenatide ER)",
+            "url": "https://www.bydureon.com/bydureon-bcise/savings-and-support.html"
+          },
+          {
+            "drugClass": "GLP-1 RA",
+            "name": "Ozempic (semaglutide) injection",
+            "url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html"
+          },
+          {
+            "drugClass": "GLP-1 RA",
+            "name": "Rybelsus (semaglutide) tablets",
+            "url": "https://www.rybelsus.com/savings-and-support/save-on-rybelsus.html"
+          },
+          {
+            "drugClass": "GLP-1 RA",
+            "name": "Trulicity\u00ae (dulaglutide)",
+            "url": "https://www.trulicity.com/savings-resources"
+          },
+          {
+            "drugClass": "Insulin (Rapid)",
+            "name": "Humalog / Lyumjev (Lilly Insulin Value Program)",
+            "url": "https://insulins.lilly.com/lilly-insulin-value-program"
+          },
+          {
+            "drugClass": "Insulin (Rapid)",
+            "name": "NovoLog (insulin aspart)",
+            "url": "https://www.novocare.com/diabetes/products/novolog/savings-offer.html"
+          },
+          {
+            "drugClass": "Insulin (Long-acting)",
+            "name": "Lantus / Toujeo / Admelog / Apidra (Sanofi)",
+            "url": "https://www.lantus.com/sign-up-for-savings"
+          },
+          {
+            "drugClass": "Insulin (Long-acting)",
+            "name": "Basaglar (insulin glargine)",
+            "url": "https://insulins.lilly.com/lilly-insulin-value-program"
+          },
+          {
+            "drugClass": "Insulin (Long-acting)",
+            "name": "Semglee (insulin glargine-yfgn)",
+            "url": "https://www.semglee.com/en/savings-support"
+          },
+          {
+            "drugClass": "Insulin (Long-acting)",
+            "name": "Tresiba (insulin degludec)",
+            "url": "https://www.novocare.com/diabetes/products/tresiba/savings-offer.html"
+          },
+          {
+            "drugClass": "SGLT2i",
+            "name": "Jardiance (empagliflozin)",
+            "url": "https://www.jardiance.com/type-2-diabetes/savings/"
+          },
+          {
+            "drugClass": "SGLT2i",
+            "name": "Farxiga (dapagliflozin)",
+            "url": "https://www.farxiga.com/savings-support"
+          },
+          {
+            "drugClass": "SGLT2i",
+            "name": "Invokana / Invokamet (canagliflozin)",
+            "url": "https://www.janssencarepath.com/sites/www.janssencarepath-v1.com/files/invokana-invokamet-savings-program-overview.pdf"
+          },
+          {
+            "drugClass": "Combo Oral",
+            "name": "Synjardy / Synjardy XR",
+            "url": "https://www.synjardy.com/savings-and-support"
+          },
+          {
+            "drugClass": "Combo Oral",
+            "name": "Glyxambi",
+            "url": "https://www.glyxambi.com/savings/savings"
+          },
+          {
+            "drugClass": "Combo Oral",
+            "name": "Trijardy XR",
+            "url": "https://www.trijardyxr.com/savings/savings-eligibility"
+          },
+          {
+            "drugClass": "Combo Oral",
+            "name": "Xigduo XR / Qtern",
+            "url": "https://www.azhelps.com/content/dam/website-services/us/293-azhelps-com/pdf/xigduoxr-qtern-us-savings-card.pdf"
+          },
+          {
+            "drugClass": "DPP-4",
+            "name": "Tradjenta / Jentadueto",
+            "url": "https://patient.boehringer-ingelheim.com/us/products/tradjenta/savings-and-support"
+          },
+          {
+            "drugClass": "Hypoglycemia",
+            "name": "Baqsimi (glucagon nasal powder)",
+            "url": "https://www.baqsimi.com/hcp/resources"
+          }
+        ]
+      },
+      {
+        "category": "Inhalers (Commercial Copay Cards)",
+        "items": [
+          {
+            "drugClass": "LAMA",
+            "name": "Spiriva Respimat (tiotropium)",
+            "url": "https://patient.boehringer-ingelheim.com/us/products/spiriva/copd/savings-and-support/sign-up-for-savings"
+          },
+          {
+            "drugClass": "LAMA/LABA",
+            "name": "Stiolto Respimat (tiotropium/olodaterol)",
+            "url": "https://patient.boehringer-ingelheim.com/us/products/stiolto/savings-and-support/sign-up-for-savings"
+          },
+          {
+            "drugClass": "LAMA/LABA",
+            "name": "Bevespi Aerosphere (glycopyrrolate/formoterol)",
+            "url": "https://www.azpatientsupport.com/content/dam/intelligentcontent/multibrand/azpatientsupport/us/en/PDF/US-88068-bevespi-savings-card.pdf"
+          },
+          {
+            "drugClass": "LAMA/LABA/ICS",
+            "name": "Breztri Aerosphere",
+            "url": "https://www.azmedcoupons.com/content/dam/open-digital/azmedcoupons/en/pdf/breztri-savings-offer.pdf"
+          },
+          {
+            "drugClass": "LABA/ICS",
+            "name": "Symbicort (budesonide/formoterol)",
+            "url": "https://www.azpatientsupport.com/content/dam/intelligentcontent/multibrand/azpatientsupport/us/en/PDF/US-89996-symbicort-savings-card.pdf"
+          },
+          {
+            "drugClass": "SABA/ICS",
+            "name": "Airsupra (albuterol/budesonide)",
+            "url": "https://www.azmedcoupons.com/content/dam/open-digital/azmedcoupons/en/pdf/airsupra-savingcard.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}

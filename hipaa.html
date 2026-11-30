@@ -9,14 +9,15 @@
 		<meta name="description" content="HIPAA Privacy." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
 		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.0" />
-		<title>INSTITUTIONAL ACCESS</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>HIPAA Privacy — MAGIC Meds Rx</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<div class="container">
+		<main class="page-wrap">
+		<div class="card">
 			<h1 class="hipaa"><strong>HIPAA Privacy</strong></h1>
 			<p>
 				This notice describes how your medical information may be used and disclosed and how you can
@@ -272,9 +273,11 @@
 			</p>
 			<p>Last revised: 12/10/2022</p>
 		</div>
+		</main>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.0"></script>
-		<script src="../js/include.js?v=0.1.0" onload="mkNavBar();"></script>
+		<footer id="footerContainer"></footer>
+
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
 	</body>
 </html>

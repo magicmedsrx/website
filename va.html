@@ -1,42 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="VA Info." />
+		<meta name="description" content="VA National Formulary Search and Abbreviations Guide." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.1" />
-		<title>VA Info</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>VA Formulary — MAGIC Meds Rx</title>
 	</head>
 
 	<body>
 		<nav id="navContainer"></nav>
 
-		<div class="container text400">
-			<ol>
-				<li>Select link for VA formulary search above</li>
-				<li>Type in name of your medication to see if covered on VA formulary</li>
-				<li>Use key below for VA formulary abbreviations</li>
-			</ol>
+		<main class="page-wrap">
+			<section class="card">
+				<span class="badge badge-sky">Veterans Affairs</span>
+				<h1 style="margin-top:0.5rem;">VA National Formulary Search</h1>
+				<ol style="padding-left:1.35rem;margin-bottom:1.25rem;">
+					<li>Open the official VA Formulary Advisor below.</li>
+					<li>Type in the brand or generic medication name to confirm VA formulary coverage.</li>
+					<li>Use the abbreviation key below to interpret PA, CFU, or restriction flags.</li>
+				</ol>
 
-			<a class="bigLink" href="https://www.va.gov/formularyadvisor/">VA formulary search</a>
+				<a
+					class="btn btn-primary"
+					href="https://www.va.gov/formularyadvisor/"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					Open VA Formulary Advisor ↗
+				</a>
 
-			<img
-				class="center logo"
-				src="./img/vaformularyabbreviations.png.webp"
-				loading="lazy"
-				alt="Large text table of VA formulary abbreviations."
-			/>
-		</div>
+				<div style="margin-top:1.75rem;text-align:center;">
+					<img
+						style="border-radius:var(--radius-md);border:1.5px solid var(--border-strong);max-width:760px;width:100%;"
+						src="./img/vaformularyabbreviations.png.webp"
+						loading="lazy"
+						alt="Table of VA formulary abbreviations"
+					/>
+				</div>
+			</section>
+		</main>
 
 		<footer id="footerContainer"></footer>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.0"></script>
-		<script src="./js/include.js?v=0.1.2" onload="mkNavBar();mkFooter();"></script>
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
 	</body>
 </html>

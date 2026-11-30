@@ -1,54 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<!-- © 2022 Kyle Ames. All rights reserved. -->
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Medicare Info." />
+		<meta name="description" content="Florida Medicare Part D, Medicare Advantage, and Extra Help (LIS) comparison resources." />
 		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
-		<!-- Only increment the last digit -->
-		<link rel="stylesheet" href="./styles/stylesheet.css?v=0.5.2" />
-		<title>Medicare Info</title>
+		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
+		<title>Medicare Plans — MAGIC Meds Rx</title>
 	</head>
+
 	<body>
 		<nav id="navContainer"></nav>
 
-		<div class="container">
-			<div class="medicareStates">
-				<div class="container">
+		<main class="page-wrap">
+			<section class="card">
+				<div class="split-hero">
 					<img
-						class="floridaImage"
 						src="./img/floridamap.jpg.webp"
 						width="366"
 						height="453"
 						loading="lazy"
-						alt="Hand holding a small cutout of the state of Florida, with a blrred background of foliage."
+						alt="Florida Medicare resources"
 					/>
+					<div>
+						<span class="badge badge-sky">Florida Medicare Resources</span>
+						<h1 style="margin-top:0.5rem;">Medicare Part D &amp; Advantage Comparisons</h1>
+						<p style="color:var(--ink-muted);">
+							Review side-by-side comparisons of Florida Medicare Part D prescription drug plans (PDPs), Medicare Advantage plans (MA-PDs), and Low-Income Subsidy (Extra Help) qualification guidelines.
+						</p>
 
-					<a class="bigLink" id="medicareextrahelp" href="./pdf/viewer.html">
-						Do I qualify for Medicare Extra Help?
-					</a>
-					<a class="bigLink" id="pdppreview" href="./pdf/viewer.html">
-						2026 FL Medicare Part D
-					</a>
-					<a class="bigLink" id="mapdpreview" href="./pdf/viewer.html">
-						2026 FL Medicare Advantage 
-					</a>
+						<div class="link-stack">
+							<a class="action-tile" id="medicareextrahelp" href="./pdf/viewer.html">
+								<span>Do I qualify for Medicare Extra Help (LIS)?</span>
+								<span>Open Guide ↗</span>
+							</a>
+							<a class="action-tile" id="pdppreview" href="./pdf/viewer.html">
+								<span>Florida Medicare Part D (PDP) Comparison</span>
+								<span>Open PDF ↗</span>
+							</a>
+							<a class="action-tile" id="mapdpreview" href="./pdf/viewer.html">
+								<span>Florida Medicare Advantage (MA-PD) Comparison</span>
+								<span>Open PDF ↗</span>
+							</a>
+						</div>
+					</div>
 				</div>
-			</div>
+			</section>
 
-			<p>Additional states available upon request.</p>
-		</div>
+			<section class="card-sand">
+				<h2 class="section-heading">Key 2027 Medicare Part D Updates (Effective Jan 1, 2027)</h2>
+				<ul style="margin:0;padding-left:1.3rem;">
+					<li><strong>Annual Out-of-Pocket Cap:</strong> $2,400 for covered Part D drugs in 2027 (up from $2,100 in 2026); maximum standard deductible is $700.</li>
+					<li><strong>Eliquis vs. Xarelto:</strong> Eliquis remains on every Part D formulary in 2027 (CMS negotiated MFP $237.25/30 days). CMS deselected Xarelto effective Jan 1, 2027 — several plans dropped brand Xarelto 10/15/20 mg from their 2027 formularies, so verify exact plan coverage before discharge.</li>
+					<li><strong>Negotiated Inhaler Prices (Jan 1, 2027):</strong> CMS negotiated MFPs take effect for <strong>Trelegy Ellipta ($175/30 days)</strong> and <strong>Breo Ellipta ($67/30 days)</strong>; <strong>Anoro Ellipta ($130/30 days)</strong> takes effect Jan 1, 2028.</li>
+					<li><strong>Official Plan Finder:</strong> Always verify real-time plan formularies at <a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">Medicare.gov Plan Finder ↗</a>.</li>
+				</ul>
+				<p style="margin-top:1rem;font-size:0.9rem;color:var(--ink-muted);">Additional state Medicare comparisons available upon request via <a href="mailto:MagicMedsRx@gmail.com">MagicMedsRx@gmail.com</a>.</p>
+			</section>
+		</main>
 
 		<footer id="footerContainer"></footer>
 
-		<!-- Only increment the last digit -->
-		<script src="./js/pdf_decorations.js?v=0.1.0"></script>
-		<script
-			src="./js/include.js?v=0.1.4"
-			onload="mkNavBar();mkFooter();fillMedicareLinks();"
-		></script>
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();fillMedicareLinks();"></script>
 	</body>
 </html>

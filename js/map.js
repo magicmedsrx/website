@@ -8,7 +8,7 @@ async function initializeMap() {
 	svg.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink');
 	svg.setAttribute('preserveAspectRatio', 'xMinYMin');
 
-	const statesJSONLocation = '../map/states.json?v=0.1.0';
+	const statesJSONLocation = './map/states.json?v=1.0.0';
 	const states = await statesFromJSON(statesJSONLocation);
 
 	if (!states) {
@@ -16,6 +16,12 @@ async function initializeMap() {
 		stateName.textContent = 'Failed to load the map data.';
 		return;
 	}
+
+	window.__magicStates = states;
+	window.selectStateByAbbr = (abbr) => {
+		const el = document.getElementById(abbr);
+		if (el) el.dispatchEvent(new Event('click'));
+	};
 
 	states.forEach((state) => {
 		const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');

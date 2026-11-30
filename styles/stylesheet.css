@@ -1,86 +1,1224 @@
-/* if ANY changes are made in this file increment the version number in all html files, !important */
+/* Magic Meds Rx — Unified Modern Stylesheet (v1.0.0)
+ * Preserves brand palette: Warm Sand (#efdecd), Brand Teal (#428589 / #00676b), Soft Sky (#94cffb)
+ */
 
-/* declared all variables here */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
 :root {
-	--backGroundColor: #efdecd;
-	--lightBlue: #94cffb;
-	--darkBlue: #428589;
-	--almostWhite: #f5f5f5;
-	--almostBlack: #333;
+	--sand: #efdecd;
+	--sand-light: #f8f1e9;
+	--sand-dark: #e2cbb4;
+	--teal: #428589;
+	--teal-deep: #00676b;
+	--teal-darker: #004f52;
+	--teal-soft: #e4f1f2;
+	--sky: #94cffb;
+	--sky-soft: #e8f5fe;
+	--white: #ffffff;
+	--ink: #1b2829;
+	--ink-muted: #4b5c5e;
+	--border: rgba(66, 133, 137, 0.22);
+	--border-strong: rgba(0, 103, 107, 0.35);
+	--amber-bg: #fff6e5;
+	--amber-border: #e6a83a;
+	--amber-text: #7c4d03;
+	--red-bg: #fdeeee;
+	--red-border: #d96b6b;
+	--red-text: #8c2222;
+	--green-bg: #e7f6ee;
+	--green-text: #166534;
 
-	--fs-700: 2.5rem;
-	--fs-600: 1.5rem;
-	--fs-500: 1.25rem;
-	--fs-400: 1rem;
-	--fs-300: 0.5rem;
+	--radius-sm: 8px;
+	--radius-md: 14px;
+	--radius-lg: 22px;
+	--shadow-sm: 0 2px 8px rgba(27, 40, 41, 0.06);
+	--shadow-md: 0 8px 24px rgba(27, 40, 41, 0.09);
+	--shadow-lg: 0 14px 36px rgba(27, 40, 41, 0.13);
 
-	--radius: 30px;
+	--font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+	--font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
 }
 
-@media only screen and (min-width: 700px) {
-	:root {
-		--fs-600: 2.25rem;
-		--fs-500: 2rem;
-		--fs-400: 1.5rem;
-		--fs-300: 1.25rem;
-	}
+*, *::before, *::after {
+	box-sizing: border-box;
 }
 
-/* multi page styles */
+html {
+	scroll-behavior: smooth;
+}
 
 body {
 	margin: 0;
 	padding: 0;
-	background-color: var(--backGroundColor);
-	font-family: 'Heebo', sans-serif;
+	background-color: var(--sand);
+	color: var(--ink);
+	font-family: var(--font-sans);
+	font-size: 16px;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
 }
 
-nav {
-	background-color: var(--darkBlue);
-	display: flex;
-	justify-content: center;
-	position: -webkit-sticky; /* Safari */
+h1, h2, h3, h4 {
+	font-family: var(--font-display);
+	color: var(--teal-deep);
+	line-height: 1.25;
+	margin-top: 0;
+}
+
+a {
+	color: var(--teal-deep);
+	text-decoration: none;
+	transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+}
+
+a:hover {
+	color: var(--teal-darker);
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* =====================================================
+   Navigation Bar
+===================================================== */
+nav#navContainer {
+	background-color: var(--teal);
 	position: sticky;
 	top: 0;
 	width: 100%;
-	border-bottom: 2px solid #111;
-	z-index: 1;
+	z-index: 100;
+	border-bottom: 2px solid var(--teal-darker);
+	box-shadow: 0 2px 12px rgba(0, 79, 82, 0.18);
 }
 
-nav > a {
-	color: #000;
+.nav-inner {
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 0.65rem 1.25rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.nav-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
+	color: var(--white) !important;
+	font-family: var(--font-display);
+	font-weight: 800;
+	font-size: 1.15rem;
+	letter-spacing: 0.01em;
+}
+
+.nav-brand img {
+	width: 34px;
+	height: 34px;
+	border-radius: 8px;
+	object-fit: cover;
+	border: 1.5px solid rgba(255, 255, 255, 0.5);
+}
+
+.nav-toggle {
+	display: none;
+	background: rgba(255, 255, 255, 0.16);
+	color: var(--white);
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: var(--radius-sm);
+	padding: 0.45rem 0.75rem;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.nav-links {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+}
+
+.nav-links a {
+	color: var(--white);
+	font-size: 0.92rem;
+	font-weight: 600;
+	padding: 0.45rem 0.75rem;
+	border-radius: var(--radius-sm);
+	white-space: nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.nav-active {
+	background-color: var(--sand);
+	color: var(--teal-darker);
+}
+
+.nav-links a.nav-training {
+	background-color: rgba(148, 207, 251, 0.25);
+	border: 1px solid rgba(148, 207, 251, 0.6);
+}
+
+#logOut {
+	background-color: var(--sand);
+	color: var(--teal-darker);
+	border: none;
+	border-radius: var(--radius-sm);
+	padding: 0.42rem 0.8rem;
+	font-size: 0.88rem;
+	font-weight: 700;
+	cursor: pointer;
+	margin-left: 0.35rem;
+}
+
+#logOut:hover {
+	background-color: var(--white);
+}
+
+@media (max-width: 860px) {
+	.nav-toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+	}
+
+	.nav-links {
+		display: none;
+		width: 100%;
+		flex-direction: column;
+		align-items: stretch;
+		padding-top: 0.5rem;
+		border-top: 1px solid rgba(255, 255, 255, 0.2);
+	}
+
+	.nav-links.open {
+		display: flex;
+	}
+
+	.nav-links a {
+		padding: 0.65rem 0.85rem;
+		text-align: left;
+	}
+
+	#logOut {
+		margin: 0.4rem 0 0 0;
+		padding: 0.6rem;
+	}
+}
+
+/* =====================================================
+   Layout & Cards
+===================================================== */
+.page-wrap {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 2rem 1.25rem 3.5rem;
+}
+
+.page-wrap.wide {
+	max-width: 1280px;
+}
+
+.card {
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	padding: 1.75rem 2rem;
+	box-shadow: var(--shadow-sm);
+	margin-bottom: 1.5rem;
+}
+
+.card-sand {
+	background: var(--sand-light);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	padding: 1.75rem 2rem;
+	margin-bottom: 1.5rem;
+}
+
+.card-teal {
+	background: linear-gradient(135deg, var(--teal) 0%, var(--teal-deep) 100%);
+	color: var(--white);
+	border-radius: var(--radius-lg);
+	padding: 2rem 2.25rem;
+	box-shadow: var(--shadow-md);
+	margin-bottom: 1.75rem;
+}
+
+.card-teal h1,
+.card-teal h2,
+.card-teal h3 {
+	color: var(--white);
+}
+
+.card-teal a {
+	color: var(--sky);
+	text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.45rem;
+	padding: 0.65rem 1.25rem;
+	border-radius: var(--radius-sm);
+	font-weight: 600;
+	font-size: 0.95rem;
+	border: 1.5px solid transparent;
+	cursor: pointer;
 	text-decoration: none;
-	margin: 0 10px;
-	font-size: var(--fs-400);
-	z-index: 1;
+	transition: all 0.16s ease;
 }
 
-nav > a:hover {
-	background-color: var(--backGroundColor);
-	border-radius: 3px;
+.btn-primary {
+	background-color: var(--teal-deep);
+	color: var(--white);
 }
 
-@media only screen and (max-width: 460px) {
-	nav {
-		display: block;
-		position: relative;
-		padding: 10px 0;
-	}
+.btn-primary:hover {
+	background-color: var(--teal-darker);
+	color: var(--white);
+	transform: translateY(-1px);
+}
 
-	nav > a,
-	nav > div > a {
+.btn-secondary {
+	background-color: var(--teal-soft);
+	color: var(--teal-darker);
+	border-color: var(--border-strong);
+}
+
+.btn-secondary:hover {
+	background-color: var(--teal);
+	color: var(--white);
+}
+
+.btn-outline {
+	background-color: transparent;
+	color: var(--teal-deep);
+	border-color: var(--teal);
+}
+
+.btn-outline:hover {
+	background-color: var(--teal-soft);
+	color: var(--teal-darker);
+}
+
+.btn-sm {
+	padding: 0.42rem 0.82rem;
+	font-size: 0.85rem;
+}
+
+/* Badges / Pills */
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.22rem 0.62rem;
+	border-radius: 999px;
+	font-size: 0.78rem;
+	font-weight: 700;
+	line-height: 1.3;
+	white-space: nowrap;
+}
+
+.badge-teal { background: var(--teal-soft); color: var(--teal-darker); }
+.badge-sky { background: var(--sky-soft); color: #0c4a6e; }
+.badge-amber { background: var(--amber-bg); color: var(--amber-text); border: 1px solid var(--amber-border); }
+.badge-red { background: var(--red-bg); color: var(--red-text); border: 1px solid var(--red-border); }
+.badge-green { background: var(--green-bg); color: var(--green-text); }
+
+/* Callout Boxes */
+.callout {
+	border-radius: var(--radius-md);
+	padding: 1rem 1.25rem;
+	margin: 1rem 0;
+	border-left: 4px solid var(--teal-deep);
+	background: var(--teal-soft);
+	font-size: 0.94rem;
+}
+
+.callout-amber {
+	border-left-color: var(--amber-border);
+	background: var(--amber-bg);
+	color: var(--amber-text);
+}
+
+.callout-red {
+	border-left-color: var(--red-border);
+	background: var(--red-bg);
+	color: var(--red-text);
+}
+
+/* =====================================================
+   Home Page (index.html)
+===================================================== */
+.hero {
+	display: grid;
+	grid-template-columns: 280px 1fr;
+	gap: 2.25rem;
+	align-items: center;
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	padding: 2.25rem;
+	box-shadow: var(--shadow-md);
+	margin-bottom: 2rem;
+}
+
+.hero-logo {
+	width: 100%;
+	max-width: 280px;
+	border-radius: var(--radius-md);
+	display: block;
+	margin: 0 auto;
+}
+
+.hero h1 {
+	font-size: clamp(1.75rem, 3vw, 2.35rem);
+	margin-bottom: 0.75rem;
+	color: var(--teal-darker);
+}
+
+.hero-lead {
+	font-size: 1.08rem;
+	color: var(--ink-muted);
+	margin: 0 0 1.35rem 0;
+}
+
+.hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+@media (max-width: 760px) {
+	.hero {
+		grid-template-columns: 1fr;
 		text-align: center;
-		display: block;
-		width: 50%;
-		margin: 4px auto;
-		border-bottom: 1px solid var(--backGroundColor);
-		font-size: var(--fs-500);
+		padding: 1.5rem;
 	}
+	.hero-actions {
+		justify-content: center;
+	}
+}
 
-	nav > a:last-child {
-		border-bottom: none;
-		margin: auto;
+.feature-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 1.15rem;
+	margin-bottom: 2rem;
+}
+
+.feature-card {
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	padding: 1.35rem 1.4rem;
+	box-shadow: var(--shadow-sm);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 0.6rem;
+	transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.feature-card:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--shadow-md);
+	border-color: var(--teal);
+}
+
+.feature-card h3 {
+	margin: 0;
+	font-size: 1.12rem;
+	color: var(--teal-deep);
+}
+
+.feature-card p {
+	margin: 0;
+	font-size: 0.94rem;
+	color: var(--ink-muted);
+}
+
+.feature-card .feature-cta {
+	font-weight: 700;
+	font-size: 0.9rem;
+	color: var(--teal-deep);
+	margin-top: 0.35rem;
+}
+
+.start-grid {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	gap: 1.75rem;
+	align-items: center;
+}
+
+.start-grid img {
+	border-radius: var(--radius-md);
+	border: 2px solid var(--border-strong);
+	width: 100%;
+	object-fit: cover;
+}
+
+@media (max-width: 780px) {
+	.start-grid {
+		grid-template-columns: 1fr;
 	}
+}
+
+.drug-logo-grid {
+	background: var(--white);
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-lg);
+	padding: 1.75rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 1.35rem;
+	align-items: center;
+	justify-items: center;
+	box-shadow: var(--shadow-sm);
+}
+
+.drug-logo-grid img {
+	max-height: 68px;
+	width: auto;
+	object-fit: contain;
+	transition: transform 0.18s ease;
+}
+
+.drug-logo-grid img:hover {
+	transform: scale(1.06);
+}
+
+/* =====================================================
+   About Page
+===================================================== */
+.about-story {
+	display: grid;
+	grid-template-columns: 260px 1fr;
+	gap: 2rem;
+	align-items: start;
+}
+
+.about-photo {
+	width: 100%;
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-md);
+	border: 3px solid var(--teal);
+}
+
+@media (max-width: 740px) {
+	.about-story {
+		grid-template-columns: 1fr;
+	}
+	.about-photo {
+		max-width: 260px;
+		margin: 0 auto;
+		display: block;
+	}
+}
+
+.section-heading {
+	font-size: 1.55rem;
+	color: var(--teal-darker);
+	margin-bottom: 0.75rem;
+	padding-bottom: 0.45rem;
+	border-bottom: 2px solid var(--teal-soft);
+}
+
+/* =====================================================
+   Institutional Login & Directory (institution.html)
+===================================================== */
+.login-shell {
+	max-width: 440px;
+	margin: 3.5rem auto;
+	background: var(--white);
+	border: 1px solid var(--border-strong);
+	border-radius: var(--radius-lg);
+	padding: 2.25rem 2rem;
+	box-shadow: var(--shadow-lg);
+	text-align: center;
+}
+
+.login-shell img {
+	width: 110px;
+	height: 110px;
+	border-radius: var(--radius-md);
+	margin-bottom: 1rem;
+}
+
+.login-shell h1 {
+	font-size: 1.55rem;
+	margin-bottom: 0.35rem;
+}
+
+.login-shell p {
+	color: var(--ink-muted);
+	font-size: 0.92rem;
+	margin-bottom: 1.35rem;
+}
+
+.login-field {
+	width: 100%;
+	padding: 0.75rem 0.95rem;
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	font-size: 1rem;
+	margin-bottom: 0.85rem;
+	font-family: var(--font-sans);
+	text-align: left;
+}
+
+.login-field:focus {
+	outline: none;
+	border-color: var(--teal-deep);
+	box-shadow: 0 0 0 3px rgba(66, 133, 137, 0.2);
+}
+
+.login-error {
+	color: var(--red-text);
+	background: var(--red-bg);
+	border: 1px solid var(--red-border);
+	border-radius: var(--radius-sm);
+	padding: 0.55rem 0.8rem;
+	font-size: 0.88rem;
+	margin-bottom: 0.9rem;
+	display: none;
+}
+
+/* Institutional Workspace */
+.inst-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	background: linear-gradient(135deg, var(--teal) 0%, var(--teal-darker) 100%);
+	color: var(--white);
+	padding: 1.5rem 1.75rem;
+	border-radius: var(--radius-lg);
+	margin-bottom: 1.25rem;
+	box-shadow: var(--shadow-md);
+}
+
+.inst-header h1 {
+	color: var(--white);
+	font-size: 1.6rem;
+	margin: 0 0 0.25rem 0;
+}
+
+.inst-header p {
+	margin: 0;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 0.93rem;
+}
+
+.inst-header-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.55rem;
+}
+
+.inst-header .btn-light {
+	background: rgba(255, 255, 255, 0.16);
+	color: var(--white);
+	border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.inst-header .btn-light:hover {
+	background: var(--sand);
+	color: var(--teal-darker);
+}
+
+/* Sticky Tab & Search Bar */
+.inst-toolbar {
+	position: sticky;
+	top: 57px;
+	z-index: 60;
+	background: rgba(239, 222, 205, 0.96);
+	backdrop-filter: blur(8px);
+	padding: 0.75rem 0 0.85rem;
+	margin-bottom: 1.15rem;
+	border-bottom: 1px solid var(--border);
+}
+
+.inst-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-bottom: 0.75rem;
+}
+
+.inst-tab {
+	background: var(--white);
+	color: var(--teal-darker);
+	border: 1.5px solid var(--border-strong);
+	border-radius: 999px;
+	padding: 0.5rem 1rem;
+	font-size: 0.9rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+
+.inst-tab:hover {
+	background: var(--teal-soft);
+}
+
+.inst-tab.active {
+	background: var(--teal-deep);
+	color: var(--white);
+	border-color: var(--teal-deep);
+}
+
+.search-controls {
+	display: grid;
+	grid-template-columns: 1fr auto auto auto;
+	gap: 0.6rem;
+	align-items: center;
+}
+
+@media (max-width: 820px) {
+	.search-controls {
+		grid-template-columns: 1fr;
+	}
+	.inst-toolbar {
+		position: static;
+	}
+}
+
+.search-input {
+	width: 100%;
+	padding: 0.72rem 1rem;
+	border: 2px solid var(--teal);
+	border-radius: var(--radius-sm);
+	font-size: 1rem;
+	background: var(--white);
+	color: var(--ink);
+	font-family: var(--font-sans);
+}
+
+.search-input:focus {
+	outline: none;
+	border-color: var(--teal-darker);
+	box-shadow: 0 0 0 3px rgba(66, 133, 137, 0.22);
+}
+
+.filter-select {
+	padding: 0.72rem 0.85rem;
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	font-size: 0.92rem;
+	background: var(--white);
+	color: var(--ink);
+	font-family: var(--font-sans);
+}
+
+.toggle-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	font-size: 0.88rem;
+	font-weight: 600;
+	color: var(--ink);
+	background: var(--white);
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	padding: 0.65rem 0.8rem;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+/* A-Z Jump Bar */
+.az-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+	margin-top: 0.65rem;
+}
+
+.az-btn {
+	min-width: 28px;
+	height: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	font-size: 0.8rem;
+	font-weight: 700;
+	color: var(--teal-deep);
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.az-btn:hover {
+	background: var(--teal-deep);
+	color: var(--white);
+}
+
+/* All-Medications Directory Grid (Fast visual scan + Ctrl+F friendly) */
+.letter-section {
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	padding: 1.1rem 1.35rem;
+	margin-bottom: 1rem;
+	box-shadow: var(--shadow-sm);
+	scroll-margin-top: 195px;
+}
+
+.letter-heading {
+	font-size: 1.25rem;
+	color: var(--teal-darker);
+	margin: 0 0 0.75rem 0;
+	padding-bottom: 0.35rem;
+	border-bottom: 2px solid var(--teal-soft);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.med-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+	gap: 0.6rem;
+}
+
+.med-row {
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	padding: 0.6rem 0.8rem;
+	background: var(--sand-light);
+	display: flex;
+	flex-direction: column;
+	gap: 0.32rem;
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.med-row:hover {
+	border-color: var(--teal);
+	background: var(--white);
+}
+
+.med-row.removed {
+	background: #f6f2f2;
+	border-color: #e4cccc;
+	opacity: 0.78;
+}
+
+.med-title {
+	font-weight: 700;
+	font-size: 0.94rem;
+	color: var(--ink);
+	line-height: 1.3;
+}
+
+.med-row.removed .med-title {
+	text-decoration: line-through;
+	color: var(--red-text);
+}
+
+.med-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.35rem;
+	font-size: 0.8rem;
+	color: var(--ink-muted);
+}
+
+.med-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin-top: 0.2rem;
+}
+
+.med-actions a,
+.med-actions button {
+	font-size: 0.78rem;
+	font-weight: 700;
+	padding: 0.25rem 0.58rem;
+	border-radius: 6px;
+	border: 1px solid var(--border-strong);
+	background: var(--white);
+	color: var(--teal-deep);
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.med-actions a.primary-link {
+	background: var(--teal-deep);
+	color: var(--white);
+	border-color: var(--teal-deep);
+}
+
+.med-actions a.primary-link:hover {
+	background: var(--teal-darker);
+}
+
+/* Manufacturer Program Cards */
+.program-card {
+	background: var(--white);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	padding: 1.4rem 1.6rem;
+	margin-bottom: 1.15rem;
+	box-shadow: var(--shadow-sm);
+	scroll-margin-top: 195px;
+}
+
+.program-card-head {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 0.85rem;
+	padding-bottom: 0.85rem;
+	border-bottom: 1.5px solid var(--teal-soft);
+	margin-bottom: 0.9rem;
+}
+
+.program-card-head h2 {
+	margin: 0 0 0.25rem 0;
+	font-size: 1.28rem;
+	color: var(--teal-darker);
+}
+
+.program-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin-top: 0.45rem;
+}
+
+.program-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0.85rem 0;
+}
+
+.program-med-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin-top: 0.75rem;
+}
+
+.med-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.32rem 0.68rem;
+	border-radius: 8px;
+	font-size: 0.84rem;
+	font-weight: 600;
+	background: var(--sand-light);
+	border: 1px solid var(--border);
+	color: var(--ink);
+}
+
+a.med-chip:hover {
+	background: var(--teal-soft);
+	border-color: var(--teal);
+	color: var(--teal-darker);
+}
+
+.med-chip.removed {
+	text-decoration: line-through;
+	color: var(--red-text);
+	background: var(--red-bg);
+	border-color: var(--red-border);
+}
+
+details.program-details {
+	margin-top: 0.8rem;
+	background: var(--sand-light);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	padding: 0.65rem 0.95rem;
+}
+
+details.program-details summary {
+	font-weight: 700;
+	font-size: 0.9rem;
+	color: var(--teal-deep);
+	cursor: pointer;
+}
+
+details.program-details pre {
+	white-space: pre-wrap;
+	font-family: var(--font-sans);
+	font-size: 0.88rem;
+	margin: 0.5rem 0 0 0;
+	color: var(--ink);
+}
+
+/* Tables (FPL, Inhalers, Copay) */
+.table-wrap {
+	overflow-x: auto;
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	background: var(--white);
+	margin: 1rem 0;
+}
+
+table.data-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.91rem;
+}
+
+table.data-table th {
+	background: var(--teal);
+	color: var(--white);
+	text-align: left;
+	padding: 0.7rem 0.85rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+table.data-table td {
+	padding: 0.62rem 0.85rem;
+	border-bottom: 1px solid var(--border);
+	vertical-align: top;
+}
+
+table.data-table tbody tr:nth-child(even) {
+	background: var(--sand-light);
+}
+
+table.data-table tbody tr:hover {
+	background: var(--teal-soft);
+}
+
+/* FPL Calculator */
+.fpl-calc-box {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 1rem;
+	align-items: end;
+	background: var(--sand-light);
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-md);
+	padding: 1.25rem;
+	margin-bottom: 1.25rem;
+}
+
+.fpl-calc-box label {
+	display: block;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: var(--teal-darker);
+	margin-bottom: 0.35rem;
+}
+
+.fpl-result {
+	background: var(--white);
+	border: 1.5px solid var(--teal);
+	border-radius: var(--radius-md);
+	padding: 1.15rem 1.35rem;
+	margin-bottom: 1.35rem;
+}
+
+/* Modal for quick manufacturer view */
+.modal-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(20, 32, 33, 0.58);
+	z-index: 200;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+}
+
+.modal-backdrop.open {
+	display: flex;
+}
+
+.modal-dialog {
+	background: var(--white);
+	border-radius: var(--radius-lg);
+	max-width: 780px;
+	width: 100%;
+	max-height: 88vh;
+	overflow-y: auto;
+	padding: 1.6rem 1.8rem;
+	box-shadow: var(--shadow-lg);
+	position: relative;
+}
+
+.modal-close {
+	position: sticky;
+	top: 0;
+	float: right;
+	background: var(--sand);
+	color: var(--teal-darker);
+	border: none;
+	border-radius: 999px;
+	width: 34px;
+	height: 34px;
+	font-size: 1.15rem;
+	font-weight: 800;
+	cursor: pointer;
+}
+
+/* =====================================================
+   Medicare / Medicaid / VA / UniteUs / GoodRx Pages
+===================================================== */
+.split-hero {
+	display: grid;
+	grid-template-columns: 240px 1fr;
+	gap: 2rem;
+	align-items: center;
+}
+
+.split-hero img {
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-sm);
+	border: 2px solid var(--border-strong);
+}
+
+@media (max-width: 720px) {
+	.split-hero {
+		grid-template-columns: 1fr;
+		text-align: center;
+	}
+	.split-hero img {
+		max-width: 240px;
+		margin: 0 auto;
+	}
+}
+
+.link-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	margin-top: 1rem;
+}
+
+.action-tile {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	background: var(--sand-light);
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-md);
+	padding: 1rem 1.25rem;
+	font-weight: 700;
+	font-size: 1.05rem;
+	color: var(--teal-darker);
+}
+
+.action-tile:hover {
+	background: var(--teal-deep);
+	color: var(--white);
+	border-color: var(--teal-deep);
+}
+
+/* Medicaid Map */
+#mapContainer {
+	display: block;
+	text-align: center;
+	margin: 1rem 0;
+}
+
+#mapContainer svg {
+	width: clamp(300px, 78%, 760px);
+	height: auto;
+}
+
+.state {
+	fill: #d5cfc8;
+	stroke: #ffffff;
+	stroke-width: 1;
+	transition: fill 0.15s ease;
+	cursor: pointer;
+}
+
+.abbrText {
+	fill: var(--ink);
+	font-weight: 700;
+	pointer-events: none;
+}
+
+.hovered {
+	fill: var(--teal);
+}
+
+.active {
+	fill: var(--teal-darker);
+}
+
+.quick-states {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.55rem;
+	margin: 0.75rem 0 1.25rem;
+}
+
+.medicaidLinks {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	align-items: center;
+	margin-top: 0.75rem;
+}
+
+.medicaidLinks a {
+	display: inline-flex;
+	padding: 0.6rem 1.15rem;
+	background: var(--teal-deep);
+	color: var(--white);
+	border-radius: var(--radius-sm);
+	font-weight: 700;
+}
+
+.medicaidLinks a:hover {
+	background: var(--teal-darker);
+	color: var(--white);
+}
+
+/* GoodRx & Cost Plus */
+.savings-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 1.5rem;
+}
+
+.savings-card img {
+	display: block;
+	max-height: 110px;
+	width: auto;
+	margin: 0 auto 1rem;
+	border-radius: var(--radius-sm);
+}
+
+.savings-card ol {
+	padding-left: 1.35rem;
+	margin: 0.75rem 0 0 0;
+}
+
+.savings-card li {
+	margin-bottom: 0.4rem;
+}
+
+/* PDF viewer */
+#iframeContainer {
+	width: 100%;
+	height: calc(100vh - 60px);
 }
 
 iframe {
@@ -89,365 +1227,52 @@ iframe {
 	height: 100%;
 }
 
-footer {
-	color: #000;
-	font-size: var(--fs-400);
+.pdfError {
+	padding: 3rem;
 	text-align: center;
-	margin: 20px;
+	color: var(--red-text);
 }
 
-hr {
-	border: 1px solid var(--darkBlue);
-	width: clamp(100px, 20%, 90%);
-	margin: 5vh auto 20px auto;
+/* Registration Form */
+.registrationForm {
+	width: 100%;
+	max-width: 720px;
+	height: 2350px;
+	border: 2px solid var(--border-strong);
+	border-radius: var(--radius-md);
+	background: var(--white);
+	display: block;
+	margin: 0 auto;
 }
 
-.container {
+/* Footer */
+footer#footerContainer {
+	border-top: 2px solid var(--border);
+	background: var(--sand-light);
+	color: var(--ink-muted);
+	text-align: center;
+	padding: 2rem 1.25rem;
+	margin-top: 2rem;
+	font-size: 0.92rem;
+}
+
+.footer-inner {
+	max-width: 1120px;
+	margin: 0 auto;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	margin: auto;
-	padding: 0 5px;
-	width: clamp(100px, calc(100% - 10px), 1000px);
-	color: #000;
+	gap: 0.5rem;
 }
 
-.center {
-	display: block;
-	margin-left: auto;
-	margin-right: auto;
-	color: #000;
-}
-
-.logo {
-	width: clamp(100px, 100%, 600px);
-	height: clamp(100px, 100%, 600px);
-}
-
-.blackBackground {
-	background-color: #000;
-}
-
-.darkBlue {
-	color: var(--darkBlue);
-}
-
-.bigLink {
-	font-size: var(--fs-500);
-	margin: 20px;
-}
-
-.text400 {
-	font-size: var(--fs-400);
-}
-
-/* index.html */
-.indexInfo {
-	padding: 0 10px;
-	font-size: var(--fs-400);
-	background-color: var(--darkBlue);
-	color: #000;
-	border-radius: var(--radius);
-}
-
-.indexInfo > h3 {
-	margin-bottom: 20px;
-	padding: 0 5px;
-}
-
-.indexInfo > ol {
-	padding: 20px;
-}
-
-@media only screen and (min-width: 600px) {
-	.indexInfo > ol {
-		padding: 30px;
-	}
-}
-
-.video {
-	margin-top: 20px;
-	border: 3px solid var(--darkBlue);
-	border-radius: var(--radius);
-	width: clamp(100px, calc(100% - 6px), 1000px);
-	height: 30vh;
-	padding: 0;
-}
-
-@media only screen and (min-width: 600px) {
-	.video {
-		height: 50vh;
-	}
-}
-
-.guideInfoContainer {
-	position: relative;
-	margin-top: 20px;
-	width: calc(100% - 6px);
-	height: 400;
-}
-
-.pillImg {
-	margin: -3px;
-	border: 3px solid var(--almostBlack);
-	border-radius: var(--radius);
-	opacity: 0.75;
-}
-
-.guideInfoText {
-	color: #000;
-	position: absolute;
-	top: 0;
-	padding: 0 10px;
-	font-size: var(--fs-400);
-}
-
-.drugImgContainer {
-	background-color: #fff;
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-	margin-top: 18px;
-	grid-gap: 20px;
-	width: calc(100% - 46px);
-	border: 3px solid var(--darkBlue);
-	border-radius: var(--radius);
-	padding: 20px;
-}
-
-.drugImgContainer > img {
-	width: clamp(100px, 250px, 400px);
-	margin: auto;
-}
-
-/* about.html */
-.justifyText {
-	color: #000;
-	text-align: justify;
-	font-size: var(--fs-500);
-	padding: 0 10px;
-}
-
-.centerTitle {
-	color: var(--darkBlue);
-	text-align: center;
-	font-size: var(--fs-700);
-}
-
-.aboutImage {
-	width: clamp(100px, 40vw, 400px);
-	height: clamp(150px, 40vh, 600px);
-	float: left;
-	margin-right: 40px;
-	border-radius: var(--radius);
-}
-
-/* institution.html */
-
-#logOut {
-	display: none;
-	font-size: var(--fs-300);
-	margin-left: 10px;
-	background-color: var(--backGroundColor);
-}
-
-#logOut:hover {
-	background-color: var(--darkBlue);
-	color: var(--backGroundColor);
-}
-
-form > h1 {
-	text-align: center;
-	font-size: var(--fs-500);
-	margin-top: 50px;
-}
-
-input {
-	text-align: center;
-	font-size: var(--fs-500);
-	margin-top: 10px;
-}
-
-/* register.html */
-.registrationForm {
-	width: 97vw;
-	height: 2570px;
-	border: 3px solid var(--darkBlue);
-	border-radius: var(--radius);
-}
-
-@media only screen and (min-width: 600px) {
-	.registrationForm {
-		width: 700px;
-		height: 2400px;
-	}
-}
-
-/* hipaa.html */
-.container > .hipaa {
-	margin-top: 60px;
-}
-
-/* medicare.html */
-.floridaImage {
-	padding: 10px;
-	width: 35%;
-	height: 30%;
-	border-radius: var(--radius);
-}
-
-.medicareStates {
-	padding-top: 7%;
-}
-
-/* viewer.pdf */
-.pdfError {
-	padding: 5%;
-	font-size: var(--fs-500);
-	color: #000;
-	text-align: center;
-}
-
-#iframeContainer {
-	width: 100%;
-	height: 97vh;
-}
-
-/* medicaid.html (map) */
-
-svg {
-	width: clamp(400px, 60%, 100%);
-	height: auto;
-}
-
-.state {
-	fill: #ccc;
-}
-
-.abbrText {
-	fill: #000;
-}
-
-.hovered {
-	fill: #279d21;
-	stroke-width: 2;
-}
-
-.active {
-	fill: #94068d;
-	stroke-width: 2;
-}
-
-.medicaidLinks {
+.footer-links {
 	display: flex;
-	flex-direction: column;
-	text-align: center;
-	margin-top: var(--fs-300);
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1rem;
+	margin-top: 0.35rem;
 }
 
-#stateLinks {
-	color: #000;
-	font-size: var(--fs-400);
+.footer-links a {
+	font-weight: 600;
 }
-
-#stateName {
-	font-size: var(--fs-500);
-	padding: 0;
-	margin: 0;
-}
-
-#mapContainer {
-	display: block;
-	text-align: center;
-}
-
-.uniteusSection {
-    margin-top: 40px;
-}
-
-.floridaImage,
-.bigLink {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-}
-
-ol, h3, p {
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: left;
-}
-/* =====================================================
-   GoodRx & Cost Plus Drugs Page Styling
-   Professional Layout – Centered, Responsive, Clean
-===================================================== */
-
-.goodrx,
-.costplus {
-    text-align: center;
-    margin: 80px auto;
-    padding: 0 20px;
-}
-
-/* Logo Images */
-.goodrx img,
-.costplus img {
-    display: block;
-    margin: 0 auto 30px auto;
-    width: 100%;
-    max-width: 520px;     /* Controls logo size */
-    height: auto;
-    border-radius: 16px;
-    transition: transform 0.25s ease;
-}
-
-/* Subtle professional hover effect */
-.goodrx img:hover,
-.costplus img:hover {
-    transform: scale(1.03);
-}
-
-/* Section Headline Links */
-.goodrx .bigLink,
-.costplus .bigLink {
-    display: inline-block;
-    font-size: 32px;
-    font-weight: 700;
-    text-decoration: none;
-    margin-bottom: 25px;
-    color: #00676b;              /* Your brand teal */
-    transition: color 0.2s ease;
-}
-
-.goodrx .bigLink:hover,
-.costplus .bigLink:hover {
-    color: #004f52;
-    text-decoration: underline;
-}
-
-/* Section Descriptions */
-.goodrx h3,
-.costplus h3 {
-    max-width: 750px;
-    margin: 0 auto 25px auto;
-    font-weight: 500;
-    line-height: 1.6;
-    text-align: left;
-}
-
-/* Ordered Lists */
-.goodrx ol,
-.costplus ol {
-    max-width: 750px;
-    margin: 0 auto;
-    padding-left: 20px;
-    text-align: left;
-    line-height: 1.6;
-}
-
-/* Extra spacing between the two sections */
-.costplus {
-    border-top: 1px solid #d6d6d6;
-    padding-top: 80px;
-}
-/* if ANY changes are made in this file increment the version number in all html files, !important */
