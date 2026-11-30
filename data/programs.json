@@ -295,7 +295,7 @@
           "name": "IMBRUVICA (ibrutinib)$",
           "covered": true,
           "group": null,
-          "url": "https://www.imbruvicahcp.com/by-your-side-enrollment-form",
+          "url": "https://www.imbruvicahcp.com/prescription-and-enrollment-form.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -985,7 +985,7 @@
       "applicationLinks": [
         {
           "label": "Azurity (Arbor) Application / Portal",
-          "url": "https://azurity.com/patient-assistance/",
+          "url": "https://azurity.com/",
           "auditStatus": 404
         },
         {
@@ -1064,14 +1064,14 @@
           "name": "Konvomep (omeprazole) oral suspension",
           "covered": true,
           "group": null,
-          "url": "https://konvomep.azuritysolutions.com/wp-content/uploads/sites/8/2024/06/KONVOMEP_Patient_Enrollment_Form.pdf",
+          "url": "https://konvomep.com/",
           "diseaseStates": []
         },
         {
           "name": "Myhibbin (mycophenolate) oral suspension",
           "covered": true,
           "group": null,
-          "url": "https://myhibbin.azuritysolutions.com/wp-content/uploads/sites/15/2024/10/Myhibbin_PAP_Enrollment_Form.pdf",
+          "url": "https://myhibbin.com/",
           "diseaseStates": []
         },
         {
@@ -1162,7 +1162,7 @@
       "applicationLinks": [
         {
           "label": "Astellas Application / Portal",
-          "url": "https://www.astellaspharmasupportsolutions.com/products/xtandi/forms_documents.aspx",
+          "url": "https://www.astellaspharmasupportsolutions.com/patient/xtandi",
           "auditStatus": 404
         }
       ],
@@ -1180,7 +1180,7 @@
           "name": "Xtandi (enzalutamide)",
           "covered": true,
           "group": null,
-          "url": "https://www.astellaspharmasupportsolutions.com/docs/xtandi/XSS_Patient_Enrollment_Form.pdf",
+          "url": "https://www.astellaspharmasupportsolutions.com/patient/xtandi",
           "diseaseStates": [
             "Oncology"
           ]
@@ -1503,9 +1503,8 @@
       ],
       "applicationLinks": [
         {
-          "label": "Axsome Application / Portal",
-          "url": "https://www.axsomeproviderportal.com/axsomeprovider/s/login/?ec=302&startURL=%2Faxsomeprovider%2Fs%2F",
-          "auditStatus": 200
+          "label": "Axsome OnMySide Access & Affordability",
+          "url": "https://www.axsomeonmyside.com/access-affordability"
         }
       ],
       "reEnrollment": "",
@@ -1515,7 +1514,7 @@
           "name": "Auvelity (dextromethorphan/bupropion)",
           "covered": true,
           "group": null,
-          "url": "https://lashgroup.my.site.com/axsomeprovider/servlet/servlet.FileDownload?file=00PHq00001JDS4gMAH",
+          "url": "https://www.axsomeonmyside.com/access-affordability",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -1524,7 +1523,7 @@
           "name": "Sunosi (solriamfetol)",
           "covered": true,
           "group": null,
-          "url": "https://lashgroup.my.site.com/axsomeprovider/servlet/servlet.FileDownload?file=00PHq00001JDS4iMAH",
+          "url": "https://www.axsomeonmyside.com/access-affordability",
           "diseaseStates": []
         }
       ]
@@ -2393,7 +2392,7 @@
           "name": "ABRAXANE\u00ae (paclitaxel protein-bound particles for injectable suspension (albumin-bound))",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2402,7 +2401,7 @@
           "name": "AUGTYRO (repotrectinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2411,7 +2410,7 @@
           "name": "CAMZYOS (mavacamten)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/Camzyos_Application_10.6.25.55dccd9f1904d9610643.pdf",
+          "url": "https://www.bmspaf.org/",
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -2420,7 +2419,7 @@
           "name": "COBENFY (xanomeline and trospium chloride)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/Cobenfy_Application_10.6.25.c5da3a1a821aae97526b.pdf",
+          "url": "https://www.bmspaf.org/",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -2445,7 +2444,7 @@
           "name": "EMPLICITI\u00ae (elotuzumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2454,7 +2453,7 @@
           "name": "IDHIFA\u00ae (Enasidenib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2463,7 +2462,7 @@
           "name": "INREBIC\u00ae (fedratinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2472,7 +2471,7 @@
           "name": "ISTODAX\u00ae (Romidepsin)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2481,7 +2480,7 @@
           "name": "KRAZATI (adagrasib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2499,7 +2498,7 @@
           "name": "ONUREG\u00ae (azactidine tablets)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2508,7 +2507,7 @@
           "name": "OPDIVO\u00ae (nivolumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2517,7 +2516,7 @@
           "name": "OPDUALAG\u2122 (nivolumab and relatlimab \u2013 rmbw)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2535,7 +2534,7 @@
           "name": "POMALYST\u00ae (pomalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2544,7 +2543,7 @@
           "name": "REBLOZYL\u00ae (lUSPatercept-aamt)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2553,7 +2552,7 @@
           "name": "REVLIMID\u00ae (lenalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2571,7 +2570,7 @@
           "name": "SPRYCEL\u00ae (dasatinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2580,7 +2579,7 @@
           "name": "THALOMID\u00ae (thalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2589,7 +2588,7 @@
           "name": "VIDAZA\u00ae (azacitidine for injection)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2598,7 +2597,7 @@
           "name": "YERVOY\u00ae (Ipilimumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Final_Consolidated_Form_2025.c0cee543ab639bb81bf5.pdf",
+          "url": "https://www.bmsaccesssupport.com/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2607,7 +2606,7 @@
           "name": "ZEPOSIA\u00ae (ozanimod)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/static/media/Zeposia_Application_10.6.25.9020fcbc8c14c5cc83f6.pdf",
+          "url": "https://www.bmspaf.org/",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2689,7 +2688,7 @@
           "name": "BENLYSTA (Belimumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.benlysta.com/content/dam/cf-pharma/benlysta-v2/en_US/pdf/benlysta-enrollment-form.pdf",
+          "url": "https://www.gskforyou.com/",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -3664,7 +3663,7 @@
         },
         {
           "label": "2. Submit ALL Dificid applications online through RxLightning",
-          "url": "https://auth1.rxlightning.com/login",
+          "url": "https://www.merckhelps.com/Programs.aspx",
           "auditStatus": null
         },
         {
@@ -4930,6 +4929,10 @@
       ],
       "applicationLinks": [
         {
+          "label": "OPAF Patient Forms & Online Care Connect Portal",
+          "url": "https://www.otsukapatientassistance.com/apply-for-yourself"
+        },
+        {
           "label": "Otsuka Application / Portal",
           "url": "https://www.otsukapatientassistance.com/",
           "auditStatus": 200
@@ -4942,7 +4945,7 @@
           "name": "Abilify Maintena (aripiprazole) for extended release injectable suspension",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS22EBP0009-OPAF-ABILIFY-MAINTENA-Enrollment-Application-2022.pdf",
+          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0013-opaf-abilify-maintena-enrollment-form-2025.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -4951,7 +4954,7 @@
           "name": "Abilify Asimtufii (aripiprazole) extended-release injectable suspension",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS23EBP0016-OPAF-ABILIFY-ASIMTUFII-Enrollment-Form-2023.pdf",
+          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0016-opaf-abilify-asimtufii-enrollment-form-2025.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -4960,30 +4963,30 @@
           "name": "Jynarque (tolvaptan) tablets",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS22EBP0012-OPAF-JYNARQUE-Enrollment-Application-2022.pdf",
+          "url": "https://www.otsukapatientassistance.com/apply-for-yourself",
           "diseaseStates": []
         },
         {
           "name": "Nuedexta (dextromethorphan/quinidine)",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS22EBP0015-OPAF-Nuedexta-Enrollment-Application-2022.pdf",
+          "url": "https://www.otsukapatientassistance.com/apply-for-yourself",
           "diseaseStates": []
         },
         {
           "name": "Rexulti (Brexpiprazole) tablets",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS22EBP0010-OPAF-REXULTI-Enrollment-Application-2022.pdf",
+          "url": "https://www.otsukapatientassistance.com/apply-for-yourself",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
           "name": "Samsca (tolvaptan)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/PAUS22EBP0011-OPAF-SAMSCA-Enrollment-Application-2022.pdf",
+          "url": null,
           "diseaseStates": []
         }
       ]
@@ -5502,7 +5505,7 @@
         },
         {
           "label": "Patient assistance (free medication) for uninsured patients",
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "auditStatus": 404
         },
         {
@@ -5518,7 +5521,7 @@
           "name": "BOSULIF (bosutinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5527,7 +5530,7 @@
           "name": "BRAFTOVI (encoarfenib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5536,7 +5539,7 @@
           "name": "DAURISMO (glasdegib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5545,7 +5548,7 @@
           "name": "IBRANCE (Palbociclib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5554,7 +5557,7 @@
           "name": "INLYTA (axitinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5563,7 +5566,7 @@
           "name": "LORBRENA (lorlatinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5572,7 +5575,7 @@
           "name": "MEKTOVI (bibimetinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5581,7 +5584,7 @@
           "name": "TALZENNA (talazoparib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5590,7 +5593,7 @@
           "name": "VIZIMPRO (dacaomitinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5599,7 +5602,7 @@
           "name": "XALKORI (crizotinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5608,7 +5611,7 @@
           "name": "BESPONSA (inotuzumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5617,7 +5620,7 @@
           "name": "MYLOTARG (gemtuzumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5626,7 +5629,7 @@
           "name": "NYVEPRIA (pegfilgrastim-apgf)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5635,7 +5638,7 @@
           "name": "RETACRIT (epoetin alfa-epbx)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5644,7 +5647,7 @@
           "name": "RUXIENCE (rituximab-pvvr)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5653,7 +5656,7 @@
           "name": "TRAZIMERA (trastuzumab-qyyp)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5662,7 +5665,7 @@
           "name": "ZIRABEV (bevacizumab-bvzr)",
           "covered": true,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/files/Pfizer_Oncology_Together_Enrollment_Form.pdf",
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
           "diseaseStates": [
             "Oncology"
           ]
@@ -5848,7 +5851,7 @@
           "name": "Esbriet (pirfenidone)",
           "covered": true,
           "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/esbriet/find-patient-assistance.html",
+          "url": "https://www.gene.com/patients/patient-foundation",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -5866,7 +5869,7 @@
           "name": "Gavreto (pralsetinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/gavreto/find-patient-assistance.html",
+          "url": "https://www.gene.com/patients/patient-foundation",
           "diseaseStates": [
             "Oncology"
           ]
@@ -6371,8 +6374,8 @@
     },
     {
       "id": "sunovion",
-      "name": "Sunovion (Sumitomo Pharma)",
-      "programTitle": "Sunovion Prescription Assistance Program",
+      "name": "Sumitomo Pharma (formerly Sunovion)",
+      "programTitle": "SMPA Patient Assistance Program (Sumitomo Pharma America)",
       "incomeDocRequired": "Yes",
       "delivery": "Home",
       "fplPercents": [
@@ -6389,13 +6392,13 @@
       "notes": [
         "Medicare",
         "a. Requires proof of income with one of the following:",
-        "i. Current paycheck stubs, proof of Social Security Income, 1099 or W-2 forms for all members of"
+        "i. Current paycheck stubs, proof of Social Security Income, 1099 or W-2 forms for all members of",
+        "Aptiom (eslicarbazepine) went generic and is no longer listed in SMPA PAP; SMPA PAP covers Gemtesa, Myfembree, and Orgovyx (\u2264300% FPL)."
       ],
       "applicationLinks": [
         {
-          "label": "Sunovion (Sumitomo Pharma) Application / Portal",
-          "url": "https://www.sunovionsupport.com/",
-          "auditStatus": 0
+          "label": "SMPA Patient Assistance Program (HCP Portal)",
+          "url": "https://www.smpa-pap.com/healthcare-professionals"
         }
       ],
       "reEnrollment": "",
@@ -6403,11 +6406,34 @@
       "medications": [
         {
           "name": "Aptiom\u00ae (eslicarbazepine acetate)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.sunovionsupport.com/documents/Aptiom_PAP_OnlineApplication.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
+          ]
+        },
+        {
+          "name": "Gemtesa\u00ae (vibegron)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.smpa-pap.com/healthcare-professionals",
+          "diseaseStates": []
+        },
+        {
+          "name": "Myfembree\u00ae (relugolix/estradiol/norethindrone)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.smpa-pap.com/healthcare-professionals",
+          "diseaseStates": []
+        },
+        {
+          "name": "Orgovyx\u00ae (relugolix)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.smpa-pap.com/healthcare-professionals",
+          "diseaseStates": [
+            "Oncology"
           ]
         }
       ]
@@ -6621,9 +6647,12 @@
       ],
       "applicationLinks": [
         {
-          "label": "Teva Cares Application / Portal",
-          "url": "https://www.tevacares.org/",
-          "auditStatus": 200
+          "label": "Teva Cares Online Portal",
+          "url": "https://www.tevacaresportal.org/"
+        },
+        {
+          "label": "Teva Cares Application Form (PDF)",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf"
         }
       ],
       "reEnrollment": "\u2022 Re-enrollment can begin 30 days prior to enrollment end date\no Enrollment end date is 365 days from approval date\no Only accepts Medicare A,B or uninsured\n\u2022 Application and fax are sent to provider office prior to enrollment end date\n\u2022 Letter is sent to patient prior to enrollment date",
@@ -6633,7 +6662,7 @@
           "name": "BENDEKA (bendamustine)",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -6651,7 +6680,7 @@
           "name": "Cyclosporine capsules modified",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -6660,7 +6689,7 @@
           "name": "Cyclosporine oral solution modified",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -6678,14 +6707,14 @@
           "name": "GALZIN (zinc acetate) capsules",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": []
         },
         {
           "name": "GRANIX (tbo-filgrastim) injection",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -6728,7 +6757,7 @@
           "name": "Proglycem (diazoxide) oral suspensionf",
           "covered": true,
           "group": null,
-          "url": "https://www.tevacares.org/globalassets/tevacares/application_cares_all-drugs_final-web-copy.pdf",
+          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
           "diseaseStates": []
         },
         {
@@ -6851,9 +6880,12 @@
       ],
       "applicationLinks": [
         {
-          "label": "Veltassa Konnect Application / Portal",
-          "url": "https://veltassa.com/hcp/patient-support",
-          "auditStatus": 403
+          "label": "Veltassa Access & Savings / Konnect (HCP)",
+          "url": "https://www.veltassa.com/hcp/access-savings"
+        },
+        {
+          "label": "Veltassa Patient Savings & Assistance",
+          "url": "https://www.veltassa.com/patient/savings-affordability"
         }
       ],
       "reEnrollment": "",
@@ -6863,7 +6895,7 @@
           "name": "Veltassa (patiromer)",
           "covered": true,
           "group": null,
-          "url": "https://veltassa.com/sites/g/files/brlbcj2621/files/2022-09/Veltassa%20Patient%20Assistance%20Program%20Enrollment%20Form.pdf",
+          "url": "https://www.veltassa.com/hcp/access-savings",
           "diseaseStates": [
             "Cardiovascular"
           ]
