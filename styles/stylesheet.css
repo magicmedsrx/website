@@ -1334,6 +1334,7 @@ footer#footerContainer {
 /* Medicare Education Hub & LEP Calculator */
 .mc-edu-hub {
 	margin-top: 2.25rem;
+	scroll-margin-top: 84px;
 }
 .mc-edu-header {
 	margin-bottom: 1.15rem;
