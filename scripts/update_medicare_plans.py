@@ -207,10 +207,10 @@ def main():
         return out
 
     pdps = [build_plan_entry(k, v, False) for k, v in pdp_plans.items()]
-    pdps.sort(key=lambda x: (x["premium"], x["name"]))
+    pdps.sort(key=lambda x: x["name"].lower())
 
     mas = [build_plan_entry(k, v, True) for k, v in ma_plans.items()]
-    mas.sort(key=lambda x: (0 if "PPO" in x["subtype"] else 1, x["premium"], x["name"]))
+    mas.sort(key=lambda x: x["name"].lower())
 
     preferred_pharmacies = [
         {"carrier": "Cigna / HealthSpring", "cvs": True, "publix": True, "walgreens": True, "walmart": True, "mailOrder": "Express Scripts", "allInNetwork": False},

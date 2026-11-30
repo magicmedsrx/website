@@ -8,13 +8,15 @@
 
 	const STATE = {
 		data: null,
-		tab: "pdp",       // pdp | ma | extra
+		tab: "pdp",       // pdp | ma | guides | extra
 		search: "",
 		county: "all",    // all | 34239 | 34209
 		subtype: "all",   // all | ppo | hmo
 		mustCover: "all", // all | eliquis | jardiance | xarelto | ...
-		sortBy: "premium" // premium | name | drug:<key>
+		sortBy: "name"    // name (A-Z default!) | premium | drug:<key>
 	};
+
+	const BASE_PREMIUM_2027 = 41.33;
 
 	function esc(s) {
 		return String(s ?? "")
@@ -85,7 +87,10 @@
 
 		const sb = STATE.sortBy;
 		filtered.sort((a, b) => {
-			if (sb === "name") return a.name.localeCompare(b.name);
+			if (sb === "premium") {
+				if (a.premium !== b.premium) return a.premium - b.premium;
+				return a.name.localeCompare(b.name);
+			}
 			if (sb.startsWith("drug:")) {
 				const dk = sb.slice(5);
 				const da = a.drugs[dk];
@@ -93,9 +98,9 @@
 				const va = da && da.covered ? (da.estDollar ?? 9998) : 99999;
 				const vb = db && db.covered ? (db.estDollar ?? 9998) : 99999;
 				if (va !== vb) return va - vb;
-				return a.premium - b.premium;
+				return a.name.localeCompare(b.name);
 			}
-			if (a.premium !== b.premium) return a.premium - b.premium;
+			// Default: Alphabetical A–Z by plan name
 			return a.name.localeCompare(b.name);
 		});
 		return filtered;
@@ -107,12 +112,12 @@
 		const xareltoNc = plans.filter((p) => !p.drugs.xarelto || !p.drugs.xarelto.covered).length;
 
 		let summary = `<div class="mc-summary-bar">
-			<span>Showing <strong>${rows.length}</strong> of ${plans.length} ${isMa ? "non-SNP Medicare Advantage (MA-PD)" : "Florida Stand-Alone Part D (PDP)"} plans</span>
+			<span>Showing <strong>${rows.length}</strong> of ${plans.length} ${isMa ? "non-SNP Medicare Advantage (MA-PD)" : "Florida Stand-Alone Part D (PDP)"} plans · sorted ${STATE.sortBy === "name" ? "alphabetically (A–Z)" : STATE.sortBy === "premium" ? "by lowest premium" : "by lowest drug cost"}</span>
 			<span class="mc-summary-flag">Xarelto 15/20 mg Not Covered on <strong>${xareltoNc}/${plans.length}</strong> plans</span>
 		</div>`;
 
 		if (!rows.length) {
-			return summary + `<div class="empty-state"><h3>No matching plans</h3><p>Try clearing your filter or selecting a different county/drug.</p></div>`;
+			return summary + `<div class="empty-state"><h3>No matching plans</h3><p>Try clearing your filter or selecting a different county/plan type/drug.</p></div>`;
 		}
 
 		const shortLabels = {
@@ -207,31 +212,33 @@
 			</div>
 		</div>
 
-		<div class="card-grid cols-2">
-			<article class="card">
-				<span class="tag">Low-Income Subsidy (LIS)</span>
-				<h3 style="margin-top:0.5rem;">Medicare Extra Help (LIS) Guide</h3>
-				<p class="muted">Income &amp; resource limits and step-by-step instructions to help eligible Medicare beneficiaries apply for Extra Help — also required for BMSPAF &amp; J&amp;J PAP verification if age ≥65 and &lt;150% FPL.</p>
-				<div class="cta-row" style="margin-top:1rem;">
-					<a class="btn btn-primary" href="./pdf/viewer.html?file=/pdf/medicare/Extrahelp03.03.26.pdf&title=Medicare+Extra+Help+Guide" target="_blank" rel="noopener">Open Extra Help Guide (PDF)</a>
-					<a class="btn btn-secondary" href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">Apply at SSA.gov ↗</a>
-				</div>
-			</article>
-			<article class="card">
-				<span class="tag">Archive</span>
-				<h3 style="margin-top:0.5rem;">Archived 2026 Florida Comparison PDFs</h3>
-				<p class="muted">Prior-year static comparison sheets kept for reference while transitioning to the live 2027 CMS-driven comparison tables.</p>
-				<div class="cta-row" style="margin-top:1rem;">
-					<a class="btn btn-secondary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/flpdp04.13.26.pdf&title=2026+Florida+Part+D+Plans+(Archive)" target="_blank" rel="noopener">2026 FL Part D PDF</a>
-					<a class="btn btn-secondary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/flmapd04.13.26.pdf&title=2026+FL+Medicare+Advantage+PDF+(Archive)" target="_blank" rel="noopener">2026 FL MA-PD PDF</a>
-				</div>
-			</article>
+		<div class="card">
+			<span class="tag">Archive</span>
+			<h3 style="margin-top:0.5rem;">Archived 2026 Florida Comparison PDFs</h3>
+			<p class="muted">Prior-year static comparison sheets kept for reference while using the live 2027 CMS-driven comparison tables above.</p>
+			<div class="cta-row" style="margin-top:1rem;">
+				<a class="btn btn-secondary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/flpdp04.13.26.pdf&title=2026+Florida+Part+D+Plans+(Archive)" target="_blank" rel="noopener">2026 FL Part D PDF</a>
+				<a class="btn btn-secondary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/flmapd04.13.26.pdf&title=2026+FL+Medicare+Advantage+PDF+(Archive)" target="_blank" rel="noopener">2026 FL MA-PD PDF</a>
+			</div>
 		</div>`;
+	}
+
+	function updateLepCalculator() {
+		const inp = document.getElementById("lepMonthsInput");
+		const out = document.getElementById("lepResult");
+		if (!inp || !out) return;
+		const months = Math.max(0, Math.min(240, parseInt(inp.value, 10) || 0));
+		const raw = BASE_PREMIUM_2027 * (months * 0.01);
+		// CMS rounds to nearest $0.10
+		const rounded = Math.round(raw * 10) / 10;
+		const annual = rounded * 12;
+		out.innerHTML = `${months}% → <strong>$${rounded.toFixed(2)}/mo</strong> ($${annual.toFixed(2)}/yr)`;
 	}
 
 	function render() {
 		const container = document.getElementById("medicareAppBody");
 		const controls = document.getElementById("medicareControls");
+		const eduHub = document.getElementById("medicareEducationHub");
 		if (!container || !STATE.data) return;
 
 		document.querySelectorAll("[data-mc-tab]").forEach((btn) => {
@@ -241,8 +248,22 @@
 		});
 
 		const maFilters = document.getElementById("maOnlyFilters");
-		if (controls) controls.style.display = STATE.tab === "extra" ? "none" : "";
+		const isTableTab = STATE.tab === "pdp" || STATE.tab === "ma";
+		if (controls) controls.style.display = isTableTab ? "" : "none";
 		if (maFilters) maFilters.style.display = STATE.tab === "ma" ? "flex" : "none";
+
+		if (STATE.tab === "guides") {
+			container.innerHTML = "";
+			container.style.display = "none";
+			if (eduHub) {
+				eduHub.style.marginTop = "0";
+				eduHub.scrollIntoView({ behavior: "smooth", block: "start" });
+			}
+			return;
+		}
+
+		container.style.display = "";
+		if (eduHub) eduHub.style.marginTop = "2.25rem";
 
 		if (STATE.tab === "pdp") {
 			container.innerHTML = renderTable(STATE.data.pdpPlans, false);
@@ -255,6 +276,11 @@
 
 	async function init() {
 		const container = document.getElementById("medicareAppBody");
+		const lepInput = document.getElementById("lepMonthsInput");
+		if (lepInput) {
+			lepInput.addEventListener("input", updateLepCalculator);
+			updateLepCalculator();
+		}
 		if (!container) return;
 		try {
 			const res = await fetch("./data/medicare_2027.json?v=1.0.0");
@@ -267,6 +293,16 @@
 			if (pdpCountEl) pdpCountEl.textContent = STATE.data.pdpPlans.length;
 			if (maCountEl) maCountEl.textContent = STATE.data.maPlans.length;
 			if (cmsDateEl) cmsDateEl.textContent = STATE.data.cmsDataDate;
+
+			// Update PPO/HMO dropdown counts dynamically
+			const subtypeEl = document.getElementById("mcSubtype");
+			if (subtypeEl) {
+				const ppoCnt = STATE.data.maPlans.filter((p) => (p.subtype || "").toUpperCase().includes("PPO")).length;
+				const hmoCnt = STATE.data.maPlans.length - ppoCnt;
+				subtypeEl.options[0].textContent = `Plan Type: All Non-SNP (${STATE.data.maPlans.length})`;
+				subtypeEl.options[1].textContent = `Plan Type: PPO / Regional PPO (${ppoCnt})`;
+				subtypeEl.options[2].textContent = `Plan Type: HMO / HMO-POS (${hmoCnt})`;
+			}
 
 			// Populate Must-Cover & Sort drug dropdowns
 			const mustEl = document.getElementById("mcMustCover");
@@ -283,7 +319,7 @@
 				STATE.data.drugs.forEach((d) => {
 					const opt = document.createElement("option");
 					opt.value = `drug:${d.key}`;
-					opt.textContent = `Lowest cost: ${d.label}`;
+					opt.textContent = `Sort: Lowest ${d.label}`;
 					sortEl.appendChild(opt);
 				});
 			}
@@ -301,7 +337,6 @@
 			if (sortEl) sortEl.addEventListener("change", (e) => { STATE.sortBy = e.target.value; render(); });
 			const countyEl = document.getElementById("mcCounty");
 			if (countyEl) countyEl.addEventListener("change", (e) => { STATE.county = e.target.value; render(); });
-			const subtypeEl = document.getElementById("mcSubtype");
 			if (subtypeEl) subtypeEl.addEventListener("change", (e) => { STATE.subtype = e.target.value; render(); });
 			const printBtn = document.getElementById("mcPrintBtn");
 			if (printBtn) printBtn.addEventListener("click", () => window.print());

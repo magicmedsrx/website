@@ -1326,8 +1326,110 @@ footer#footerContainer {
 /* ============================================================
    Medicare 2027 Comparison Tables & Print Styles
    ============================================================ */
-.container-wide {
+.container-wide,
+.page-wrap-wide {
 	max-width: 1320px;
+}
+
+/* Medicare Education Hub & LEP Calculator */
+.mc-edu-hub {
+	margin-top: 2.25rem;
+}
+.mc-edu-header {
+	margin-bottom: 1.15rem;
+}
+.mc-edu-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1.15rem;
+}
+.mc-edu-card {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 0;
+}
+.mc-edu-card h3 {
+	margin: 0.5rem 0 0.55rem;
+	color: var(--teal-darker);
+	font-size: 1.18rem;
+}
+.mc-edu-list {
+	margin: 0.45rem 0 0.5rem 1.15rem;
+	padding: 0;
+	line-height: 1.55;
+	font-size: 0.93rem;
+}
+.mc-edu-list li {
+	margin-bottom: 0.35rem;
+}
+.mc-edu-wide {
+	grid-column: 1 / -1;
+}
+.mc-steps-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+	gap: 0.9rem;
+	margin-top: 0.5rem;
+}
+.mc-step-box {
+	background: var(--sand-light);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	padding: 0.9rem 1rem;
+	font-size: 0.91rem;
+	line-height: 1.5;
+}
+.mc-step-box strong {
+	display: block;
+	color: var(--teal-darker);
+	margin-bottom: 0.3rem;
+}
+.mc-step-box p {
+	margin: 0;
+}
+.mc-lep-calc {
+	background: var(--sand-light);
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	padding: 0.8rem 0.95rem;
+	margin-top: 0.6rem;
+}
+.mc-lep-calc label {
+	display: block;
+	font-size: 0.86rem;
+	color: var(--teal-darker);
+	margin-bottom: 0.45rem;
+}
+.mc-lep-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.7rem;
+	margin-bottom: 0.35rem;
+}
+.mc-lep-input {
+	width: 84px;
+	padding: 0.42rem 0.6rem;
+	border: 1.5px solid var(--border-strong);
+	border-radius: var(--radius-sm);
+	background: #fff;
+	color: var(--ink);
+	font: inherit;
+	font-weight: 700;
+	font-size: 0.98rem;
+}
+.mc-lep-result {
+	font-size: 0.96rem;
+	color: var(--ink);
+}
+.mc-lep-result strong {
+	color: var(--red-text);
+	font-size: 1.05rem;
+}
+@media (max-width: 860px) {
+	.mc-edu-grid {
+		grid-template-columns: 1fr;
+	}
 }
 .mc-controls-card {
 	padding: 0.9rem 1.05rem;

@@ -1,25 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 	<head>
-		<meta charset="utf-8" />
+		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>2027 Florida Medicare Part D &amp; Advantage Plans — Magic Meds Rx</title>
-		<link rel="icon" type="image/png" href="./img/favicon.png" />
+		<meta name="author" content="Kyle Ames" />
+		<meta
+			name="description"
+			content="2027 Florida Medicare Part D & Sarasota/Manatee Medicare Advantage cost comparisons, Extra Help (LIS), Medicare Prescription Payment Plan (M3P), Open Enrollment, and Part D Late Enrollment Penalty calculator."
+		/>
+		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
 		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
-		<script src="./js/include.js?v=1.0.0" defer></script>
-		<script src="./js/medicare.js?v=1.0.0" defer></script>
+		<title>2027 Florida Medicare Part D &amp; Advantage Plans — MAGIC Meds Rx</title>
 	</head>
 	<body>
-		<div id="header"></div>
+		<nav id="navContainer"></nav>
 
-		<main class="container container-wide">
+		<main class="page-wrap page-wrap-wide">
 			<section class="page-header">
 				<div class="page-header-row">
 					<div>
 						<div class="eyebrow">CMS Official CY 2027 Data · Sarasota (34239) &amp; Manatee (34209)</div>
 						<h1>2027 Florida Medicare Part D &amp; Advantage Plans</h1>
 						<p>
-							Post-deductible monthly cost comparison for our 8 monitored brand-name medications across all
+							Alphabetical post-deductible monthly cost comparison for our 8 monitored brand-name medications across all
 							Florida Stand-Alone Part D plans and all non-SNP Medicare Advantage PPO &amp; HMO plans in
 							Sarasota and Manatee counties. Click any plan name to open its official Medicare.gov page.
 						</p>
@@ -32,17 +37,17 @@
 			</section>
 
 			<!-- Key 2027 Part D Clinical Highlights -->
-			<div class="callout callout-info" style="margin-bottom:1.5rem;">
+			<div class="callout callout-info" style="margin-bottom:1.25rem;">
 				<strong>Key 2027 Medicare Part D Updates:</strong>
 				<ul style="margin:0.45rem 0 0 1.2rem;padding:0;line-height:1.6;">
-					<li><strong>2027 Out-of-Pocket Cap &amp; Deductible:</strong> Annual Part D OOP cap is <strong>$2,400</strong> (up from $2,100 in 2026); standard max deductible is <strong>$700</strong>.</li>
+					<li><strong>2027 Out-of-Pocket Cap &amp; Deductible:</strong> Annual Part D OOP cap is <strong>$2,400</strong> (up from $2,100 in 2026); standard max deductible is <strong>$700</strong>; national base beneficiary premium is <strong>$41.33</strong>.</li>
 					<li><strong>2027 Negotiated MFPs (Covered on 100% of Plans):</strong> <strong>Eliquis</strong> $255.43/60ct ($237.25 avg 30d), <strong>Jardiance</strong> $209.33/30ct ($202.33 avg 30d), <strong>Trelegy Ellipta</strong> $175/30d, and <strong>Breo Ellipta</strong> $67/30d. <em>(Anoro Ellipta $130/30d begins Jan 1, 2028.)</em></li>
 					<li><strong>Xarelto 15/20 mg Alert:</strong> Deselected from the CMS Negotiation Program effective Jan 1, 2027 — dropped to <strong>Not Covered</strong> on 6 of 11 FL PDPs (Humana, UHC/AARP, HealthSpring) and 12 of 33 Sarasota/Manatee MA-PDs, and returned to post-MFP commercial pricing (~$635–$644/mo retail in 34239 before coinsurance) where still covered.</li>
 					<li><strong>Retired from Monitoring for 2027:</strong> Dapagliflozin, sacubitril-valsartan, and ticagrelor are no longer tracked here as affordable cash generics are now available via Cost Plus Drugs and GoodRx.</li>
 				</ul>
 			</div>
 
-			<!-- Tabs -->
+			<!-- Plan Comparison Tabs -->
 			<div class="inst-tabs" role="tablist" aria-label="2027 Medicare plan views">
 				<button type="button" class="inst-tab active" data-mc-tab="pdp" role="tab" aria-selected="true">
 					2027 FL Part D Plans (PDP) <span class="tab-count" id="pdpCount">11</span>
@@ -50,8 +55,11 @@
 				<button type="button" class="inst-tab" data-mc-tab="ma" role="tab" aria-selected="false">
 					2027 Sarasota &amp; Manatee MA-PD (Non-SNP) <span class="tab-count" id="maCount">33</span>
 				</button>
+				<button type="button" class="inst-tab" data-mc-tab="guides" role="tab" aria-selected="false">
+					Medicare Guides &amp; Penalty Calculator
+				</button>
 				<button type="button" class="inst-tab" data-mc-tab="extra" role="tab" aria-selected="false">
-					Preferred Pharmacies, Extra Help &amp; 2026 Archive
+					Preferred Pharmacies &amp; 2026 Archive
 				</button>
 			</div>
 
@@ -62,40 +70,153 @@
 						<input type="search" id="mcSearch" class="filter-input" placeholder="Search carrier or plan name (e.g., Wellcare, Humana, Aetna, BlueMedicare)..." />
 					</div>
 					<div id="maOnlyFilters" class="mc-inline-filters" style="display:none;">
+						<select id="mcSubtype" class="filter-select" aria-label="Filter by PPO or HMO">
+							<option value="all">Plan Type: All Non-SNP (PPO &amp; HMO)</option>
+							<option value="ppo">Plan Type: PPO / Regional PPO only</option>
+							<option value="hmo">Plan Type: HMO / HMO-POS only</option>
+						</select>
 						<select id="mcCounty" class="filter-select" aria-label="Filter by county">
 							<option value="all">Both Counties (34239 &amp; 34209)</option>
 							<option value="34239">Sarasota County (34239)</option>
 							<option value="34209">Manatee County (34209)</option>
-						</select>
-						<select id="mcSubtype" class="filter-select" aria-label="Filter by plan type">
-							<option value="all">All Non-SNP (PPO &amp; HMO)</option>
-							<option value="ppo">PPO / Regional PPO only</option>
-							<option value="hmo">HMO / HMO-POS only</option>
 						</select>
 					</div>
 					<select id="mcMustCover" class="filter-select" aria-label="Must cover drug">
 						<option value="all">Filter: Any coverage</option>
 					</select>
 					<select id="mcSortBy" class="filter-select" aria-label="Sort plans">
-						<option value="premium">Sort: Lowest Premium</option>
-						<option value="name">Sort: Plan Name (A–Z)</option>
+						<option value="name" selected>Sort: Alphabetical (A–Z)</option>
+						<option value="premium">Sort: Lowest Monthly Premium</option>
 					</select>
 				</div>
 			</div>
 
-			<!-- Dynamic Comparison Table -->
+			<!-- Dynamic Comparison Table / Guides Area -->
 			<section id="medicareAppBody" aria-live="polite">
 				<div class="card"><p class="muted">Loading CMS CY 2027 Florida plan data…</p></div>
+			</section>
+
+			<!-- Permanent Medicare Education Quick-Jump Section (always visible below tables) -->
+			<section id="medicareEducationHub" class="mc-edu-hub" aria-label="Essential Medicare Part D and Advantage Guides">
+				<div class="mc-edu-header">
+					<div class="eyebrow">Patient &amp; Clinician Guides</div>
+					<h2 class="section-heading" style="margin-bottom:0.35rem;">Essential Medicare Part D &amp; Advantage Resources</h2>
+					<p class="muted" style="margin:0;">Quick-reference guidance on Extra Help, the Medicare Prescription Payment Plan, Open Enrollment windows, the Part D Late Enrollment Penalty, and how to enroll or switch plans.</p>
+				</div>
+
+				<div class="mc-edu-grid">
+					<!-- 1. Medicare Extra Help (LIS) -->
+					<article class="card mc-edu-card">
+						<span class="tag">Low-Income Subsidy (LIS)</span>
+						<h3>Medicare Extra Help</h3>
+						<p>
+							Federal program that helps people with limited income and resources pay Part D monthly premiums, annual deductibles, and prescription copays — and <strong>automatically eliminates any Part D Late Enrollment Penalty</strong>.
+						</p>
+						<ul class="mc-edu-list">
+							<li><strong>PAP note:</strong> Patients age ≥65 with income &lt;150% FPL typically need an Extra Help denial letter to qualify for BMSPAF (Eliquis) or J&amp;J (Xarelto) PAPs.</li>
+							<li>Apply online through Social Security or review our step-by-step guide below.</li>
+						</ul>
+						<div class="cta-row" style="margin-top:auto;padding-top:0.85rem;">
+							<a class="btn btn-primary btn-sm" href="./pdf/viewer.html?file=/pdf/medicare/Extrahelp03.03.26.pdf&amp;title=Medicare+Extra+Help+Guide" target="_blank" rel="noopener">Extra Help Guide (PDF)</a>
+							<a class="btn btn-secondary btn-sm" href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">Apply at SSA.gov ↗</a>
+						</div>
+					</article>
+
+					<!-- 2. Medicare Prescription Payment Plan (M3P) -->
+					<article class="card mc-edu-card">
+						<span class="tag">Cost Smoothing (M3P)</span>
+						<h3>Medicare Prescription Payment Plan</h3>
+						<p>
+							Optional Part D payment option that lets beneficiaries pay <strong>$0 at the pharmacy counter</strong> and spread their out-of-pocket drug costs across manageable, capped monthly bills through December (up to the <strong>$2,400</strong> 2027 OOP cap).
+						</p>
+						<ul class="mc-edu-list">
+							<li><strong>No interest or fees</strong> — it does not lower total annual spending, but prevents big January deductible bills.</li>
+							<li><strong>Automatic renewal:</strong> Enrollees from the prior year stay enrolled automatically unless they opt out or switch plans.</li>
+							<li><strong>Best for:</strong> Patients with high early-year prescription costs (e.g., brand inhalers, anticoagulants, SGLT2is).</li>
+							<li><strong>How to join:</strong> Opt in directly with your Part D or Medicare Advantage plan (phone, online portal, or paper form).</li>
+						</ul>
+						<div class="cta-row" style="margin-top:auto;padding-top:0.85rem;">
+							<a class="btn btn-secondary btn-sm" href="https://www.medicare.gov/prescription-payment-plan" target="_blank" rel="noopener">Official Medicare.gov M3P Info ↗</a>
+						</div>
+					</article>
+
+					<!-- 3. Open Enrollment & Enrollment Windows -->
+					<article class="card mc-edu-card">
+						<span class="tag">Key Deadlines</span>
+						<h3>When Open Enrollment Is</h3>
+						<ul class="mc-edu-list" style="margin-top:0.4rem;">
+							<li><strong>Annual Enrollment Period (AEP / Open Enrollment):</strong> <strong>October 15 – December 7</strong> every year. Join, switch, or drop a Part D or Medicare Advantage plan; new coverage starts <strong>January 1</strong>.</li>
+							<li><strong>Medicare Advantage Open Enrollment (MA OEP):</strong> <strong>January 1 – March 31</strong>. If you are already in a Medicare Advantage plan, you get one change to switch to another MA plan <em>or</em> return to Original Medicare and join a standalone Part D plan.</li>
+							<li><strong>Initial Enrollment Period (IEP):</strong> 7-month window when first eligible for Medicare (3 months before your 65th birthday month, your birthday month, and 3 months after).</li>
+							<li><strong>Special Enrollment Periods (SEPs):</strong> Triggered by life changes such as moving out of your plan's area, losing creditable employer coverage, or qualifying for Extra Help / Medicaid (monthly SEP for LIS/dual-eligibles).</li>
+						</ul>
+						<div class="cta-row" style="margin-top:auto;padding-top:0.85rem;">
+							<a class="btn btn-secondary btn-sm" href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" target="_blank" rel="noopener">Medicare.gov Enrollment Dates ↗</a>
+						</div>
+					</article>
+
+					<!-- 4. Part D Late Enrollment Penalty + Live Calculator -->
+					<article class="card mc-edu-card">
+						<span class="tag">Penalty Rules &amp; Calculator</span>
+						<h3>Part D Late Enrollment Penalty (LEP)</h3>
+						<p>
+							Applies if you go <strong>63 or more consecutive days</strong> without Medicare Part D or other <em>creditable drug coverage</em> (employer/union, VA, TRICARE, Indian Health Service) after your Initial Enrollment Period ends.
+						</p>
+						<ul class="mc-edu-list">
+							<li><strong>How it's calculated (2027):</strong> <strong>1% × $41.33</strong> (2027 CMS National Base Beneficiary Premium) × each full uncovered month, rounded to the nearest <strong>$0.10</strong>.</li>
+							<li><strong>Lasts for life:</strong> Added to your monthly Part D premium permanently (and adjusts slightly each year with the national base premium) — <strong>waived if you qualify for Extra Help</strong>.</li>
+						</ul>
+						<div class="mc-lep-calc">
+							<label for="lepMonthsInput"><strong>2027 LEP Estimator — Uncovered Months:</strong></label>
+							<div class="mc-lep-row">
+								<input type="number" id="lepMonthsInput" min="0" max="240" value="14" class="mc-lep-input" aria-label="Full uncovered months without creditable coverage" />
+								<div id="lepResult" class="mc-lep-result">14% → <strong>$5.80/mo</strong> ($69.60/yr)</div>
+							</div>
+							<small class="muted">Example: 12 mo = $5.00/mo · 14 mo = $5.80/mo · 24 mo = $9.90/mo (2027 base $41.33)</small>
+						</div>
+						<div class="cta-row" style="margin-top:auto;padding-top:0.75rem;">
+							<a class="btn btn-secondary btn-sm" href="https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties" target="_blank" rel="noopener">Official LEP Rules ↗</a>
+						</div>
+					</article>
+
+					<!-- 5. How to Enroll or Change Your Plan -->
+					<article class="card mc-edu-card mc-edu-wide">
+						<span class="tag">Step-by-Step Enrollment</span>
+						<h3>How to Enroll or Change Your Part D or Medicare Advantage Plan</h3>
+						<div class="mc-steps-grid">
+							<div class="mc-step-box">
+								<strong>1. Compare With Your Exact Medications</strong>
+								<p>Use the 2027 tables above to narrow your options, then click any plan name to open its official Medicare.gov page and verify your exact doses and preferred retail pharmacy.</p>
+							</div>
+							<div class="mc-step-box">
+								<strong>2. Enroll Online, by Phone, or With the Plan</strong>
+								<p>Enroll directly on <a href="https://www.medicare.gov/plan-compare/#/?year=2027&amp;lang=en" target="_blank" rel="noopener">Medicare.gov Plan Finder</a>, call <strong>1-800-MEDICARE (1-800-633-4227)</strong> (TTY 1-877-486-2048), or call the insurance carrier directly. Have your red-white-and-blue Medicare card ready.</p>
+							</div>
+							<div class="mc-step-box">
+								<strong>3. Get Free Unbiased Local Help (Florida SHINE)</strong>
+								<p>Florida's State Health Insurance Assistance Program (<strong>SHINE</strong>) offers free, non-commissioned Medicare counseling at <strong>1-800-963-5337</strong> or <a href="https://www.floridashine.org/" target="_blank" rel="noopener">floridashine.org ↗</a>.</p>
+							</div>
+							<div class="mc-step-box">
+								<strong>4. Don't Cancel Your Old Plan First</strong>
+								<p>Joining a new Part D or Medicare Advantage plan during Open Enrollment <strong>automatically disenrolls you</strong> from your old plan when the new coverage starts — preventing accidental gaps in coverage.</p>
+							</div>
+						</div>
+					</article>
+				</div>
 			</section>
 
 			<!-- Methodology & CMS Source Footnote -->
 			<div class="card" style="margin-top:1.5rem;font-size:0.88rem;line-height:1.55;">
 				<strong>Data Source &amp; Pricing Notes (CMS CY 2027 PUF, updated <span id="cmsDataDate">2026-11-30</span>):</strong>
 				Plan premiums, deductibles, formulary coverage, tiers, and preferred-retail post-deductible cost-sharing rules are extracted directly from the official CMS CY 2027 Monthly Prescription Drug Plan Formulary &amp; Beneficiary Cost files (excluding all C-SNPs and D-SNPs).
-				Flat copays (e.g., <code>$47</code>) are exact 2027 plan amounts. Coinsurance estimates (<code>~$XX</code>) apply each plan's exact 2027 preferred-retail coinsurance % to the official 2027 CMS Maximum Fair Price (Eliquis $255.43/60ct, Jardiance $209.33/30ct, Trelegy $175/inhaler) or CMS negotiated 30-day pricing for non-MFP inhalers and post-MFP Xarelto (~$600 est.; CMS's first CY 2027 plan-specific quarterly pricing file releases Jan 20, 2027). Always click the plan link to confirm pharmacy-specific pricing on Medicare.gov.
+				Flat copays (e.g., <code>$47</code>) are exact 2027 plan amounts. Coinsurance estimates (<code>~$XX</code>) apply each plan's exact 2027 preferred-retail coinsurance % to the official 2027 CMS Maximum Fair Price (Eliquis $255.43/60ct, Jardiance $209.33/30ct, Trelegy $175/inhaler) or CMS negotiated 30-day pricing for non-MFP inhalers and live 34239 post-MFP Xarelto retail (~$639.45 midpoint of CVS/Walgreens; CMS's first CY 2027 plan-specific quarterly pricing file releases Jan 20, 2027). Always click the plan link to confirm pharmacy-specific pricing on Medicare.gov.
 			</div>
 		</main>
 
-		<div id="footer"></div>
+		<footer id="footerContainer"></footer>
+
+		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
+		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();"></script>
+		<script src="./js/medicare.js?v=1.0.0" defer></script>
 	</body>
 </html>
