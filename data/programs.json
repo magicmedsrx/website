@@ -2375,14 +2375,28 @@
       ],
       "applicationLinks": [
         {
-          "label": "BMS Patient Assistance Foundation Portal (bmspaf.org)",
-          "url": "https://www.bmspaf.org/",
-          "auditStatus": null
+          "label": "Eliquis / Primary BMSPAF Application (Direct Official PDF \u2014 9/30/26)",
+          "url": "https://www.bmspaf.org/static/media/Primary_Application_9.30.26.70a6e08aeed3f85d60a2.pdf"
         },
         {
-          "label": "BMSPAF Application Form \u2014 Eliquis, Orencia, Sotyktu, Nulojix (Rev. 09/26 PDF)",
-          "url": "https://assets.needymeds.org/papforms/bmspae0042.pdf",
-          "auditStatus": null
+          "label": "BMSPAF Online How-to-Apply Page (bmspaf.org)",
+          "url": "https://www.bmspaf.org/#/apply"
+        },
+        {
+          "label": "BMS Access Support Oncology/Hematology Form (2026 PDF)",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf"
+        },
+        {
+          "label": "Camzyos Application (9/30/26 PDF)",
+          "url": "https://www.bmspaf.org/static/media/Camzyos_Application_9.30.26.5059e6ab98369022f30c.pdf"
+        },
+        {
+          "label": "Cobenfy Application (9/30/26 PDF)",
+          "url": "https://www.bmspaf.org/static/media/Cobenfy_Application_9.30.26.edbc9f6b8250645283f8.pdf"
+        },
+        {
+          "label": "Zeposia Application (9/30/26 PDF)",
+          "url": "https://www.bmspaf.org/static/media/Zeposia_Application_9.30.26.a4d253570d4938b7d4a9.pdf"
         }
       ],
       "reEnrollment": "\u2022 Beginning in November, a new application will be mailed to the patient and the provider office will be faxed that it\nis time to re-enroll patient\n\u2022 Re-enrollment application is the same as initial application\n\u2022 Medicare part D patients will need to spend 3% out of pocket on prescriptions each calendar year",
@@ -2392,7 +2406,7 @@
           "name": "ABRAXANE\u00ae (paclitaxel protein-bound particles for injectable suspension (albumin-bound))",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2401,7 +2415,7 @@
           "name": "AUGTYRO (repotrectinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2410,7 +2424,7 @@
           "name": "CAMZYOS (mavacamten)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/",
+          "url": "https://www.bmspaf.org/static/media/Camzyos_Application_9.30.26.5059e6ab98369022f30c.pdf",
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -2419,7 +2433,7 @@
           "name": "COBENFY (xanomeline and trospium chloride)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/",
+          "url": "https://www.bmspaf.org/static/media/Cobenfy_Application_9.30.26.edbc9f6b8250645283f8.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -2435,7 +2449,7 @@
           "name": "ELIQUIS\u00ae (apixaban)",
           "covered": true,
           "group": null,
-          "url": "https://assets.needymeds.org/papforms/bmspae0042.pdf",
+          "url": "https://www.bmspaf.org/static/media/Primary_Application_9.30.26.70a6e08aeed3f85d60a2.pdf",
           "diseaseStates": [
             "Blood Thinners"
           ]
@@ -2444,7 +2458,7 @@
           "name": "EMPLICITI\u00ae (elotuzumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2453,7 +2467,7 @@
           "name": "IDHIFA\u00ae (Enasidenib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2462,7 +2476,7 @@
           "name": "INREBIC\u00ae (fedratinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2471,7 +2485,7 @@
           "name": "ISTODAX\u00ae (Romidepsin)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2480,7 +2494,7 @@
           "name": "KRAZATI (adagrasib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2489,7 +2503,7 @@
           "name": "NULOJIX\u00ae (belatacept))",
           "covered": true,
           "group": null,
-          "url": "https://assets.needymeds.org/papforms/bmspae0042.pdf",
+          "url": "https://www.bmspaf.org/static/media/Primary_Application_9.30.26.70a6e08aeed3f85d60a2.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2498,7 +2512,7 @@
           "name": "ONUREG\u00ae (azactidine tablets)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2507,7 +2521,7 @@
           "name": "OPDIVO\u00ae (nivolumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2516,7 +2530,7 @@
           "name": "OPDUALAG\u2122 (nivolumab and relatlimab \u2013 rmbw)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2525,7 +2539,7 @@
           "name": "ORENCIA\u00ae (Abatacept)",
           "covered": true,
           "group": null,
-          "url": "https://assets.needymeds.org/papforms/bmspae0042.pdf",
+          "url": "https://www.bmspaf.org/static/media/Primary_Application_9.30.26.70a6e08aeed3f85d60a2.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2534,7 +2548,7 @@
           "name": "POMALYST\u00ae (pomalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2543,7 +2557,7 @@
           "name": "REBLOZYL\u00ae (lUSPatercept-aamt)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2552,7 +2566,7 @@
           "name": "REVLIMID\u00ae (lenalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2561,7 +2575,7 @@
           "name": "SOTYKTU (deucravacitinib)",
           "covered": true,
           "group": null,
-          "url": "https://assets.needymeds.org/papforms/bmspae0042.pdf",
+          "url": "https://www.bmspaf.org/static/media/Primary_Application_9.30.26.70a6e08aeed3f85d60a2.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2570,7 +2584,7 @@
           "name": "SPRYCEL\u00ae (dasatinib)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2579,7 +2593,7 @@
           "name": "THALOMID\u00ae (thalidomide)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2588,7 +2602,7 @@
           "name": "VIDAZA\u00ae (azacitidine for injection)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2597,7 +2611,7 @@
           "name": "YERVOY\u00ae (Ipilimumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmsaccesssupport.com/",
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2606,7 +2620,7 @@
           "name": "ZEPOSIA\u00ae (ozanimod)",
           "covered": true,
           "group": null,
-          "url": "https://www.bmspaf.org/",
+          "url": "https://www.bmspaf.org/static/media/Zeposia_Application_9.30.26.a4d253570d4938b7d4a9.pdf",
           "diseaseStates": [
             "Auto-Immune"
           ]
