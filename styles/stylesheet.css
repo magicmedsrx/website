@@ -1341,7 +1341,7 @@ footer#footerContainer {
 }
 .mc-edu-grid {
 	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 1.15rem;
 }
 .mc-edu-card {
@@ -1454,7 +1454,7 @@ footer#footerContainer {
 	color: var(--red-text);
 	font-size: 1.05rem;
 }
-@media (max-width: 860px) {
+@media (max-width: 1020px) {
 	.mc-edu-grid {
 		grid-template-columns: 1fr;
 	}
