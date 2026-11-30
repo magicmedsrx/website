@@ -1478,22 +1478,33 @@ footer#footerContainer {
 	font-size: 0.82rem;
 }
 .mc-table-wrap {
-	overflow-x: auto;
+	overflow: auto;
+	max-height: 74vh;
+	position: relative;
 }
 .mc-table {
 	width: 100%;
 	min-width: 960px;
 	font-size: 0.83rem;
+	border-collapse: separate;
+	border-spacing: 0;
 }
 .mc-table thead th {
+	position: sticky;
+	top: 0;
+	z-index: 4;
+	background: var(--teal-darker);
+	color: #fff;
 	vertical-align: bottom;
 	padding: 0.6rem 0.38rem;
 	line-height: 1.22;
 	text-align: center;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16);
 }
 .mc-table thead th.mc-plan-col {
 	text-align: left;
 	padding-left: 0.7rem;
+	z-index: 5;
 }
 .mc-th-name {
 	font-weight: 700;
@@ -1633,9 +1644,15 @@ footer#footerContainer {
 	body {
 		background: #fff !important;
 	}
-	.table-wrap {
+	.table-wrap,
+	.mc-table-wrap {
 		overflow: visible !important;
+		max-height: none !important;
 		border: 1px solid #bbb !important;
+	}
+	.mc-table thead th {
+		position: static !important;
+		box-shadow: none !important;
 	}
 	.mc-table th,
 	.mc-table td {
