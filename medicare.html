@@ -1,70 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
-		<!-- © 2022–2026 Kyle Ames. All rights reserved. -->
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="author" content="Kyle Ames" />
-		<meta name="description" content="Florida Medicare Part D, Medicare Advantage, and Extra Help (LIS) comparison resources." />
-		<link href="./img/favicon.ico" rel="icon" type="image/x-icon" />
+		<title>2027 Florida Medicare Part D &amp; Advantage Plans — Magic Meds Rx</title>
+		<link rel="icon" type="image/png" href="./img/favicon.png" />
 		<link rel="stylesheet" href="./styles/stylesheet.css?v=1.0.0" />
-		<title>Medicare Plans — MAGIC Meds Rx</title>
+		<script src="./js/include.js?v=1.0.0" defer></script>
+		<script src="./js/medicare.js?v=1.0.0" defer></script>
 	</head>
-
 	<body>
-		<nav id="navContainer"></nav>
+		<div id="header"></div>
 
-		<main class="page-wrap">
-			<section class="card">
-				<div class="split-hero">
-					<img
-						src="./img/floridamap.jpg.webp"
-						width="366"
-						height="453"
-						loading="lazy"
-						alt="Florida Medicare resources"
-					/>
+		<main class="container container-wide">
+			<section class="page-header">
+				<div class="page-header-row">
 					<div>
-						<span class="badge badge-sky">Florida Medicare Resources</span>
-						<h1 style="margin-top:0.5rem;">Medicare Part D &amp; Advantage Comparisons</h1>
-						<p style="color:var(--ink-muted);">
-							Review side-by-side comparisons of Florida Medicare Part D prescription drug plans (PDPs), Medicare Advantage plans (MA-PDs), and Low-Income Subsidy (Extra Help) qualification guidelines.
+						<div class="eyebrow">CMS Official CY 2027 Data · Sarasota (34239) &amp; Manatee (34209)</div>
+						<h1>2027 Florida Medicare Part D &amp; Advantage Plans</h1>
+						<p>
+							Post-deductible monthly cost comparison for our 8 monitored brand-name medications across all
+							Florida Stand-Alone Part D plans and all non-SNP Medicare Advantage PPO &amp; HMO plans in
+							Sarasota and Manatee counties. Click any plan name to open its official Medicare.gov page.
 						</p>
-
-						<div class="link-stack">
-							<a class="action-tile" id="medicareextrahelp" href="./pdf/viewer.html">
-								<span>Do I qualify for Medicare Extra Help (LIS)?</span>
-								<span>Open Guide ↗</span>
-							</a>
-							<a class="action-tile" id="pdppreview" href="./pdf/viewer.html">
-								<span>Florida Medicare Part D (PDP) Comparison</span>
-								<span>Open PDF ↗</span>
-							</a>
-							<a class="action-tile" id="mapdpreview" href="./pdf/viewer.html">
-								<span>Florida Medicare Advantage (MA-PD) Comparison</span>
-								<span>Open PDF ↗</span>
-							</a>
-						</div>
+					</div>
+					<div class="cta-row">
+						<button type="button" id="mcPrintBtn" class="btn btn-secondary btn-sm">Print / Save PDF</button>
+						<a class="btn btn-primary btn-sm" href="https://www.medicare.gov/plan-compare/#/?year=2027&amp;lang=en" target="_blank" rel="noopener">Medicare.gov Plan Finder ↗</a>
 					</div>
 				</div>
 			</section>
 
-			<section class="card-sand">
-				<h2 class="section-heading">Key 2027 Medicare Part D Updates (Effective Jan 1, 2027)</h2>
-				<ul style="margin:0;padding-left:1.3rem;">
-					<li><strong>Annual Out-of-Pocket Cap:</strong> $2,400 for covered Part D drugs in 2027 (up from $2,100 in 2026); maximum standard deductible is $700.</li>
-					<li><strong>Eliquis vs. Xarelto:</strong> Eliquis remains on every Part D formulary in 2027 (CMS negotiated MFP $237.25/30 days). CMS deselected Xarelto effective Jan 1, 2027 — several plans dropped brand Xarelto 10/15/20 mg from their 2027 formularies, so verify exact plan coverage before discharge.</li>
-					<li><strong>Negotiated Inhaler Prices (Jan 1, 2027):</strong> CMS negotiated MFPs take effect for <strong>Trelegy Ellipta ($175/30 days)</strong> and <strong>Breo Ellipta ($67/30 days)</strong>; <strong>Anoro Ellipta ($130/30 days)</strong> takes effect Jan 1, 2028.</li>
-					<li><strong>Official Plan Finder:</strong> Always verify real-time plan formularies at <a href="https://www.medicare.gov/plan-compare/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">Medicare.gov Plan Finder ↗</a>.</li>
+			<!-- Key 2027 Part D Clinical Highlights -->
+			<div class="callout callout-info" style="margin-bottom:1.5rem;">
+				<strong>Key 2027 Medicare Part D Updates:</strong>
+				<ul style="margin:0.45rem 0 0 1.2rem;padding:0;line-height:1.6;">
+					<li><strong>2027 Out-of-Pocket Cap &amp; Deductible:</strong> Annual Part D OOP cap is <strong>$2,400</strong> (up from $2,100 in 2026); standard max deductible is <strong>$700</strong>.</li>
+					<li><strong>2027 Negotiated MFPs (Covered on 100% of Plans):</strong> <strong>Eliquis</strong> $255.43/60ct ($237.25 avg 30d), <strong>Jardiance</strong> $209.33/30ct ($202.33 avg 30d), <strong>Trelegy Ellipta</strong> $175/30d, and <strong>Breo Ellipta</strong> $67/30d. <em>(Anoro Ellipta $130/30d begins Jan 1, 2028.)</em></li>
+					<li><strong>Xarelto 15/20 mg Alert:</strong> Deselected from the CMS Negotiation Program effective Jan 1, 2027 — dropped to <strong>Not Covered</strong> on 6 of 11 FL PDPs (Humana, UHC/AARP, HealthSpring) and 12 of 33 Sarasota/Manatee MA-PDs, and returned to post-MFP commercial pricing (~$600/mo retail before coinsurance) where still covered.</li>
+					<li><strong>Retired from Monitoring for 2027:</strong> Dapagliflozin, sacubitril-valsartan, and ticagrelor are no longer tracked here as affordable cash generics are now available via Cost Plus Drugs and GoodRx.</li>
 				</ul>
-				<p style="margin-top:1rem;font-size:0.9rem;color:var(--ink-muted);">Additional state Medicare comparisons available upon request via <a href="mailto:MagicMedsRx@gmail.com">MagicMedsRx@gmail.com</a>.</p>
+			</div>
+
+			<!-- Tabs -->
+			<div class="inst-tabs" role="tablist" aria-label="2027 Medicare plan views">
+				<button type="button" class="inst-tab active" data-mc-tab="pdp" role="tab" aria-selected="true">
+					2027 FL Part D Plans (PDP) <span class="tab-count" id="pdpCount">11</span>
+				</button>
+				<button type="button" class="inst-tab" data-mc-tab="ma" role="tab" aria-selected="false">
+					2027 Sarasota &amp; Manatee MA-PD (Non-SNP) <span class="tab-count" id="maCount">33</span>
+				</button>
+				<button type="button" class="inst-tab" data-mc-tab="extra" role="tab" aria-selected="false">
+					Preferred Pharmacies, Extra Help &amp; 2026 Archive
+				</button>
+			</div>
+
+			<!-- Filter Controls -->
+			<div id="medicareControls" class="card mc-controls-card">
+				<div class="mc-controls-row">
+					<div class="mc-search-wrap">
+						<input type="search" id="mcSearch" class="filter-input" placeholder="Search carrier or plan name (e.g., Wellcare, Humana, Aetna, BlueMedicare)..." />
+					</div>
+					<div id="maOnlyFilters" class="mc-inline-filters" style="display:none;">
+						<select id="mcCounty" class="filter-select" aria-label="Filter by county">
+							<option value="all">Both Counties (34239 &amp; 34209)</option>
+							<option value="34239">Sarasota County (34239)</option>
+							<option value="34209">Manatee County (34209)</option>
+						</select>
+						<select id="mcSubtype" class="filter-select" aria-label="Filter by plan type">
+							<option value="all">All Non-SNP (PPO &amp; HMO)</option>
+							<option value="ppo">PPO / Regional PPO only</option>
+							<option value="hmo">HMO / HMO-POS only</option>
+						</select>
+					</div>
+					<select id="mcMustCover" class="filter-select" aria-label="Must cover drug">
+						<option value="all">Filter: Any coverage</option>
+					</select>
+					<select id="mcSortBy" class="filter-select" aria-label="Sort plans">
+						<option value="premium">Sort: Lowest Premium</option>
+						<option value="name">Sort: Plan Name (A–Z)</option>
+					</select>
+				</div>
+			</div>
+
+			<!-- Dynamic Comparison Table -->
+			<section id="medicareAppBody" aria-live="polite">
+				<div class="card"><p class="muted">Loading CMS CY 2027 Florida plan data…</p></div>
 			</section>
+
+			<!-- Methodology & CMS Source Footnote -->
+			<div class="card" style="margin-top:1.5rem;font-size:0.88rem;line-height:1.55;">
+				<strong>Data Source &amp; Pricing Notes (CMS CY 2027 PUF, updated <span id="cmsDataDate">2026-11-30</span>):</strong>
+				Plan premiums, deductibles, formulary coverage, tiers, and preferred-retail post-deductible cost-sharing rules are extracted directly from the official CMS CY 2027 Monthly Prescription Drug Plan Formulary &amp; Beneficiary Cost files (excluding all C-SNPs and D-SNPs).
+				Flat copays (e.g., <code>$47</code>) are exact 2027 plan amounts. Coinsurance estimates (<code>~$XX</code>) apply each plan's exact 2027 preferred-retail coinsurance % to the official 2027 CMS Maximum Fair Price (Eliquis $255.43/60ct, Jardiance $209.33/30ct, Trelegy $175/inhaler) or CMS negotiated 30-day pricing for non-MFP inhalers and post-MFP Xarelto (~$600 est.; CMS's first CY 2027 plan-specific quarterly pricing file releases Jan 20, 2027). Always click the plan link to confirm pharmacy-specific pricing on Medicare.gov.
+			</div>
 		</main>
 
-		<footer id="footerContainer"></footer>
-
-		<script src="./js/pdf_decorations.js?v=1.0.0"></script>
-		<script src="./js/include.js?v=1.0.0" onload="mkNavBar();mkFooter();fillMedicareLinks();"></script>
+		<div id="footer"></div>
 	</body>
 </html>

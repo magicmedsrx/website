@@ -1,0 +1,4885 @@
+{
+  "contractYear": 2027,
+  "cmsDataDate": "2026-11-30",
+  "sourceNote": "Generated directly from CMS Official CY 2027 Monthly Prescription Drug Plan Formulary & Beneficiary Cost PUF (2027_20261130). Flat copays are exact 2027 plan amounts. Coinsurance dollar figures (~$) multiply each plan's exact 2027 preferred-retail coinsurance % by the official 2027 CMS Maximum Fair Price (Eliquis $255.43/60ct, Jardiance $209.33/30ct, Trelegy $175/inhaler) or CMS negotiated 30-day pricing (non-MFP inhalers & post-MFP Xarelto ~$600 est.). Always confirm exact pharmacy-specific pricing via the Medicare.gov plan link.",
+  "zips": {
+    "34239": "Sarasota County, FL",
+    "34209": "Manatee County, FL"
+  },
+  "drugs": [
+    {
+      "key": "eliquis",
+      "label": "Eliquis",
+      "detail": "5 mg (60 tabs)",
+      "mfp2027": true,
+      "base30": 255.43,
+      "basis": "2027 CMS MFP ($255.43 / 60 tabs)"
+    },
+    {
+      "key": "jardiance",
+      "label": "Jardiance",
+      "detail": "10/25 mg (30 tabs)",
+      "mfp2027": true,
+      "base30": 209.33,
+      "basis": "2027 CMS MFP ($209.33 / 30 tabs)"
+    },
+    {
+      "key": "xarelto",
+      "label": "Xarelto",
+      "detail": "15/20 mg (30 tabs)",
+      "mfp2027": false,
+      "base30": 600.0,
+      "basis": "Deselected Jan 1, 2027 \u2014 est. ~$600 post-MFP retail (verify on Medicare.gov)"
+    },
+    {
+      "key": "stiolto",
+      "label": "Stiolto Respimat",
+      "detail": "1 inhaler",
+      "mfp2027": false,
+      "base30": 465.74,
+      "basis": "CMS Q3 2026 median negotiated 30-day price (~$466)"
+    },
+    {
+      "key": "bevespi",
+      "label": "Bevespi Aerosphere",
+      "detail": "1 inhaler",
+      "mfp2027": false,
+      "base30": 435.91,
+      "basis": "CMS Q3 2026 median negotiated 30-day price (~$436)"
+    },
+    {
+      "key": "breztri",
+      "label": "Breztri Aerosphere",
+      "detail": "1 inhaler",
+      "mfp2027": false,
+      "base30": 657.93,
+      "basis": "CMS Q3 2026 median negotiated 30-day price (~$658)"
+    },
+    {
+      "key": "anoro",
+      "label": "Anoro Ellipta",
+      "detail": "1 inhaler",
+      "mfp2027": false,
+      "base30": 476.05,
+      "basis": "CMS Q3 2026 median negotiated 30-day price (~$476; 2028 MFP $130)"
+    },
+    {
+      "key": "trelegy",
+      "label": "Trelegy Ellipta",
+      "detail": "1 inhaler",
+      "mfp2027": true,
+      "base30": 175.0,
+      "basis": "2027 CMS MFP ($175.00 / 30 days)"
+    }
+  ],
+  "pdpPlans": [
+    {
+      "id": "S4802-146-0",
+      "name": "Wellcare Value Script (PDP)",
+      "carrier": "WELLCARE PRESCRIPTION INSURANCE, INC.",
+      "subtype": "PDP",
+      "premium": 5.3,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-146-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T2)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T2)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T2)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T2)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T2)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T2)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T2)"
+        }
+      }
+    },
+    {
+      "id": "S4802-083-0",
+      "name": "Wellcare Classic (PDP)",
+      "carrier": "WELLCARE PRESCRIPTION INSURANCE, INC.",
+      "subtype": "PDP",
+      "premium": 7.3,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S4802-083-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T2)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T2)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T2)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T2)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T2)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T2)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T2)"
+        }
+      }
+    },
+    {
+      "id": "S5715-032-0",
+      "name": "HealthSpring Assurance Rx (PDP)",
+      "carrier": "MEDCO CONTAINMENT LIFE & MEDCO CONTAINMENT NY & HEALTH CARE",
+      "subtype": "PDP",
+      "premium": 9.3,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5715-032-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": false,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": false
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5884-190-0",
+      "name": "Humana Value Rx Plan (PDP)",
+      "carrier": "Humana Insurance Co. & Humana Insurance Co. of NY",
+      "subtype": "PDP",
+      "premium": 45.2,
+      "deductible": 687.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-190-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 51.09,
+          "isEstimate": true,
+          "display": "~$51",
+          "ruleText": "20% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 41.87,
+          "isEstimate": true,
+          "display": "~$42",
+          "ruleText": "20% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 93.15,
+          "isEstimate": true,
+          "display": "~$93",
+          "ruleText": "20% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 131.59,
+          "isEstimate": true,
+          "display": "~$132",
+          "ruleText": "20% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 35.0,
+          "isEstimate": true,
+          "display": "~$35",
+          "ruleText": "20% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5884-105-0",
+      "name": "Humana Basic Rx Plan (PDP)",
+      "carrier": "Humana Insurance Co. & Humana Insurance Co. of NY",
+      "subtype": "PDP",
+      "premium": 90.3,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-105-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 116.44,
+          "isEstimate": true,
+          "display": "~$116",
+          "ruleText": "25% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5601-022-0",
+      "name": "SilverScript Choice (PDP)",
+      "carrier": "SILVERSCRIPT INSURANCE COMPANY",
+      "subtype": "PDP",
+      "premium": 126.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5601-022-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 58.75,
+          "isEstimate": true,
+          "display": "~$59",
+          "ruleText": "23% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 48.15,
+          "isEstimate": true,
+          "display": "~$48",
+          "ruleText": "23% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 138.0,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "23% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 151.32,
+          "isEstimate": true,
+          "display": "~$151",
+          "ruleText": "23% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 109.49,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "23% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 23.0,
+          "estDollar": 40.25,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "23% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5884-157-0",
+      "name": "Humana Premier Rx Plan (PDP)",
+      "carrier": "Humana Insurance Co. & Humana Insurance Co. of NY",
+      "subtype": "PDP",
+      "premium": 135.2,
+      "deductible": 350.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5884-157-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 16.0,
+          "estDollar": 40.87,
+          "isEstimate": true,
+          "display": "~$41",
+          "ruleText": "16% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 16.0,
+          "estDollar": 33.49,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "16% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 16.0,
+          "estDollar": 74.52,
+          "isEstimate": true,
+          "display": "~$75",
+          "ruleText": "16% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 16.0,
+          "estDollar": 105.27,
+          "isEstimate": true,
+          "display": "~$105",
+          "ruleText": "16% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 16.0,
+          "estDollar": 28.0,
+          "isEstimate": true,
+          "display": "~$28",
+          "ruleText": "16% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5921-356-0",
+      "name": "AARP Medicare Rx Saver from UHC (PDP)",
+      "carrier": "UNITEDHEALTHCARE INS. CO. & UHC INS. CO. OF NY",
+      "subtype": "PDP",
+      "premium": 149.2,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-356-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 97.81,
+          "isEstimate": true,
+          "display": "~$98",
+          "ruleText": "21% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": false
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5904-001-0",
+      "name": "BlueMedicare Premier Rx (PDP)",
+      "carrier": "BLUE CROSS AND BLUE SHIELD OF FLORIDA, INC.",
+      "subtype": "PDP",
+      "premium": 164.6,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-001-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 32.0,
+          "estDollar": 192.0,
+          "isEstimate": true,
+          "display": "~$192",
+          "ruleText": "32% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 90.45,
+          "isEstimate": true,
+          "display": "~$90",
+          "ruleText": "19% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5921-383-0",
+      "name": "AARP Medicare Rx Preferred from UHC (PDP)",
+      "carrier": "UNITEDHEALTHCARE INS. CO. & UHC INS. CO. OF NY",
+      "subtype": "PDP",
+      "premium": 184.1,
+      "deductible": 300.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5921-383-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 56.19,
+          "isEstimate": true,
+          "display": "~$56",
+          "ruleText": "22% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 46.05,
+          "isEstimate": true,
+          "display": "~$46",
+          "ruleText": "22% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 102.46,
+          "isEstimate": true,
+          "display": "~$102",
+          "ruleText": "22% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 144.74,
+          "isEstimate": true,
+          "display": "~$145",
+          "ruleText": "22% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 104.73,
+          "isEstimate": true,
+          "display": "~$105",
+          "ruleText": "22% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 38.5,
+          "isEstimate": true,
+          "display": "~$38",
+          "ruleText": "22% (T3)"
+        }
+      }
+    },
+    {
+      "id": "S5904-002-0",
+      "name": "BlueMedicare Complete Rx (PDP)",
+      "carrier": "BLUE CROSS AND BLUE SHIELD OF FLORIDA, INC.",
+      "subtype": "PDP",
+      "premium": 326.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-S5904-002-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 26.0,
+          "estDollar": 156.0,
+          "isEstimate": true,
+          "display": "~$156",
+          "ruleText": "26% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 90.45,
+          "isEstimate": true,
+          "display": "~$90",
+          "ruleText": "19% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      }
+    }
+  ],
+  "maPlans": [
+    {
+      "id": "H2406-009-0",
+      "name": "AARP Medicare Advantage from UHC FL-0017 (PPO)",
+      "carrier": "CARE IMPROVEMENT PLUS SOUTH CENTRAL INSURANCE CO.",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 685.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2406-009-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 97.81,
+          "isEstimate": true,
+          "display": "~$98",
+          "ruleText": "21% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 138.17,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "21% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5521-710-0",
+      "name": "Aetna Medicare Signature (PPO)",
+      "carrier": "AETNA LIFE INSURANCE COMPANY",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-710-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 43.42,
+          "isEstimate": true,
+          "display": "~$43",
+          "ruleText": "17% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 35.59,
+          "isEstimate": true,
+          "display": "~$36",
+          "ruleText": "17% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 102.0,
+          "isEstimate": true,
+          "display": "~$102",
+          "ruleText": "17% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 74.1,
+          "isEstimate": true,
+          "display": "~$74",
+          "ruleText": "17% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 111.85,
+          "isEstimate": true,
+          "display": "~$112",
+          "ruleText": "17% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 80.93,
+          "isEstimate": true,
+          "display": "~$81",
+          "ruleText": "17% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 29.75,
+          "isEstimate": true,
+          "display": "~$30",
+          "ruleText": "17% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5521-272-0",
+      "name": "Aetna Medicare Signature Legacy (PPO)",
+      "carrier": "AETNA LIFE INSURANCE COMPANY",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5521-272-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 43.42,
+          "isEstimate": true,
+          "display": "~$43",
+          "ruleText": "17% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 35.59,
+          "isEstimate": true,
+          "display": "~$36",
+          "ruleText": "17% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 102.0,
+          "isEstimate": true,
+          "display": "~$102",
+          "ruleText": "17% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 74.1,
+          "isEstimate": true,
+          "display": "~$74",
+          "ruleText": "17% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 111.85,
+          "isEstimate": true,
+          "display": "~$112",
+          "ruleText": "17% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 80.93,
+          "isEstimate": true,
+          "display": "~$81",
+          "ruleText": "17% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 29.75,
+          "isEstimate": true,
+          "display": "~$30",
+          "ruleText": "17% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5434-024-0",
+      "name": "BlueMedicare Value (PPO)",
+      "carrier": "BLUE CROSS AND BLUE SHIELD OF FLORIDA, INC.",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 597.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-024-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 28.0,
+          "estDollar": 168.0,
+          "isEstimate": true,
+          "display": "~$168",
+          "ruleText": "28% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 90.45,
+          "isEstimate": true,
+          "display": "~$90",
+          "ruleText": "19% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H9884-016-0",
+      "name": "DEVOTED CHOICE GIVEBACK 016 FL (PPO)",
+      "carrier": "DEVOTED HEALTH INSURANCE COMPANY",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 650.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H9884-016-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H7617-126-0",
+      "name": "Humana Essentials Plus Giveback (PPO)",
+      "carrier": "EMPHESYS INSURANCE COMPANY",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H7617-126-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5216-072-0",
+      "name": "Humana Value Choice (PPO)",
+      "carrier": "HUMANA INSURANCE COMPANY",
+      "subtype": "PPO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5216-072-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 43.42,
+          "isEstimate": true,
+          "display": "~$43",
+          "ruleText": "17% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 35.59,
+          "isEstimate": true,
+          "display": "~$36",
+          "ruleText": "17% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 79.18,
+          "isEstimate": true,
+          "display": "~$79",
+          "ruleText": "17% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 111.85,
+          "isEstimate": true,
+          "display": "~$112",
+          "ruleText": "17% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 29.75,
+          "isEstimate": true,
+          "display": "~$30",
+          "ruleText": "17% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "R5826-074-0",
+      "name": "HumanaChoice R5826-074 (Regional PPO)",
+      "carrier": "HUMANA INSURANCE COMPANY",
+      "subtype": "Regional PPO",
+      "premium": 35.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-074-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 116.44,
+          "isEstimate": true,
+          "display": "~$116",
+          "ruleText": "25% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "R5826-005-0",
+      "name": "HumanaChoice R5826-005 (Regional PPO)",
+      "carrier": "HUMANA INSURANCE COMPANY",
+      "subtype": "Regional PPO",
+      "premium": 88.8,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R5826-005-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 116.44,
+          "isEstimate": true,
+          "display": "~$116",
+          "ruleText": "25% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "R0759-001-0",
+      "name": "AARP Medicare Advantage from UHC FL-0031 (Regional PPO)",
+      "carrier": "CARE IMPROVEMENT PLUS SOUTH CENTRAL INSURANCE CO.",
+      "subtype": "Regional PPO",
+      "premium": 114.8,
+      "deductible": 685.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-R0759-001-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 97.81,
+          "isEstimate": true,
+          "display": "~$98",
+          "ruleText": "21% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 138.17,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "21% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5434-002-0",
+      "name": "BlueMedicare Select (PPO)",
+      "carrier": "BLUE CROSS AND BLUE SHIELD OF FLORIDA, INC.",
+      "subtype": "PPO",
+      "premium": 154.4,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5434-002-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 26.0,
+          "estDollar": 156.0,
+          "isEstimate": true,
+          "display": "~$156",
+          "ruleText": "26% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 90.45,
+          "isEstimate": true,
+          "display": "~$90",
+          "ruleText": "19% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      },
+      "counties": [
+        "34209"
+      ]
+    },
+    {
+      "id": "H1045-059-0",
+      "name": "AARP Medicare Advantage CareFlex from UHC FL-34 (HMO-POS)",
+      "carrier": "PREFERRED CARE PARTNERS, INC.",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 685.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-059-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 56.19,
+          "isEstimate": true,
+          "display": "~$56",
+          "ruleText": "22% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 46.05,
+          "isEstimate": true,
+          "display": "~$46",
+          "ruleText": "22% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 102.46,
+          "isEstimate": true,
+          "display": "~$102",
+          "ruleText": "22% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 144.74,
+          "isEstimate": true,
+          "display": "~$145",
+          "ruleText": "22% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 104.73,
+          "isEstimate": true,
+          "display": "~$105",
+          "ruleText": "22% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 22.0,
+          "estDollar": 38.5,
+          "isEstimate": true,
+          "display": "~$38",
+          "ruleText": "22% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1045-028-0",
+      "name": "AARP Medicare Advantage from UHC FL-0006 (HMO-POS)",
+      "carrier": "PREFERRED CARE PARTNERS, INC.",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 405.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-028-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 97.81,
+          "isEstimate": true,
+          "display": "~$98",
+          "ruleText": "21% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 138.17,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "21% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1045-034-0",
+      "name": "AARP Medicare Advantage from UHC FL-0010 (HMO-POS)",
+      "carrier": "PREFERRED CARE PARTNERS, INC.",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 405.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1045-034-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 97.81,
+          "isEstimate": true,
+          "display": "~$98",
+          "ruleText": "21% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 138.17,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "21% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1609-025-0",
+      "name": "Aetna Medicare Select (HMO)",
+      "carrier": "AETNA HEALTH INC. (FL)",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-025-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 51.09,
+          "isEstimate": true,
+          "display": "~$51",
+          "ruleText": "20% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 41.87,
+          "isEstimate": true,
+          "display": "~$42",
+          "ruleText": "20% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 120.0,
+          "isEstimate": true,
+          "display": "~$120",
+          "ruleText": "20% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 87.18,
+          "isEstimate": true,
+          "display": "~$87",
+          "ruleText": "20% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 131.59,
+          "isEstimate": true,
+          "display": "~$132",
+          "ruleText": "20% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 95.21,
+          "isEstimate": true,
+          "display": "~$95",
+          "ruleText": "20% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 35.0,
+          "isEstimate": true,
+          "display": "~$35",
+          "ruleText": "20% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1609-028-0",
+      "name": "Aetna Medicare Select Extra (HMO-POS)",
+      "carrier": "AETNA HEALTH INC. (FL)",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1609-028-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 43.42,
+          "isEstimate": true,
+          "display": "~$43",
+          "ruleText": "17% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 35.59,
+          "isEstimate": true,
+          "display": "~$36",
+          "ruleText": "17% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 102.0,
+          "isEstimate": true,
+          "display": "~$102",
+          "ruleText": "17% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 74.1,
+          "isEstimate": true,
+          "display": "~$74",
+          "ruleText": "17% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 111.85,
+          "isEstimate": true,
+          "display": "~$112",
+          "ruleText": "17% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 80.93,
+          "isEstimate": true,
+          "display": "~$81",
+          "ruleText": "17% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 17.0,
+          "estDollar": 29.75,
+          "isEstimate": true,
+          "display": "~$30",
+          "ruleText": "17% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1035-019-0",
+      "name": "BlueMedicare Classic (HMO)",
+      "carrier": "FLORIDA BLUE MEDICARE, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-019-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 48.53,
+          "isEstimate": true,
+          "display": "~$49",
+          "ruleText": "19% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 39.77,
+          "isEstimate": true,
+          "display": "~$40",
+          "ruleText": "19% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 26.0,
+          "estDollar": 156.0,
+          "isEstimate": true,
+          "display": "~$156",
+          "ruleText": "26% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 88.49,
+          "isEstimate": true,
+          "display": "~$88",
+          "ruleText": "19% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 125.01,
+          "isEstimate": true,
+          "display": "~$125",
+          "ruleText": "19% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 90.45,
+          "isEstimate": true,
+          "display": "~$90",
+          "ruleText": "19% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 19.0,
+          "estDollar": 33.25,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "19% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1035-045-0",
+      "name": "BlueMedicare Premier (HMO)",
+      "carrier": "FLORIDA BLUE MEDICARE, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 350.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1035-045-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 4,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 27.0,
+          "estDollar": 162.0,
+          "isEstimate": true,
+          "display": "~$162",
+          "ruleText": "27% (T4)"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 116.44,
+          "isEstimate": true,
+          "display": "~$116",
+          "ruleText": "25% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1290-025-0",
+      "name": "DEVOTED CORE 025 FL (HMO)",
+      "carrier": "DEVOTED HEALTH PLAN OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 650.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-025-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1290-061-0",
+      "name": "DEVOTED CORE 061 FL (HMO)",
+      "carrier": "DEVOTED HEALTH PLAN OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 650.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-061-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1290-032-0",
+      "name": "DEVOTED GIVEBACK 032 FL (HMO)",
+      "carrier": "DEVOTED HEALTH PLAN OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 650.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-032-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 53.64,
+          "isEstimate": true,
+          "display": "~$54",
+          "ruleText": "21% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 43.96,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "21% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 126.0,
+          "isEstimate": true,
+          "display": "~$126",
+          "ruleText": "21% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 91.54,
+          "isEstimate": true,
+          "display": "~$92",
+          "ruleText": "21% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 138.17,
+          "isEstimate": true,
+          "display": "~$138",
+          "ruleText": "21% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 99.97,
+          "isEstimate": true,
+          "display": "~$100",
+          "ruleText": "21% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 21.0,
+          "estDollar": 36.75,
+          "isEstimate": true,
+          "display": "~$37",
+          "ruleText": "21% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1290-109-0",
+      "name": "DEVOTED GIVEBACK EXTRAS 109 FL (HMO)",
+      "carrier": "DEVOTED HEALTH PLAN OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-109-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5427-060-0",
+      "name": "Freedom Medicare Plan Rx (HMO)",
+      "carrier": "FREEDOM HEALTH, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-060-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        }
+      },
+      "counties": [
+        "34239"
+      ]
+    },
+    {
+      "id": "H5427-091-0",
+      "name": "Freedom Platinum Plan Rx (HMO)",
+      "carrier": "FREEDOM HEALTH, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-091-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 30.0,
+          "estDollar": 30.0,
+          "display": "$30"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5427-103-0",
+      "name": "Freedom Platinum Rewards Plan Rx (HMO)",
+      "carrier": "FREEDOM HEALTH, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5427-103-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 35.0,
+          "estDollar": 35.0,
+          "display": "$35"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5410-059-0",
+      "name": "HealthSpring Preferred (HMO)",
+      "carrier": "HEALTHSPRING OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 400.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5410-059-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": false,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 51.09,
+          "isEstimate": true,
+          "display": "~$51",
+          "ruleText": "20% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 41.87,
+          "isEstimate": true,
+          "display": "~$42",
+          "ruleText": "20% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": false
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 95.21,
+          "isEstimate": true,
+          "display": "~$95",
+          "ruleText": "20% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 20.0,
+          "estDollar": 35.0,
+          "isEstimate": true,
+          "display": "~$35",
+          "ruleText": "20% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1036-265-2",
+      "name": "Humana Gold Plus Giveback H1036-265 (HMO)",
+      "carrier": "HUMANA MEDICAL PLAN, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-265-2?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 11.0,
+          "estDollar": 28.1,
+          "isEstimate": true,
+          "display": "~$28",
+          "ruleText": "11% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 11.0,
+          "estDollar": 23.03,
+          "isEstimate": true,
+          "display": "~$23",
+          "ruleText": "11% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 11.0,
+          "estDollar": 51.23,
+          "isEstimate": true,
+          "display": "~$51",
+          "ruleText": "11% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 11.0,
+          "estDollar": 72.37,
+          "isEstimate": true,
+          "display": "~$72",
+          "ruleText": "11% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 11.0,
+          "estDollar": 19.25,
+          "isEstimate": true,
+          "display": "~$19",
+          "ruleText": "11% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1036-074-0",
+      "name": "Humana Gold Plus H1036-074 (HMO)",
+      "carrier": "HUMANA MEDICAL PLAN, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1036-074-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 5.0,
+          "estDollar": 12.77,
+          "isEstimate": true,
+          "display": "~$13",
+          "ruleText": "5% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": true,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 5.0,
+          "estDollar": 10.47,
+          "isEstimate": true,
+          "display": "~$10",
+          "ruleText": "5% (T3)"
+        },
+        "xarelto": {
+          "covered": false
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 5.0,
+          "estDollar": 23.29,
+          "isEstimate": true,
+          "display": "~$23",
+          "ruleText": "5% (T3)"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 5.0,
+          "estDollar": 32.9,
+          "isEstimate": true,
+          "display": "~$33",
+          "ruleText": "5% (T3)"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "coins",
+          "pct": 5.0,
+          "estDollar": 8.75,
+          "isEstimate": true,
+          "display": "~$9",
+          "ruleText": "5% (T3)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H5594-019-0",
+      "name": "Optimum Gold Plan (HMO)",
+      "carrier": "OPTIMUM HEALTHCARE, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H5594-019-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        },
+        "anoro": {
+          "covered": false
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 47.0,
+          "estDollar": 47.0,
+          "display": "$47"
+        }
+      },
+      "counties": [
+        "34239"
+      ]
+    },
+    {
+      "id": "H2962-047-0",
+      "name": "Premier by Ultimate (HMO)",
+      "carrier": "ULTIMATE HEALTH PLANS, INC.",
+      "subtype": "HMO",
+      "premium": 0.0,
+      "deductible": 0.0,
+      "dedExemptTiers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H2962-047-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": false,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "stiolto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "bevespi": {
+          "covered": false
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": false,
+          "costType": "copay",
+          "copay": 25.0,
+          "estDollar": 25.0,
+          "display": "$25"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1032-198-0",
+      "name": "Wellcare Giveback (HMO-POS)",
+      "carrier": "Sunshine State Health Plan, Inc.",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-198-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 61.3,
+          "isEstimate": true,
+          "display": "~$61",
+          "ruleText": "24% (T2)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 50.24,
+          "isEstimate": true,
+          "display": "~$50",
+          "ruleText": "24% (T2)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 144.0,
+          "isEstimate": true,
+          "display": "~$144",
+          "ruleText": "24% (T2)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 104.62,
+          "isEstimate": true,
+          "display": "~$105",
+          "ruleText": "24% (T2)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 157.9,
+          "isEstimate": true,
+          "display": "~$158",
+          "ruleText": "24% (T2)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 114.25,
+          "isEstimate": true,
+          "display": "~$114",
+          "ruleText": "24% (T2)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 24.0,
+          "estDollar": 42.0,
+          "isEstimate": true,
+          "display": "~$42",
+          "ruleText": "24% (T2)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1032-199-0",
+      "name": "Wellcare Simple (HMO-POS)",
+      "carrier": "Sunshine State Health Plan, Inc.",
+      "subtype": "HMO-POS",
+      "premium": 0.0,
+      "deductible": 700.0,
+      "dedExemptTiers": [
+        1,
+        6
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1032-199-0?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T2)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T2)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T2)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T2)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T2)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T2)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 2,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T2)"
+        }
+      },
+      "counties": [
+        "34209",
+        "34239"
+      ]
+    },
+    {
+      "id": "H1290-044-3",
+      "name": "DEVOTED PREMIUM 044 FL (HMO)",
+      "carrier": "DEVOTED HEALTH PLAN OF FLORIDA, INC.",
+      "subtype": "HMO",
+      "premium": 7.3,
+      "deductible": 650.0,
+      "dedExemptTiers": [
+        1,
+        2
+      ],
+      "medicareUrl": "https://www.medicare.gov/plan-compare/#/plan-details/2027-H1290-044-3?year=2027&lang=en",
+      "drugs": {
+        "eliquis": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 63.86,
+          "isEstimate": true,
+          "display": "~$64",
+          "ruleText": "25% (T3)"
+        },
+        "jardiance": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 52.33,
+          "isEstimate": true,
+          "display": "~$52",
+          "ruleText": "25% (T3)"
+        },
+        "xarelto": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 150.0,
+          "isEstimate": true,
+          "display": "~$150",
+          "ruleText": "25% (T3)"
+        },
+        "stiolto": {
+          "covered": false
+        },
+        "bevespi": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 108.98,
+          "isEstimate": true,
+          "display": "~$109",
+          "ruleText": "25% (T3)"
+        },
+        "breztri": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 164.48,
+          "isEstimate": true,
+          "display": "~$164",
+          "ruleText": "25% (T3)"
+        },
+        "anoro": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 119.01,
+          "isEstimate": true,
+          "display": "~$119",
+          "ruleText": "25% (T3)"
+        },
+        "trelegy": {
+          "covered": true,
+          "tier": 3,
+          "pa": false,
+          "st": false,
+          "ql": true,
+          "dedApplies": true,
+          "costType": "coins",
+          "pct": 25.0,
+          "estDollar": 43.75,
+          "isEstimate": true,
+          "display": "~$44",
+          "ruleText": "25% (T3)"
+        }
+      },
+      "counties": [
+        "34209"
+      ]
+    }
+  ],
+  "preferredPharmacies": [
+    {
+      "carrier": "Cigna / HealthSpring",
+      "cvs": true,
+      "publix": true,
+      "walgreens": true,
+      "walmart": true,
+      "mailOrder": "Express Scripts",
+      "allInNetwork": false
+    },
+    {
+      "carrier": "Florida Blue",
+      "cvs": false,
+      "publix": false,
+      "walgreens": false,
+      "walmart": false,
+      "mailOrder": "Amazon Pharmacy",
+      "allInNetwork": true
+    },
+    {
+      "carrier": "Humana",
+      "cvs": false,
+      "publix": true,
+      "walgreens": false,
+      "walmart": true,
+      "mailOrder": "CenterWell Pharmacy",
+      "allInNetwork": false
+    },
+    {
+      "carrier": "Aetna / SilverScript",
+      "cvs": false,
+      "publix": false,
+      "walgreens": false,
+      "walmart": false,
+      "mailOrder": "CVS Caremark",
+      "allInNetwork": true
+    },
+    {
+      "carrier": "UnitedHealthcare / AARP",
+      "cvs": false,
+      "publix": true,
+      "walgreens": true,
+      "walmart": true,
+      "mailOrder": "Optum Rx",
+      "allInNetwork": false
+    },
+    {
+      "carrier": "Wellcare",
+      "cvs": true,
+      "publix": true,
+      "walgreens": true,
+      "walmart": false,
+      "mailOrder": "Express Scripts",
+      "allInNetwork": false
+    }
+  ]
+}
