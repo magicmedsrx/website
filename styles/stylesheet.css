@@ -6,19 +6,23 @@
 
 :root {
 	--sand: #efdecd;
-	--sand-light: #f8f1e9;
-	--sand-dark: #e2cbb4;
+	--sand-light: #f1e3d4;
+	--sand-card: #d9bca0;
+	--sand-card-hover: #d0b091;
+	--sand-dark: #c7a382;
 	--teal: #428589;
-	--teal-deep: #00676b;
-	--teal-darker: #004f52;
-	--teal-soft: #e4f1f2;
+	--teal-deep: #005b5f;
+	--teal-darker: #004346;
+	--teal-soft: #d2e7e8;
 	--sky: #94cffb;
-	--sky-soft: #e8f5fe;
+	--sky-soft: #d6ecfc;
 	--white: #ffffff;
-	--ink: #1b2829;
-	--ink-muted: #4b5c5e;
-	--border: rgba(66, 133, 137, 0.22);
-	--border-strong: rgba(0, 103, 107, 0.35);
+	--surface-card: var(--sand-card);
+	--surface-sub: var(--sand-light);
+	--ink: #141f20;
+	--ink-muted: #2d3d3f;
+	--border: rgba(0, 67, 70, 0.28);
+	--border-strong: rgba(0, 67, 70, 0.45);
 	--amber-bg: #fff6e5;
 	--amber-border: #e6a83a;
 	--amber-text: #7c4d03;
@@ -223,7 +227,7 @@ nav#navContainer {
 }
 
 .card {
-	background: var(--white);
+	background: var(--surface-card);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-lg);
 	padding: 1.75rem 2rem;
@@ -232,7 +236,7 @@ nav#navContainer {
 }
 
 .card-sand {
-	background: var(--sand-light);
+	background: var(--surface-sub);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-lg);
 	padding: 1.75rem 2rem;
@@ -362,8 +366,8 @@ nav#navContainer {
 	grid-template-columns: 280px 1fr;
 	gap: 2.25rem;
 	align-items: center;
-	background: var(--white);
-	border: 1px solid var(--border);
+	background: var(--surface-card);
+	border: 1px solid var(--border-strong);
 	border-radius: var(--radius-lg);
 	padding: 2.25rem;
 	box-shadow: var(--shadow-md);
@@ -415,7 +419,7 @@ nav#navContainer {
 }
 
 .feature-card {
-	background: var(--white);
+	background: var(--surface-card);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-md);
 	padding: 1.35rem 1.4rem;
@@ -424,13 +428,14 @@ nav#navContainer {
 	flex-direction: column;
 	justify-content: space-between;
 	gap: 0.6rem;
-	transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+	transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
 }
 
 .feature-card:hover {
 	transform: translateY(-3px);
 	box-shadow: var(--shadow-md);
-	border-color: var(--teal);
+	border-color: var(--teal-deep);
+	background: var(--sand-card-hover);
 }
 
 .feature-card h3 {
@@ -538,7 +543,7 @@ nav#navContainer {
 .login-shell {
 	max-width: 440px;
 	margin: 3.5rem auto;
-	background: var(--white);
+	background: var(--surface-card);
 	border: 1px solid var(--border-strong);
 	border-radius: var(--radius-lg);
 	padding: 2.25rem 2rem;
@@ -656,7 +661,7 @@ nav#navContainer {
 }
 
 .inst-tab {
-	background: var(--white);
+	background: var(--surface-card);
 	color: var(--teal-darker);
 	border: 1.5px solid var(--border-strong);
 	border-radius: 999px;
@@ -668,7 +673,7 @@ nav#navContainer {
 }
 
 .inst-tab:hover {
-	background: var(--teal-soft);
+	background: var(--sand-dark);
 }
 
 .inst-tab.active {
@@ -766,7 +771,7 @@ nav#navContainer {
 
 /* All-Medications Directory Grid (Fast visual scan + Ctrl+F friendly) */
 .letter-section {
-	background: var(--white);
+	background: var(--surface-card);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-md);
 	padding: 1.1rem 1.35rem;
@@ -780,7 +785,7 @@ nav#navContainer {
 	color: var(--teal-darker);
 	margin: 0 0 0.75rem 0;
 	padding-bottom: 0.35rem;
-	border-bottom: 2px solid var(--teal-soft);
+	border-bottom: 2px solid var(--border);
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
@@ -796,7 +801,7 @@ nav#navContainer {
 	border: 1px solid var(--border);
 	border-radius: var(--radius-sm);
 	padding: 0.6rem 0.8rem;
-	background: var(--sand-light);
+	background: var(--surface-sub);
 	display: flex;
 	flex-direction: column;
 	gap: 0.32rem;
@@ -804,8 +809,8 @@ nav#navContainer {
 }
 
 .med-row:hover {
-	border-color: var(--teal);
-	background: var(--white);
+	border-color: var(--teal-deep);
+	background: #fbf5ee;
 }
 
 .med-row.removed {
@@ -867,7 +872,7 @@ nav#navContainer {
 
 /* Manufacturer Program Cards */
 .program-card {
-	background: var(--white);
+	background: var(--surface-card);
 	border: 1px solid var(--border);
 	border-radius: var(--radius-md);
 	padding: 1.4rem 1.6rem;
@@ -968,7 +973,7 @@ details.program-details pre {
 	overflow-x: auto;
 	border: 1px solid var(--border);
 	border-radius: var(--radius-md);
-	background: var(--white);
+	background: var(--surface-sub);
 	margin: 1rem 0;
 }
 
@@ -1047,7 +1052,8 @@ table.data-table tbody tr:hover {
 }
 
 .modal-dialog {
-	background: var(--white);
+	background: var(--surface-card);
+	border: 1.5px solid var(--border-strong);
 	border-radius: var(--radius-lg);
 	max-width: 780px;
 	width: 100%;
