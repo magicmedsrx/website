@@ -116,13 +116,6 @@ function mkNavBar() {
 		{ href: prefix + 'va.html', match: ['va'], text: 'VA' },
 		{ href: prefix + 'uniteus.html', match: ['uniteus'], text: 'Unite Us' },
 		{ href: prefix + 'goodrx.html', match: ['goodrx'], text: 'GoodRx & Cost Plus' },
-		{
-			href: 'https://youtu.be/fY1GZmP2tQY',
-			text: 'Training Video',
-			target: '_blank',
-			scoped_to: 'institution',
-			cls: 'nav-training',
-		},
 	];
 
 	const inner = document.createElement('div');
