@@ -604,13 +604,6 @@
           "group": null,
           "url": "https://www.abbvie.com/content/dam/abbvie-com2/pdfs/pap/eye-care-application.pdf",
           "diseaseStates": []
-        },
-        {
-          "name": "$ Has individual application",
-          "covered": true,
-          "group": null,
-          "url": null,
-          "diseaseStates": []
         }
       ]
     },
@@ -3597,13 +3590,6 @@
           ]
         },
         {
-          "name": "(restricted to currently enrolled",
-          "covered": true,
-          "group": null,
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "Strattera\u00ae (atomoxetine) capsules",
           "covered": false,
           "group": null,
@@ -3720,37 +3706,37 @@
           ]
         },
         {
-          "name": "DIFICID\u00ae (fidaxomicin) tablets",
-          "covered": true,
-          "group": null,
-          "url": "https://www.merckhelps.com/DIFICID%20Tablets",
-          "diseaseStates": [
-            "Infectious Disease"
-          ]
-        },
-        {
           "name": "DIFICID\u00ae (fidaxomicin) for oral suspension 40 mg/mL",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.merckhelps.com/DIFICID%20Suspension",
+          "url": null,
           "diseaseStates": [
             "Infectious Disease"
           ]
         },
         {
-          "name": "EMEND\u00ae (aprepitant) for Oral Suspension 125 mg",
-          "covered": true,
+          "name": "DIFICID\u00ae (fidaxomicin) tablets",
+          "covered": false,
           "group": null,
-          "url": "https://www.merckhelps.com/EMEND%20ORAL%20SUSPENSION",
+          "url": null,
+          "diseaseStates": [
+            "Infectious Disease"
+          ]
+        },
+        {
+          "name": "EMEND\u00ae (aprepitant) 80 mg, 125 mg capsules",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
-          "name": "EMEND\u00ae (aprepitant) 80 mg, 125 mg capsules",
-          "covered": true,
+          "name": "EMEND\u00ae (aprepitant) for Oral Suspension 125 mg",
+          "covered": false,
           "group": null,
-          "url": "https://www.merckhelps.com/EMEND%20CAPSULES",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -3772,6 +3758,12 @@
           "diseaseStates": [
             "Infectious Disease"
           ]
+        },
+        {
+          "name": "IDVYNSO\u2122 (doravirine and islatravir) tablets",
+          "covered": true,
+          "url": "https://www.merckhelps.com/IDVYNSO",
+          "disease": "HIV / Infectious Disease"
         },
         {
           "name": "ISENTRESS\u00ae (raltegravir) 400 mg film-coated and 25 mg and 100 mg chewable Tablets",
@@ -3828,13 +3820,25 @@
           ]
         },
         {
-          "name": "LAGEVRIO\u2122 (molnupiravir) 200 mg capsules [available for urgent request]",
+          "name": "KEYTRUDA\u00ae QLEX (pembrolizumab) subcutaneous",
           "covered": true,
+          "url": "https://www.merckhelps.com/KEYTRUDA%20QLEX",
+          "disease": "Oncology"
+        },
+        {
+          "name": "LAGEVRIO\u2122 (molnupiravir) 200 mg capsules [available for urgent request]",
+          "covered": false,
           "group": null,
-          "url": "https://www.merckhelps.com/LAGEVRIO",
+          "url": null,
           "diseaseStates": [
             "Infectious Disease"
           ]
+        },
+        {
+          "name": "LIPFENDRA\u00ae (enlicitide) 20 mg Tablets",
+          "covered": true,
+          "url": "https://www.merckhelps.com/LIPFENDRA",
+          "disease": "Dyslipidemia / Cholesterol"
         },
         {
           "name": "M-M-R\u00ae (Measles, Mumps, and Rubella Virus Vaccine Live)",
@@ -3897,9 +3901,9 @@
         },
         {
           "name": "RECARBRIO\u2122 (imipenem, cilastatin, and relebactam) for injection, for intravenous use",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.merckhelps.com/RECARBRIO",
+          "url": null,
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -4007,13 +4011,6 @@
           "diseaseStates": [
             "Oncology"
           ]
-        },
-        {
-          "name": "Blue links for individual",
-          "covered": true,
-          "group": null,
-          "url": "https://www.merckhelps.com/VPAP/VPAP_Enrollment_Form_US-NON-10270_English.pdf",
-          "diseaseStates": []
         }
       ]
     },
@@ -4352,13 +4349,6 @@
           "diseaseStates": [
             "Inhalers"
           ]
-        },
-        {
-          "name": "*FPL threshold 500%",
-          "covered": true,
-          "group": null,
-          "url": null,
-          "diseaseStates": []
         }
       ]
     },
@@ -5792,13 +5782,6 @@
           "diseaseStates": [
             "Auto-Immune"
           ]
-        },
-        {
-          "name": "Copay card: https://www.racopay.com/hcp/login",
-          "covered": true,
-          "group": null,
-          "url": "https://www.racopay.com/hcp/login",
-          "diseaseStates": []
         },
         {
           "name": "Activase (alteplase)",
