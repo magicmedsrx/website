@@ -709,13 +709,11 @@ function updateFplCalc() {
 
 	let extraNote = '';
 	if (ins === 'medicare' && pct <= 150) {
-		extraNote = `<div class="callout callout-amber"><strong>≤150% FPL Medicare Alert:</strong> Patient may qualify for <strong>Medicare Extra Help (LIS)</strong>. Programs like BMS (Eliquis), BI Cares (Jardiance), Novartis, and Novo Nordisk require proof of LIS denial before PAP approval.</div>`;
+		extraNote = `<div class="callout callout-amber"><strong>≤150% FPL Medicare Alert:</strong> Patient may qualify for <strong>Medicare Extra Help (LIS)</strong>. Programs like BMS (Eliquis), J&amp;J (Xarelto), Novartis, and Novo Nordisk require proof of LIS denial before PAP approval. <em>(Note: BI Cares closed new Medicare Part D/MA-PD enrollments eff. Oct 15, 2026.)</em></div>`;
 	} else if (ins === 'medicare') {
-		extraNote = `<div class="callout callout-amber"><strong>Medicare OOP Reminders:</strong> Eliquis (BMSPAF) requires <strong>3% annual OOP Rx spend</strong> (${fmtMoney(
+		extraNote = `<div class="callout callout-amber"><strong>2026/2027 Medicare PAP Reminders:</strong> <strong>Eliquis (BMSPAF)</strong> still requires <strong>3% annual OOP Rx spend</strong> (${fmtMoney(
 			inc * 0.03
-		)}/yr at this income); Xarelto (J&amp;J) requires <strong>4% annual OOP Rx spend</strong> (${fmtMoney(
-			inc * 0.04
-		)}/yr).</div>`;
+		)}/yr at this income). <strong>Xarelto (J&amp;J)</strong> removed its 4% OOP spend rule in 2026 (LIS denial if ≤150% FPL). <strong>BI Cares (Jardiance/Stiolto/Spiriva)</strong> closed new Medicare enrollments eff. Oct 15, 2026 (existing Medicare enrollees may renew for 2027 only).</div>`;
 	}
 
 	out.innerHTML = `

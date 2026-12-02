@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "programs": [
     {
       "id": "aadi",
@@ -15,7 +15,9 @@
       "insurance": "Uninsured or Medicare",
       "medicareOopRule": null,
       "flags": [],
-      "contacts": [],
+      "contacts": [
+        "Phone: 1-855-223-4482 (1-855-AADIHUB) \u00b7 Fax: 1-866-329-2234"
+      ],
       "notes": [
         "US resident <400% FPL Uninsured/Medicare",
         "\u2022 Income information MAY be required (US federal tax return, social security income statement, recent pay stub)",
@@ -23,9 +25,12 @@
       ],
       "applicationLinks": [
         {
-          "label": "AADI Application / Portal",
-          "url": "https://aadiassist.com/",
-          "auditStatus": 200
+          "label": "AadiAssist PAP Enrollment Form (Direct Official PDF)",
+          "url": "https://www.aadiassist.com/Content/patient-assistance-program-(pap)-enrollment-form.pdf"
+        },
+        {
+          "label": "AadiAssist Portal (Kaken / Aadi Bioscience)",
+          "url": "https://www.aadiassist.com/services"
         }
       ],
       "reEnrollment": "",
@@ -87,14 +92,14 @@
       "medications": [
         {
           "name": "Acuvail (ketorolac tromethamine) ophthalmic solution&",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
         },
         {
           "name": "AeroChamber Plus Flow-Vu**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -142,7 +147,7 @@
         },
         {
           "name": "Bystolic (nebivolol) tablets**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -151,7 +156,7 @@
         },
         {
           "name": "Canasa (mesalamine) suppository**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -160,14 +165,14 @@
         },
         {
           "name": "Carafate (sucralfate) oral suspension**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
         },
         {
           "name": "Combigan (brimonidine tartrate/timolol maleate) ophthalmic solution&",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -206,7 +211,7 @@
         },
         {
           "name": "Delzicol (mesalamine DR) capsules**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -252,7 +257,7 @@
         },
         {
           "name": "Estrace (estradiol) cream**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -268,7 +273,7 @@
         },
         {
           "name": "Gelnique (oxybutynin chloride 10%) gel**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -283,8 +288,8 @@
           ]
         },
         {
-          "name": "HUMIRA (adalimumab)$",
-          "covered": true,
+          "name": "HUMIRA\u00ae (adalimumab) [Closed to new enrollments & renewals eff. Jul 1, 2026]",
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -302,10 +307,19 @@
         },
         {
           "name": "Infed (iron dextran) injection**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
+        },
+        {
+          "name": "JUVMO\u2122 (tavapadon)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.abbvie.com/patients/patient-support/patient-assistance/available-programs.html",
+          "diseaseStates": [
+            "Neurology"
+          ]
         },
         {
           "name": "KALETRA (lopinavir/ritonavir)**",
@@ -317,8 +331,17 @@
           ]
         },
         {
-          "name": "Lexapro (escitalopram)**",
+          "name": "KELLER FUNNEL\u00ae 2",
           "covered": true,
+          "group": null,
+          "url": "https://www.abbvie.com/patients/patient-support/patient-assistance/available-programs.html",
+          "diseaseStates": [
+            "Surgery / Aesthetics"
+          ]
+        },
+        {
+          "name": "Lexapro (escitalopram)**",
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -327,7 +350,7 @@
         },
         {
           "name": "Liletta (levonorgestrel) intrauterine contraceptive^",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -341,7 +364,7 @@
         },
         {
           "name": "Lo Lestrin fe^",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -354,7 +377,7 @@
           "diseaseStates": []
         },
         {
-          "name": "Lupron Depot-Ped (leuprolide acetate for depot suspension)$",
+          "name": "Lupron Depot (leuprolide acetate for depot suspension)$",
           "covered": true,
           "group": null,
           "url": "https://www.abbvie.com/content/dam/abbvie-com2/pdfs/pap/lupron-application.pdf",
@@ -363,7 +386,7 @@
           ]
         },
         {
-          "name": "Lupron Depot (leuprolide acetate for depot suspension)$",
+          "name": "Lupron Depot-Ped (leuprolide acetate for depot suspension)$",
           "covered": true,
           "group": null,
           "url": "https://www.abbvie.com/content/dam/abbvie-com2/pdfs/pap/lupron-application.pdf",
@@ -383,7 +406,7 @@
         },
         {
           "name": "Monurol (Fosfomycin tromethamine) oral granules**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -392,7 +415,7 @@
         },
         {
           "name": "Namenda and Namenda XR (memantine)**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -443,14 +466,14 @@
         },
         {
           "name": "Pred Forte (prednisolone acetate) ophthalmic suspension**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
         },
         {
           "name": "Pylera (bismuth Subcitrate potassium, metronidazole, and tetracycline) capsules**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -468,7 +491,7 @@
         },
         {
           "name": "Rapaflo (silodosin) capsules**",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
@@ -486,6 +509,15 @@
           "group": null,
           "url": "https://www.abbvie.com/content/dam/abbvie-com2/pdfs/pap/eye-care-application.pdf",
           "diseaseStates": []
+        },
+        {
+          "name": "REVOLVE\u2122 System (Advanced Adipose System)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.abbvie.com/patients/patient-support/patient-assistance/available-programs.html",
+          "diseaseStates": [
+            "Surgery / Aesthetics"
+          ]
         },
         {
           "name": "RINVOQ (upadacitinib)$",
@@ -635,6 +667,15 @@
       "refillProcess": "",
       "medications": [
         {
+          "name": "DAYBUE\u2122 / DAYBUE STIX\u2122 (trofinetide)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.acadiaconnect.com/daybue/caregivers/about",
+          "diseaseStates": [
+            "Neurology"
+          ]
+        },
+        {
           "name": "NUPLAZID (pimavanserin)",
           "covered": true,
           "group": null,
@@ -642,13 +683,6 @@
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
-        },
-        {
-          "name": "provider have portion to complete)",
-          "covered": true,
-          "group": null,
-          "url": null,
-          "diseaseStates": []
         }
       ]
     },
@@ -666,16 +700,21 @@
       "insurance": "Uninsured or Underinsured (>20% OOP)",
       "medicareOopRule": null,
       "flags": [],
-      "contacts": [],
+      "contacts": [
+        "Phone: 1-855-690-0340 \u00b7 Fax: 1-855-915-3005"
+      ],
       "notes": [
         "underinsured",
         "\u2022 Underinsured is deemed as paying >20% out of pocket for medication"
       ],
       "applicationLinks": [
         {
-          "label": "ADC Application / Portal",
-          "url": "https://www.advancingpatientsupport.com/#how-to-enroll",
-          "auditStatus": 200
+          "label": "ADVANCING Patient Support Enrollment Form (04/2026 PDF)",
+          "url": "https://www.zynlontahcp.com/wp-content/uploads/2026/04/ADVANCING-Patient-Support-Program-Enrollment-Form.pdf"
+        },
+        {
+          "label": "ADVANCING Patient Support HCP Portal",
+          "url": "https://www.advancingpatientsupport.com/hcp/"
         }
       ],
       "reEnrollment": "",
@@ -734,7 +773,7 @@
         },
         {
           "name": "AMJEVITA (adalimumab-atto)",
-          "covered": true,
+          "covered": false,
           "group": "A",
           "url": null,
           "diseaseStates": [
@@ -752,9 +791,9 @@
         },
         {
           "name": "AVSOLA (infliximab-axxq)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -770,9 +809,9 @@
         },
         {
           "name": "Corlanor (ivabradine)",
-          "covered": true,
+          "covered": false,
           "group": "A",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-Prescription-Corlanor-EN.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -788,7 +827,7 @@
         },
         {
           "name": "Epogen (epoetin alfa)",
-          "covered": true,
+          "covered": false,
           "group": "B",
           "url": null,
           "diseaseStates": [
@@ -822,9 +861,9 @@
         },
         {
           "name": "KANJINTI (trastuzumab-anns)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -849,27 +888,27 @@
         },
         {
           "name": "MVASI (bevacizumab-awwb)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "Neulasta (pegfilgrastim)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "NEUPOGEN (filgrastim)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -917,11 +956,20 @@
         },
         {
           "name": "RIABNI (rituximab-arrx)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
+          ]
+        },
+        {
+          "name": "TAVNEOS\u00ae (avacopan)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.amgensafetynetfoundation.com/how-to-apply.html",
+          "diseaseStates": [
+            "Immunology / Rheumatology"
           ]
         },
         {
@@ -942,9 +990,9 @@
         },
         {
           "name": "XGEVA (denosumab)",
-          "covered": true,
+          "covered": false,
           "group": "B",
-          "url": "https://www.amgensafetynetfoundation.com/assets/pdf/AMGEN-SNF-Application-PhysAdmin-Editable.pdf",
+          "url": null,
           "diseaseStates": []
         }
       ]
@@ -992,9 +1040,9 @@
       "medications": [
         {
           "name": "BiDil (isosorbide dintitrate/hydralazine)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -1003,93 +1051,93 @@
           "name": "Danziten (nilotinib)",
           "covered": true,
           "group": null,
-          "url": "https://danziten.azuritysolutions.com/wp-content/uploads/sites/17/2024/12/PP-DAN-US-0076_Danziten_Patient_Assistance_Form.pdf",
+          "url": "https://danziten.azuritysolutions.com/hcp/forms-resources/",
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "Edarbi (azilsartan medoxomil)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
         },
         {
           "name": "Edarbyclor (azilsartan medoxomil/chlorthalidone)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
         },
         {
           "name": "Eprontia (topiramate) oral solution",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://eprontia.azuritysolutions.com/wp-content/uploads/sites/5/2024/06/EPRONTIA_Patient_Enrollment_Form.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
           "name": "Horizant (gabapentin encarbil)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
           "name": "Katerzia (amlodipine) oral suspension",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://katerzia.azuritysolutions.com/wp-content/uploads/sites/7/2024/06/Katerzia_Patient_Enrollment_Form_2024.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
         },
         {
           "name": "Konvomep (omeprazole) oral suspension",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://konvomep.com/",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "Myhibbin (mycophenolate) oral suspension",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://myhibbin.com/",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "Nymalize (nimodipine oral solution)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
         },
         {
           "name": "Qbrelis (lisinopril) oral solution",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://qbrelis.azuritysolutions.com/wp-content/uploads/sites/9/2024/06/Qbrelis_Patient_Enrollment_Form_2024.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
         },
         {
           "name": "Sotylize (sotalol oral solution)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://azurity.com/wp-content/uploads/2021/12/PA-Program-Application-2021.pdf",
+          "url": null,
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -1098,32 +1146,32 @@
           "name": "Triptodur (triptorelin)",
           "covered": true,
           "group": null,
-          "url": "https://triptodur.azuritysolutions.com/wp-content/uploads/sites/10/2025/02/PP-TRIP-US-1061_Triptodur_Patient_Enrollment_Form.pdf",
+          "url": "https://triptodur.azuritysolutions.com/hcp/forms-resources/",
           "diseaseStates": []
         },
         {
           "name": "Vivimusta (bendamustine) injection",
           "covered": true,
           "group": null,
-          "url": "https://vivimusta.azuritysolutions.com/wp-content/uploads/sites/14/2024/05/PP-VIV-US-0112_VIVIMUSTA_Connect-_Patient_Assistance_Form.pdf",
+          "url": "https://vivimusta.azuritysolutions.com/hcp/forms-resources/",
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "Xatmep (methotrexate) oral solution",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://xatmep.azuritysolutions.com/wp-content/uploads/sites/11/2024/06/XATMEP_Patient_Enrollment_Form.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
         },
         {
           "name": "Zonisade (zonisamide) oral suspension",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://zonisade.azuritysolutions.com/wp-content/uploads/sites/12/2024/06/ZONISADE_Patient_Enrollment_Form_2023.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -1163,11 +1211,65 @@
       "refillProcess": "",
       "medications": [
         {
+          "name": "CRESEMBA\u00ae (isavuconazonium sulfate)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.astellaspharmasupportsolutions.com/patient/cresemba",
+          "diseaseStates": [
+            "Infectious Disease"
+          ]
+        },
+        {
+          "name": "IZERVAY\u2122 (avacincaptad pegol)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.izervayecp.com/access-support/",
+          "diseaseStates": [
+            "Ophthalmology"
+          ]
+        },
+        {
           "name": "Myrbetriq (mirabegron extended release tablets)",
           "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
+        },
+        {
+          "name": "PADCEV\u00ae (enfortumab vedotin-ejfv)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.astellaspharmasupportsolutions.com/patient/padcev",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "VEOZAH\u2122 (fezolinetant)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.veozahsupportsolutions.com/patient-support",
+          "diseaseStates": [
+            "Women's Health"
+          ]
+        },
+        {
+          "name": "VYLOY\u2122 (zolbetuximab-clzb)",
+          "covered": true,
+          "group": null,
+          "url": "https://vyloysupportsolutions.com/patient-support",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "XOSPATA\u00ae (gilteritinib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.astellaspharmasupportsolutions.com/patient/xospata",
+          "diseaseStates": [
+            "Oncology"
+          ]
         },
         {
           "name": "Xtandi (enzalutamide)",
@@ -1253,18 +1355,18 @@
         },
         {
           "name": "BYDUREON (exenatide extended release)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
         },
         {
           "name": "BYETTA (exenatide)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
@@ -1280,11 +1382,20 @@
         },
         {
           "name": "DALIRESP (roflumilast)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Inhalers"
+          ]
+        },
+        {
+          "name": "ETCAMAH\u00ae (camizestrant)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.azandmeapp.com/included-medications",
+          "diseaseStates": [
+            "Oncology"
           ]
         },
         {
@@ -1298,15 +1409,6 @@
           ]
         },
         {
-          "name": "FASENRA prefilled syringe (benralizumab)",
-          "covered": true,
-          "group": null,
-          "url": "https://azusacs01.my.salesforce.com/sfc/p/#6g000006uIcn/a/6g000000Z4kY/pBJEx0rKoIzP64.lygbgh6DXh1ceuBRQMe1_moEcPs4",
-          "diseaseStates": [
-            "Inhalers"
-          ]
-        },
-        {
           "name": "FASENRA pen (benralizumab)",
           "covered": true,
           "group": null,
@@ -1316,10 +1418,19 @@
           ]
         },
         {
-          "name": "FASLODEX (fulvestrant)",
+          "name": "FASENRA prefilled syringe (benralizumab)",
           "covered": true,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": "https://azusacs01.my.salesforce.com/sfc/p/#6g000006uIcn/a/6g000000Z4kY/pBJEx0rKoIzP64.lygbgh6DXh1ceuBRQMe1_moEcPs4",
+          "diseaseStates": [
+            "Inhalers"
+          ]
+        },
+        {
+          "name": "FASLODEX (fulvestrant)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -1344,16 +1455,16 @@
         },
         {
           "name": "IRESSA (gefitinib)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "KOMBIGLYZE ER (saxagliptin/metformin ER)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
@@ -1369,9 +1480,9 @@
         },
         {
           "name": "LUMOXITI (moxetumomab pasudotox-tdffk)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -1387,27 +1498,27 @@
         },
         {
           "name": "ONGLYZA (saxagliptin)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
         },
         {
           "name": "PULMICORT FLEXHALER (budesonide)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Inhalers"
           ]
         },
         {
           "name": "QTERN (dapagliflozin/saxagliptin)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1421,18 +1532,18 @@
         },
         {
           "name": "SYMBICORT (budesonide/formoterol)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Inhalers"
           ]
         },
         {
           "name": "SYMLIN (pramlintide)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.azandmeapp.com/",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
@@ -1469,6 +1580,15 @@
           "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
+          ]
+        },
+        {
+          "name": "ZEGFROVY\u00ae (sunvozertinib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.azandmeapp.com/included-medications",
+          "diseaseStates": [
+            "Oncology"
           ]
         }
       ]
@@ -1567,31 +1687,24 @@
       "refillProcess": "1. Press 1 for patient\n2. Press 4 for refill\n3. Enter DOB as MM/DD/YYYY\n-Press 1 to confirm DOB\n4. Enter last 4 digits of social security number\n-Press 1 to confirm social security number\n5. Press 1 for enter prescription number\n6. Enter prescription number\n-Press 1 to confirm prescription number",
       "medications": [
         {
-          "name": "group",
-          "covered": true,
-          "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "ACANYA\u00ae (clindamycin phosphate and benzoyl peroxide) Gel, 1.2% or 2.5%, for",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "ALDARA Cream 5%",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "ANCOBON (flucytosine) capsules",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1612,23 +1725,23 @@
         },
         {
           "name": "ATOPICLAIR Nonsteroidal Cream 100 g Tube",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "BENZAMYCIN GEL",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "BIAFINE",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1639,17 +1752,26 @@
           "diseaseStates": []
         },
         {
-          "name": "CARAC (fluorouracil cream)",
+          "name": "CABTREO\u00ae (clindamycin/adapalene/benzoyl peroxide) topical gel",
           "covered": true,
+          "group": null,
+          "url": "https://www.bauschhealthpap.com/eligible-medications/",
+          "diseaseStates": [
+            "Dermatology"
+          ]
+        },
+        {
+          "name": "CARAC (fluorouracil cream)",
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "CLINDAGEL (clindamycin phosphate gel)",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1670,10 +1792,19 @@
         },
         {
           "name": "DEMSER (metyrosine) Capsules",
-          "covered": true,
+          "covered": false,
           "group": "3",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
+        },
+        {
+          "name": "DIAZEPAM Rectal Gel (2.5 mg, 10 mg, 20 mg)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.bauschhealthpap.com/eligible-medications/",
+          "diseaseStates": [
+            "Neurology"
+          ]
         },
         {
           "name": "DUOBRII (halobetasol propionate and tazarotene 0.01%/0.45%)",
@@ -1684,18 +1815,18 @@
         },
         {
           "name": "EFUDEX (fluorouracil) Topical Cream",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "ELIDEL (pimecrolimus) Cream, 1% for Topical Use",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1706,17 +1837,17 @@
           "diseaseStates": []
         },
         {
-          "name": "LOCOID LIPOCREAM",
-          "covered": true,
+          "name": "LOCOID (hydrocortisone butyrate) Lotion",
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
-          "name": "LOCOID (hydrocortisone butyrate) Lotion",
-          "covered": true,
+          "name": "LOCOID LIPOCREAM",
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1728,23 +1859,16 @@
         },
         {
           "name": "MEPHYTON (phytonadione) Vitamin K1 Tablets",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "MOVIPREP (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "chloride, sodium ascorbate, and ascorbic acid for oral solution)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1756,23 +1880,16 @@
         },
         {
           "name": "ONEXTON (clindamycin phosphate and benzoyl peroxide) Gel, 1.2% or 3.75% for",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "PLENVU\u00ae (PEG 3350, sodium ascorbate, sodium sulfate, ascorbic acid, sodium",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "chloride, and potassium chloride), Powder for oral solution",
-          "covered": true,
-          "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1784,30 +1901,30 @@
         },
         {
           "name": "RENOVA (tretinoin cream) 0.02% for Topical Use, Pump",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "RETIN-A CREAM 45 gm 0.025% or 0.05% or 0.1%",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "RETIN-A GEL 45 gm 0.01% or 0.025%",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "RETIN-A MICRO (tretinoin) Gel Microsphere for Topical Use 0.06% or 0.08%",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1819,16 +1936,9 @@
         },
         {
           "name": "SOLODYN (minocycline HCI) Extended Release Tablets for Oral Use 55 mg or 80 mg",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "or 105 mg",
-          "covered": true,
-          "group": null,
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1847,23 +1957,23 @@
         },
         {
           "name": "TASMAR (tolcapone) Tablets",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "TETRIX CREAM",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "TRULANCE (plecanatide) 3 mg Tablets",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -1872,6 +1982,15 @@
           "group": "1",
           "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
           "diseaseStates": []
+        },
+        {
+          "name": "WELLBUTRIN XL\u00ae (bupropion HCl ER) 150 mg, 300 mg",
+          "covered": true,
+          "group": null,
+          "url": "https://www.bauschhealthpap.com/eligible-medications/",
+          "diseaseStates": [
+            "Psychiatry / CNS"
+          ]
         },
         {
           "name": "XIFAXAN (rifaximin) Tablets, for Oral Use, 550 mg",
@@ -1888,24 +2007,24 @@
           "diseaseStates": []
         },
         {
-          "name": "ZIRGAN (ganciclovir ophthalmic gel)",
-          "covered": true,
+          "name": "ZIANA (clindamycin phosphate 1.2% and tretinoin 0.025%) Gel 60 g tube",
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
-          "name": "ZIANA (clindamycin phosphate 1.2% and tretinoin 0.025%) Gel 60 g tube",
-          "covered": true,
+          "name": "ZIRGAN (ganciclovir ophthalmic gel)",
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "ZYCLARA (imiquimod) cream 3.75%, for Topical Use 7.5 g Pump Box of 28 Packets",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.bauschhealthpap.com/siteassets/pdf/docs/bhc-bhpap-application-all-other-patients.pdf",
+          "url": null,
           "diseaseStates": []
         }
       ]
@@ -1995,6 +2114,15 @@
           "diseaseStates": []
         },
         {
+          "name": "HYRNUO\u00ae (sevabertinib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.patientassistance.bayer.us/sites/patientassistance_bayer_us/files/paf-111-us-0217-2025-buspaf-informational-flashcard.pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "Jivi (antihemophilic factor recombinant)",
           "covered": true,
           "group": null,
@@ -2032,6 +2160,15 @@
           "diseaseStates": []
         },
         {
+          "name": "LYNKUET\u00ae (elinzanetant)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.patientassistance.bayer.us/en/about/bayer-products",
+          "diseaseStates": [
+            "Women's Health"
+          ]
+        },
+        {
           "name": "Menostar (estradiol transdermal system)",
           "covered": true,
           "group": null,
@@ -2062,10 +2199,10 @@
           ]
         },
         {
-          "name": "Nubeqa (darolutamide)",
-          "covered": false,
+          "name": "NUBEQA\u00ae (darolutamide)",
+          "covered": true,
           "group": null,
-          "url": null,
+          "url": "https://www.patientassistance.bayer.us/en/about/bayer-products",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2076,16 +2213,6 @@
           "group": null,
           "url": null,
           "diseaseStates": []
-        },
-        {
-          "name": "tablets)",
-          "covered": false,
-          "group": null,
-          "url": null,
-          "diseaseStates": [
-            "Auto-Immune",
-            "Diabetes & Insulin"
-          ]
         },
         {
           "name": "Skyla (levonorgestrel-releasing intrauterine system)",
@@ -2101,6 +2228,16 @@
           "url": "https://www.patientassistance.bayer.us/sites/patientassistance_bayer_us/files/PAF-111-US-0132%20PAF%20Enrollment.pdf",
           "diseaseStates": [
             "Oncology"
+          ]
+        },
+        {
+          "name": "tablets)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Auto-Immune",
+            "Diabetes & Insulin"
           ]
         },
         {
@@ -2130,12 +2267,13 @@
       "incomeDocRequired": "No",
       "delivery": "Home",
       "fplPercents": [
+        200,
         250
       ],
       "fixedIncome": null,
       "fplNote": null,
-      "insurance": "Uninsured or Medicare (<150% FPL needs LIS denial)",
-      "medicareOopRule": null,
+      "insurance": "Uninsured only for new BI primary-care enrollments (eff. Oct 15, 2026); existing Medicare enrollees as of 10/15/26 may re-enroll for 2027 only",
+      "medicareOopRule": "EFF. OCT 15, 2026: No new Medicare Part D or MA-PD enrollments accepted for BI primary-care drugs (Jardiance, Stiolto, Spiriva, Combivent, Glyxambi, Synjardy, Tradjenta, Trijardy XR). Existing Medicare enrollees as of 10/15/26 may re-enroll for 2027 only. Split FPL: \u2264200% for Combivent/Spiriva/Stiolto Respimat; \u2264250% for others.",
       "flags": [
         "No auto-refills",
         "Wet signature required (no e-sign)"
@@ -2149,38 +2287,25 @@
       ],
       "applicationLinks": [
         {
-          "label": "Boehringer Ingelheim Application / Portal",
-          "url": "https://www.boehringer-ingelheim.us/our-responsibility/patient-assistance-program",
-          "auditStatus": 403
+          "label": "BI Cares Online HCP Portal (RxLightning)",
+          "url": "https://boehringercares.rxlightning.com"
         },
         {
-          "label": "\u2022 Medicare patients <150% FPL will be denied until proof of Medic",
-          "url": "https://secure.ssa.gov/i1020/Ee001View.action",
-          "auditStatus": 200
+          "label": "Boehringer Ingelheim PAP Portal",
+          "url": "https://www.boehringer-ingelheim.com/us/our-responsibility/patient-assistance-program"
         },
         {
-          "label": "Program Application / Portal",
-          "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
-          "auditStatus": 403
+          "label": "Eligibility Guide (09/2026 PDF)",
+          "url": "https://www.boehringer-ingelheim.com/sites/default/files/2026-09/patient-assistance-eligibility.pdf"
+        },
+        {
+          "label": "Program Updates (09/2026 PDF)",
+          "url": "https://www.boehringer-ingelheim.com/sites/default/files/2026-09/pap-important-updates.pdf"
         }
       ],
       "reEnrollment": "\u2022 Re-enrollment forms are sent out after October 15th to the patient\u2019s home",
       "refillProcess": "1. Press 2\n2. Enter prescription number followed by the # key\n3. Press 1 to confirm prescription number",
       "medications": [
-        {
-          "name": "Medication",
-          "covered": true,
-          "group": null,
-          "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "group",
-          "covered": true,
-          "group": null,
-          "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
-          "diseaseStates": []
-        },
         {
           "name": "Aptivus (tipranavir)",
           "covered": false,
@@ -2214,7 +2339,7 @@
           ]
         },
         {
-          "name": "GILTORIF (afatinib)",
+          "name": "GILOTRIF (afatinib)",
           "covered": true,
           "group": "2",
           "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
@@ -2223,7 +2348,7 @@
           ]
         },
         {
-          "name": "Glyxambi (empaglizoin/metformin)",
+          "name": "Glyxambi (empagliflozin/linagliptin)",
           "covered": true,
           "group": "2",
           "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
@@ -2266,9 +2391,9 @@
         },
         {
           "name": "OFEV (nintedanib)",
-          "covered": true,
+          "covered": false,
           "group": "2",
-          "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -2302,9 +2427,9 @@
         },
         {
           "name": "Striverdi Respimat (olodaterol)",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://www.boehringer-ingelheim.com/us/pdf/boehringer-cares-patient-assistance-program-application-englishpdf",
+          "url": null,
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2348,7 +2473,7 @@
       "fixedIncome": null,
       "fplNote": null,
       "insurance": "Uninsured or Medicare (3% annual OOP Rx spend required)",
-      "medicareOopRule": "3% annual OOP prescription spend required for ALL Medicare beneficiaries (including A&B only as of 2026); LIS denial required if \u226565 & <150% FPL",
+      "medicareOopRule": "2027 RULE: 3% annual OOP Rx spend still required for ALL Medicare beneficiaries (even with $2,400 Part D cap); LIS denial required if <150% FPL; Medicaid denial required if Medicaid-eligible. Tiered income caps: 300% FPL (Eliquis/Cobenfy/Orencia), $75k (Nulojix), $103,740 (Zeposia), $150k (Oncology/Camzyos/Sotyktu).",
       "flags": [],
       "contacts": [
         "Contact info-Phone: 1-800-736-0003 Fax: 1-800-736-1611 Fax 2: 833-967-1666",
@@ -2392,7 +2517,7 @@
           "url": "https://www.bmspaf.org/static/media/Zeposia_Application_9.30.26.a4d253570d4938b7d4a9.pdf"
         }
       ],
-      "reEnrollment": "\u2022 Beginning in November, a new application will be mailed to the patient and the provider office will be faxed that it\nis time to re-enroll patient\n\u2022 Re-enrollment application is the same as initial application\n\u2022 Medicare part D patients will need to spend 3% out of pocket on prescriptions each calendar year",
+      "reEnrollment": "\u2022 BMSPAF is NOT mailing automatic renewal applications for 2027 \u2014 download directly from bmspaf.org or call 1-800-736-0003.\n\u2022 Medicare beneficiaries must document \u22653% annual household income in same-calendar-year OOP prescription spending each year.",
       "refillProcess": "",
       "medications": [
         {
@@ -2511,6 +2636,15 @@
           ]
         },
         {
+          "name": "OPDIVO QVANTIG\u2122 (nivolumab and hyaluronidase-nvhy) SC injection",
+          "covered": true,
+          "group": null,
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "OPDIVO\u00ae (nivolumab)",
           "covered": true,
           "group": null,
@@ -2610,6 +2744,15 @@
           ]
         },
         {
+          "name": "ZENBEXUS\u2122 (iberdomide)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.bmspaf.org/static/media/BMS_Access_Support_Enrollment_Form_2026_Updated.631b879ccbfe292b5a96.pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "ZEPOSIA\u00ae (ozanimod)",
           "covered": true,
           "group": null,
@@ -2651,14 +2794,16 @@
       ],
       "applicationLinks": [
         {
-          "label": "GSK (GlaxoSmithKline) Application / Portal",
-          "url": "https://www.gskforyou.com/",
-          "auditStatus": 200
+          "label": "GSK Prescription Medicine PAP (Direct Portal \u2014 21 covered medications)",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/"
         },
         {
-          "label": "Program Application / Portal",
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
-          "auditStatus": 200
+          "label": "GSK Vaccines PAP (Direct Portal \u2014 4 vaccines)",
+          "url": "https://gskpaf.org/gsk/vaccines-patient-assistance/"
+        },
+        {
+          "label": "GSK For You Programs Overview",
+          "url": "https://gskforyou.com/programs/patient-assistance-program"
         }
       ],
       "reEnrollment": "\u2022 Company will send out re-enrollment forms to patient\u2019s home 2 months prior to enrollment period end date\n\u2022 Patients with Medicare Part D need to re-apply to the GSK Patient Assistance Program each calendar year after they\nhave spent at least $600 on prescription medicines through their Medicare Part D Prescription Drug Plan.\no Fax or mail your completed enrollment form and documents to the GSK Patient Assistance Program. Faxed\nprescriptions are only valid if faxed directly from a physician's office. Applicant's name and date of birth\nmust be on each faxed page.\no If you are eligible for continued assistance through the GSK Patient Assistance Program, your first refill will\nautomatically be sent to the address provided on the application.",
@@ -2666,9 +2811,9 @@
       "medications": [
         {
           "name": "ADVAIR (diskus or HFA) (Fluticasone/salmeterol)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": null,
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2677,16 +2822,25 @@
           "name": "ANORO ELLIPTA (Umeclidinium/vilanterol)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
+          ]
+        },
+        {
+          "name": "AREXVY (Respiratory Syncytial Virus Vaccine, Adjuvanted)",
+          "covered": true,
+          "group": null,
+          "url": "https://gskpaf.org/gsk/vaccines-patient-assistance/",
+          "diseaseStates": [
+            "Infectious Disease / Vaccines"
           ]
         },
         {
           "name": "ARNUITY ELLIPTA (Fluticasone)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2701,10 +2855,10 @@
           ]
         },
         {
-          "name": "BLENREP (Belantamab)",
-          "covered": false,
+          "name": "BLENREP (belantamab mafodotin)",
+          "covered": true,
           "group": null,
-          "url": null,
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Oncology"
           ]
@@ -2713,14 +2867,14 @@
           "name": "BLUJEPA (gepotidacin)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": []
         },
         {
           "name": "BOOSTRIX (Tdap vaccine)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-Vaccine-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -2729,7 +2883,7 @@
           "name": "BREO ELLIPTA (Fluticasone/vilanterol)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2738,9 +2892,18 @@
           "name": "ENGERIX-B (Hepatitis B vaccine)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-Vaccine-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
+          ]
+        },
+        {
+          "name": "EXDENSUR (depemokimab)",
+          "covered": true,
+          "group": null,
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
+          "diseaseStates": [
+            "Respiratory / Asthma / COPD"
           ]
         },
         {
@@ -2750,6 +2913,15 @@
           "url": null,
           "diseaseStates": [
             "Inhalers"
+          ]
+        },
+        {
+          "name": "HIBSAGO (bepirovirsen)",
+          "covered": true,
+          "group": null,
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
+          "diseaseStates": [
+            "Infectious Disease"
           ]
         },
         {
@@ -2765,7 +2937,7 @@
           "name": "INCRUSE ELLIPTA (Umeclidinium)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2783,7 +2955,7 @@
           "name": "LAMICTAL (Lamotrigine chewable or orally disintegrating tablets)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -2792,7 +2964,7 @@
           "name": "LAMICTAL ODT (Lamotrigine",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -2801,7 +2973,7 @@
           "name": "LAMICTAL XR (Lamotrigine ER or",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -2810,7 +2982,7 @@
           "name": "MALARONE (Atovaquone and proguanil )",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -2819,7 +2991,7 @@
           "name": "MEPRON (Atovaquone suspension)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -2834,7 +3006,7 @@
           ]
         },
         {
-          "name": "OJAARA (momelotinib)",
+          "name": "OJJAARA (momelotinib)",
           "covered": true,
           "group": null,
           "url": "https://www.togetherwithgskoncology.com/content/dam/cf-pharma/togetherwithgskoncology/master/pdf/ojjaara-enrollment-form-patient-reimbursement-support-program.pdf",
@@ -2846,7 +3018,7 @@
           "name": "RELENZA (Zanamivir inhalation powder)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -2855,7 +3027,7 @@
           "name": "SEREVENT (diskus) (Salmeterol)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2864,7 +3036,7 @@
           "name": "SHINGRIX (Zoster vaccine)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-Vaccine-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -2873,7 +3045,7 @@
           "name": "TRELEGY ELLIPTA (fluticasone furoate, umeclidinium, vilanterol)",
           "covered": true,
           "group": null,
-          "url": "https://www.gskforyou.com/content/dam/cf-pharma/gskforyou/master/pdf/GSK-PAP-English.pdf",
+          "url": "https://gskpaf.org/gsk/prescription-medicine-patient-assistance/",
           "diseaseStates": [
             "Inhalers"
           ]
@@ -2897,13 +3069,12 @@
       "delivery": "Home (Pharmacy card for Xarelto)",
       "fplPercents": [
         300,
-        400,
-        600
+        400
       ],
       "fixedIncome": null,
       "fplNote": null,
-      "insurance": "Uninsured or Medicare (4% annual OOP Rx spend required)",
-      "medicareOopRule": "4% annual OOP prescription spend required for Medicare Part D / Rx coverage patients",
+      "insurance": "Uninsured or inadequate commercial/government Rx coverage (4% Medicare OOP rule removed in 2026; LIS denial required if \u2264150% FPL)",
+      "medicareOopRule": "2026 UPDATE: J&J removed the 4% annual Medicare OOP spend requirement across all 2026 guides. Medicare patients \u2264150% FPL must document LIS/Extra Help non-eligibility. FPL limits: \u2264300% (Other/Oncology/PH) or \u2264400% (Immunology). Strict Assistance Diversion Program (AFP) exclusion.",
       "flags": [
         "Pharmacy card (BIN/ID/Group) for Xarelto"
       ],
@@ -2912,21 +3083,39 @@
         "Pharmacy info \u2013 Wegman\u2019s Pharmacy 866-889-5560"
       ],
       "notes": [
-        "Medicare",
-        "a. If patient elects not to have soft income check (Will NOT affect credit score) performed, must provide the",
-        "i. Copy of most recent 1040 or 1040-SR federal tax return",
-        "b. Patients with Medicare Part D or prescription coverage will need to spend 4% out of pocket on",
-        "c. Must read on application for uninsured where the medications will be shipped. All injections sent to",
-        "i. Medications requiring a prescription will provide patient a card that will serve as their prescription"
+        "2026 Update: 4% Medicare Part D OOP spend requirement has been REMOVED from J&J Patient Assistance Program guides.",
+        "FPL cutoffs: \u2264300% FPL (General/Oncology/PH \u2014 $47,880 HH1 for 2027) and \u2264400% FPL (Immunology: Simponi, Simponi Aria, Tremfya, Imaavy, Icotyde).",
+        "Soft credit check used for income verification (does not affect credit score); if declined, submit most recent 1040/1040-SR.",
+        "Strict Assistance Diversion Program (AFP) exclusion \u2014 commercial plans must verify no AFP mandate.",
+        "Xarelto & retail Rx meds issue a pharmacy card (BIN/ID/Group); injections ship to provider office."
       ],
       "applicationLinks": [
         {
-          "label": "Johnson & Johnson Application / Portal",
-          "url": "https://www.janssencarepathportal.com/patient-assistance",
-          "auditStatus": 200
+          "label": "J&J Patient Assistance Portal (jjpatientassistance.com)",
+          "url": "https://www.jjpatientassistance.com/"
+        },
+        {
+          "label": "General Enrollment Form (07/26 PDF \u2014 Xarelto & Retail)",
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_English.pdf"
+        },
+        {
+          "label": "Oncology Enrollment Form (08/26 PDF)",
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_ONC_English.pdf"
+        },
+        {
+          "label": "Other & Oncology Quick Reference Guide (08/26 PDF)",
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Other_Medications.pdf"
+        },
+        {
+          "label": "Immunology Quick Reference Guide (03/26 PDF)",
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_Immunology_Medications_English.pdf"
+        },
+        {
+          "label": "Pulmonary Hypertension QRG (10/26 PDF)",
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Quick_Reference_Guide_PH_Medications.pdf"
         }
       ],
-      "reEnrollment": "\u2022 All patients up for renewal will receive an application approximately one month prior to enrollment end date,\nwhich include pre-filled patient and provider information\no Renewal application is otherwise identical to initial application\n\u2022 Medicare part D patients will need to spend 4% out of pocket on prescriptions each calendar year",
+      "reEnrollment": "\u2022 Patients up for renewal receive a pre-filled application ~1 month before term end.\n\u2022 2026 Update: 4% Medicare OOP spend requirement no longer applies.",
       "refillProcess": "",
       "medications": [
         {
@@ -2946,7 +3135,16 @@
           ]
         },
         {
-          "name": "DARZALEX\u00ae (daratumumab) Injection for intravenous infusion",
+          "name": "CAPLYTA\u00ae (lumateperone) capsules",
+          "covered": true,
+          "group": null,
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_English.pdf",
+          "diseaseStates": [
+            "Psychiatry / CNS"
+          ]
+        },
+        {
+          "name": "DARZALEX FASPRO\u00ae (daratumumab and hyaluronidase-fihj) Injection for subcutaneous use",
           "covered": true,
           "group": null,
           "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_ONC_English.pdf",
@@ -2955,7 +3153,7 @@
           ]
         },
         {
-          "name": "DARZALEX FASPRO\u00ae (daratumumab and hyaluronidase-fihj) Injection for subcutaneous use",
+          "name": "DARZALEX\u00ae (daratumumab) Injection for intravenous infusion",
           "covered": true,
           "group": null,
           "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_ONC_English.pdf",
@@ -3053,7 +3251,7 @@
           ]
         },
         {
-          "name": "INVOKAMET\u00ae* (canagliflozin/metformin HCI) Tablets",
+          "name": "INVOKAMET\u00ae XR* (canagliflozin/metformin HCI) Extended-release Tablets",
           "covered": true,
           "group": null,
           "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_English.pdf",
@@ -3062,7 +3260,7 @@
           ]
         },
         {
-          "name": "INVOKAMET\u00ae XR* (canagliflozin/metformin HCI) Extended-release Tablets",
+          "name": "INVOKAMET\u00ae* (canagliflozin/metformin HCI) Tablets",
           "covered": true,
           "group": null,
           "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_English.pdf",
@@ -3076,6 +3274,15 @@
           "group": null,
           "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_English.pdf",
           "diseaseStates": []
+        },
+        {
+          "name": "LAZCLUZE\u00ae (lazertinib) tablets (in combination with RYBREVANT)",
+          "covered": true,
+          "group": null,
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_ONC_English.pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
         },
         {
           "name": "OPSUMIT\u00ae* (macitentan) Tablets",
@@ -3139,6 +3346,15 @@
           ]
         },
         {
+          "name": "RYBREVANT FASPRO\u2122 (amivantamab and hyaluronidase-lpuj) SC injection",
+          "covered": true,
+          "group": null,
+          "url": "https://asset.jnjwithme.com/document/JnJ_Patient_Assistance_Enrollment_Form_ONC_English.pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "RYBREVANT\u00ae (amivantamab-vmjw) Injection, for intravenous use",
           "covered": true,
           "group": null,
@@ -3148,19 +3364,19 @@
           ]
         },
         {
-          "name": "SIMPONI\u00ae (golimumab) Injection",
+          "name": "SIMPONI ARIA\u00ae* (golimumab) Intravenous Infusion",
           "covered": true,
           "group": null,
-          "url": "https://asset.jnjwithme.com/document/simponi-prescription-enrollment-form.pdf?v=27",
+          "url": "https://asset.jnjwithme.com/document/janssen-iv-benefit-investigation-form.pdf?v=16",
           "diseaseStates": [
             "Auto-Immune"
           ]
         },
         {
-          "name": "SIMPONI ARIA\u00ae* (golimumab) Intravenous Infusion",
+          "name": "SIMPONI\u00ae (golimumab) Injection",
           "covered": true,
           "group": null,
-          "url": "https://asset.jnjwithme.com/document/janssen-iv-benefit-investigation-form.pdf?v=16",
+          "url": "https://asset.jnjwithme.com/document/simponi-prescription-enrollment-form.pdf?v=27",
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -3310,26 +3526,25 @@
       ],
       "applicationLinks": [
         {
-          "label": "Lilly Cares Application / Portal",
-          "url": "https://www.lillycares.com/lilly-cares-application",
-          "auditStatus": 403
+          "label": "Lilly Cares Application (12/2025 PDF)",
+          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf"
         },
         {
-          "label": "Program Application / Portal",
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "auditStatus": 200
+          "label": "Lilly Cares Eligibility Checklist (PDF)",
+          "url": "https://www.lillycares.com/assets/pdf/toapplycheckEligibility.pdf"
+        },
+        {
+          "label": "Lilly Cares Insurance Verification Form (PDF)",
+          "url": "https://www.lillycares.com/assets/pdf/insuranceverification.pdf"
+        },
+        {
+          "label": "Lilly Cares Online Portal",
+          "url": "https://www.lillycares.com/how-to-apply"
         }
       ],
       "reEnrollment": "\u2022 Letter will be sent to patient only notifying them that it is time to renew 2.5-3 months before enrollment end date\n\u2022 Application is the same as initial enrollment application\n\u2022 Medicare patients can start re-enrollment November 2nd for the following calendar year",
       "refillProcess": "",
       "medications": [
-        {
-          "name": "education",
-          "covered": true,
-          "group": null,
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "diseaseStates": []
-        },
         {
           "name": "Alimta\u00ae (pemetrexed for injection)",
           "covered": false,
@@ -3438,13 +3653,6 @@
           ]
         },
         {
-          "name": "lispro injectable suspension)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "Humalog\u00ae Mix75/25\u2122 (insulin lispro protamine and insulin",
           "covered": true,
           "group": null,
@@ -3463,13 +3671,6 @@
           ]
         },
         {
-          "name": "Information Cartridge",
-          "covered": true,
-          "group": "3",
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "Humulin\u00ae 70/30 (human insulin isophane suspension and",
           "covered": true,
           "group": null,
@@ -3477,13 +3678,6 @@
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
-        },
-        {
-          "name": "human insulin injection)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
-          "diseaseStates": []
         },
         {
           "name": "Humulin\u00ae N (isophane insulin human suspension)",
@@ -3545,7 +3739,7 @@
           ]
         },
         {
-          "name": "Omvoh\u2122 (mirikizumab-mrkz) infusion",
+          "name": "Omvoh\u00ae (mirikizumab-mrkz) infusion & SC injection",
           "covered": true,
           "group": null,
           "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
@@ -3572,7 +3766,7 @@
           ]
         },
         {
-          "name": "Retevmo\u2122 (selpercatinib) capsules",
+          "name": "Retevmo\u2122 (selpercatinib) tablets",
           "covered": true,
           "group": null,
           "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
@@ -3581,7 +3775,7 @@
           ]
         },
         {
-          "name": "Reyvow\u00ae (lasmiditan) tablets C-V",
+          "name": "Reyvow\u00ae (lasmiditan) tablets C-V [Closed to new patients \u2014 re-enrollments only]",
           "covered": true,
           "group": null,
           "url": "https://www.lillycares.com/assets/pdf/lilly_cares_application.pdf",
@@ -4025,8 +4219,8 @@
       ],
       "fixedIncome": null,
       "fplNote": null,
-      "insurance": "Uninsured or Medicare ($500/yr Part D OOP)",
-      "medicareOopRule": null,
+      "insurance": "CLOSED to new enrollees & Medicare Part D patients (existing uninsured re-enrollments only)",
+      "medicareOopRule": "PROGRAM CLOSED TO NEW ENROLLEES & MEDICARE PART D PATIENTS. Regeneron MyPRALUENT PAP is limited strictly to eligible re-enrollments for existing uninsured patients.",
       "flags": [],
       "contacts": [
         "Contact info-Phone:1-844-772-5836 Fax: 1-844-855-7278"
@@ -4041,34 +4235,26 @@
       ],
       "applicationLinks": [
         {
-          "label": "MyPraluent Application / Portal",
-          "url": "https://www.praluent.com/starting-and-paying-for-praluent-rx/",
-          "auditStatus": 401
+          "label": "Praluent Access & Support (praluent.com)",
+          "url": "https://www.praluent.com/s/starting-and-paying-for-praluent-rx"
         },
         {
-          "label": "Commercially insured patients copay card",
-          "url": "http://praluentpatientsupport.iassist.com/",
-          "auditStatus": 200
+          "label": "Re-Enrollment Portal (iAssist)",
+          "url": "https://praluentpatientsupport.iassist.com/"
         },
         {
-          "label": "o Can apply online",
-          "url": "https://praluentpatientsupport.iassist.com/",
-          "auditStatus": 200
-        },
-        {
-          "label": "Program Application / Portal",
-          "url": "https://www.praluent.com/resource/1701892366000/Praluent_pdfs/PAPEnrollmentForm.pdf",
-          "auditStatus": 200
+          "label": "Re-Enrollment Form (PDF)",
+          "url": "https://www.praluent.com/resource/1742227906000/Praluent_pdfs/PAPEnrollmentForm.pdf"
         }
       ],
       "reEnrollment": "\u2022 Re-enrollment process is completion of a new original application\no Company does NOT send a renewal application to patients\n\u2022 Approval through December 31st for Medicare beneficiaries, 365 days for uninsured patients",
       "refillProcess": "",
       "medications": [
         {
-          "name": "Praluent (alirocumab)",
+          "name": "Praluent\u00ae (alirocumab) [Closed to new enrollees & Medicare \u2014 existing uninsured re-enrollments only]",
           "covered": true,
           "group": null,
-          "url": "https://www.praluent.com/resource/1701892366000/Praluent_pdfs/PAPEnrollmentForm.pdf",
+          "url": "https://www.praluent.com/resource/1742227906000/Praluent_pdfs/PAPEnrollmentForm.pdf",
           "diseaseStates": [
             "Cardiovascular"
           ]
@@ -4357,7 +4543,7 @@
       "name": "Nestle Health Science",
       "programTitle": "Nestle Health Science Patient assistance program",
       "incomeDocRequired": "Yes",
-      "delivery": "Office",
+      "delivery": "Home (direct shipment to patient)",
       "fplPercents": [
         400
       ],
@@ -4376,14 +4562,20 @@
       ],
       "applicationLinks": [
         {
-          "label": "Nestle Health Science Application / Portal",
-          "url": "https://www.nestlehealthscience.us/patient-assistance-program",
-          "auditStatus": 403
+          "label": "Nestle PAP Portal (Zenpep / Viokace)",
+          "url": "https://www.nestlehealthscience.us/patient-assistance-program"
         },
         {
-          "label": "Program Application / Portal",
-          "url": "https://www.nestlehealthscience.us/patient-assistance-program/application-form",
-          "auditStatus": 403
+          "label": "Zenpep / Viokace Application (04/2026 PDF)",
+          "url": "https://www.nestlehealthscience.us/sites/g/files/lpfasj861/files/2026-04/Nestle-Health-Science-Patient-Assistance-Program-Application-NPS-PM-USA-0077.pdf"
+        },
+        {
+          "label": "VOWST Voyage PAP Enrollment Portal",
+          "url": "https://www.vowsthcp.com/patient-enrollment-support"
+        },
+        {
+          "label": "VOWST Voyage Enrollment Form (01/2026 PDF)",
+          "url": "https://www.vowsthcp.com/sites/g/files/lpfasj1271/files/2026-01/VOWST-Voyage-Enrollment-Form-ELECTRONIC-VOW-PM-USA-0034.pdf"
         }
       ],
       "reEnrollment": "\u2022 Will need to reapply about 30 days from your application expiration date; company will send a reminder letter in\nthe mail when it is time to reapply\n\u2022 Medicare patients will need to reapply after open enrollment annually",
@@ -4396,6 +4588,15 @@
           "url": "https://www.nestlehealthscience.us/patient-assistance-program/application-form",
           "diseaseStates": [
             "Auto-Immune"
+          ]
+        },
+        {
+          "name": "VOWST\u2122 (fecal microbiota spores, live-brpk) capsules [VOWST Voyage PAP]",
+          "covered": true,
+          "group": null,
+          "url": "https://www.vowsthcp.com/patient-enrollment-support",
+          "diseaseStates": [
+            "Gastroenterology / Infectious Disease"
           ]
         },
         {
@@ -4467,15 +4668,6 @@
           ]
         },
         {
-          "name": "Afinitor\u00ae (everolimus)",
-          "covered": true,
-          "group": "2",
-          "url": "https://pap.novartis.com/npaf-digital-start-form-english.pdf",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
           "name": "Afinitor Disperz\u00ae (everolimus suspension)",
           "covered": true,
           "group": "2",
@@ -4485,10 +4677,19 @@
           ]
         },
         {
+          "name": "Afinitor\u00ae (everolimus)",
+          "covered": false,
+          "group": "2",
+          "url": null,
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "Beovu\u00ae (brolucizumab-dbll) Injection",
-          "covered": true,
+          "covered": false,
           "group": "1",
-          "url": "https://pap.novartis.com/npaf-digital-start-form-english.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -4510,6 +4711,15 @@
           ]
         },
         {
+          "name": "COSENTYX\u00ae IV (secukinumab) intravenous formulation",
+          "covered": true,
+          "group": null,
+          "url": "https://pap.novartis.com/medications-list/",
+          "diseaseStates": [
+            "Immunology / Rheumatology"
+          ]
+        },
+        {
           "name": "Entresto\u2122 (sacubitril/valsartan)",
           "covered": false,
           "group": "1",
@@ -4526,12 +4736,12 @@
           "diseaseStates": []
         },
         {
-          "name": "Gilenya\u00ae (fingolimod)",
-          "covered": false,
+          "name": "GILENYA\u00ae (fingolimod) 0.25 mg pediatric strength only",
+          "covered": true,
           "group": "2",
-          "url": null,
+          "url": "https://pap.novartis.com/medications-list/",
           "diseaseStates": [
-            "Auto-Immune"
+            "Neurology"
           ]
         },
         {
@@ -4577,9 +4787,9 @@
         },
         {
           "name": "Kisqali\u00ae Femara\u00ae Co-Pack (ribociclib and letrozole) tablets",
-          "covered": true,
+          "covered": false,
           "group": "2",
-          "url": "https://pap.novartis.com/npaf-digital-start-form-english.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -4640,9 +4850,9 @@
         },
         {
           "name": "Promacta\u00ae (eltrombopag)",
-          "covered": true,
+          "covered": false,
           "group": "2",
-          "url": "https://pap.novartis.com/npaf-digital-start-form-english.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -4756,14 +4966,14 @@
       "name": "Novo Nordisk",
       "programTitle": "Novo Nordisk (With 2026 online ONLY submissions \u2013 2 days to process instead of 10)",
       "incomeDocRequired": "No",
-      "delivery": "Home",
+      "delivery": "HCP Office (or retail PAP voucher)",
       "fplPercents": [
         400
       ],
       "fixedIncome": null,
       "fplNote": null,
-      "insurance": "Uninsured or Medicare (Ozempic excluded for Medicare in 2026; <150% FPL needs LIS denial)",
-      "medicareOopRule": null,
+      "insurance": "Uninsured or Medicare Part D (Ozempic: Uninsured only & \u2264200% FPL; $1,000 Medicare OOP rule eliminated)",
+      "medicareOopRule": "2026 UPDATE: $1,000 Medicare Part D OOP spend requirement eliminated. Ozempic injection is UNINSURED ONLY & \u2264200% FPL (Medicare excluded). Uninsured patients under state Medicaid FPL must submit Medicaid denial. Ships to HCP office (auto-refill default except Ozempic).",
       "flags": [
         "2026 Online-ONLY submissions (~2 day processing)",
         "Must request Novo needles on Rx/app"
@@ -4783,14 +4993,20 @@
       ],
       "applicationLinks": [
         {
-          "label": "Novo Nordisk Application / Portal",
-          "url": "https://www.novocare.com/diabetes-overview/let-us-help/pap.html",
-          "auditStatus": 200
+          "label": "NovoCare Online Diabetes PAP Portal",
+          "url": "https://diabetespap.novocare.com/"
         },
         {
-          "label": "Program Application / Portal",
-          "url": "https://diabetespap.novocare.com/",
-          "auditStatus": 200
+          "label": "NovoCare Diabetes PAP Overview",
+          "url": "https://www.novocare.com/diabetes/help-with-costs/pap.html"
+        },
+        {
+          "label": "2026 Covered Product List (PDF)",
+          "url": "https://www.novocare.com/content/dam/novonordisk/novocare/forms/PAP_Product_List.pdf"
+        },
+        {
+          "label": "NovoCare PAP Application (PDF)",
+          "url": "https://www.novocare.com/content/dam/novonordisk/novocare/forms/PAP_Application_EN.pdf"
         }
       ],
       "reEnrollment": "\u2022 Re-enrollment can begin 30 days prior to the end of enrollment end date or after October 15th for Medicare patients\no Medicare part D patients are approved for calendar year, uninsured or Medicare part A/B are approved for\n365 days\n\u2022 Re-enrollment application is identical to original application\n\u2022 Company typically sends application for renewal by mail to patient\u2019s house",
@@ -4946,19 +5162,19 @@
       "refillProcess": "",
       "medications": [
         {
-          "name": "Abilify Maintena (aripiprazole) for extended release injectable suspension",
+          "name": "Abilify Asimtufii (aripiprazole) extended-release injectable suspension",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0013-opaf-abilify-maintena-enrollment-form-2025.pdf",
+          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0016-opaf-abilify-asimtufii-enrollment-form-2025.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
-          "name": "Abilify Asimtufii (aripiprazole) extended-release injectable suspension",
+          "name": "Abilify Maintena (aripiprazole) for extended release injectable suspension",
           "covered": true,
           "group": null,
-          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0016-opaf-abilify-asimtufii-enrollment-form-2025.pdf",
+          "url": "https://www.otsukapatientassistance.com/content/dam/otsukapatientassistance/live-assets/opaf-care-connect/paus25ebp0013-opaf-abilify-maintena-enrollment-form-2025.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -4992,6 +5208,24 @@
           "group": null,
           "url": null,
           "diseaseStates": []
+        },
+        {
+          "name": "SIMTRIYO\u2122 (centanafadine) C-III ER capsules",
+          "covered": true,
+          "group": null,
+          "url": "https://www.otsukapatientassistance.com/documents/simtriyo-enrollment-form.pdf",
+          "diseaseStates": [
+            "Psychiatry / CNS"
+          ]
+        },
+        {
+          "name": "VOYXACT\u2122 (sibeprenlimab-szsi) injection",
+          "covered": true,
+          "group": null,
+          "url": "https://www.otsukapatientassistance.com/documents/voyxact-enrollment-form.pdf",
+          "diseaseStates": [
+            "Nephrology"
+          ]
         }
       ]
     },
@@ -5046,18 +5280,20 @@
       "refillProcess": "1. Say name of medication calling about\n2. Say patient\n3. Say no for calling about enrollment status\n4. Patient will be connected to representative to request refill",
       "medications": [
         {
-          "name": "Revatio (sildenafil)",
-          "covered": true,
-          "group": "B",
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "ABRYSVO\u2122 (Respiratory Syncytial Virus Vaccine)",
           "covered": true,
           "group": null,
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
           "diseaseStates": []
+        },
+        {
+          "name": "ADCETRIS\u00ae (brentuximab vedotin)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
         },
         {
           "name": "ARTHROTEC\u00ae (diclofenac sodium/misoprostol) tablets",
@@ -5116,6 +5352,15 @@
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
           "diseaseStates": [
             "Auto-Immune"
+          ]
+        },
+        {
+          "name": "COMIRNATY\u00ae Rx (COVID-19 Vaccine)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Infectious Disease / Vaccines"
           ]
         },
         {
@@ -5218,6 +5463,15 @@
           ]
         },
         {
+          "name": "MEKTOVI\u00ae (binimetinib) tablets",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "MYLOTARG\u2122 (gemtuzumab ozogamicin) for injection",
           "covered": true,
           "group": null,
@@ -5234,7 +5488,7 @@
           "diseaseStates": []
         },
         {
-          "name": "NORPACE\u00ae (disopyramide phosphate)",
+          "name": "NORPACE\u00ae CR (disopyramide phosphate extended-release)",
           "covered": true,
           "group": null,
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
@@ -5250,14 +5504,25 @@
           "diseaseStates": []
         },
         {
-          "name": "PREMARIN\u00ae (conjugated estrogens) tablets, USP",
+          "name": "PAXLOVID\u2122 (nirmatrelvir/ritonavir)",
           "covered": true,
           "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
-          "diseaseStates": []
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Infectious Disease"
+          ]
         },
         {
-          "name": "(conjugated estrogens tablets",
+          "name": "PENBRAYA\u2122 (Meningococcal Groups A, B, C, W, Y Vaccine)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Infectious Disease / Vaccines"
+          ]
+        },
+        {
+          "name": "PREMARIN\u00ae (conjugated estrogens) tablets, USP",
           "covered": true,
           "group": null,
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
@@ -5271,13 +5536,6 @@
           "diseaseStates": []
         },
         {
-          "name": "PREMPRO\u00ae (conjugated estrogens/medroxyprogesterone acetate) tablets",
-          "covered": true,
-          "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "PREMPHASE\u00ae (conjugated estrogens plus medroxyprogesterone acetate) tablets",
           "covered": true,
           "group": null,
@@ -5285,20 +5543,20 @@
           "diseaseStates": []
         },
         {
-          "name": "PREVNAR 13\u00ae Pneumococcal 13-valent Conjugate Vaccine [Diphtheria",
-          "covered": true,
-          "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
-          "diseaseStates": [
-            "Infectious Disease"
-          ]
-        },
-        {
-          "name": "CRM197 Protein]",
+          "name": "PREMPRO\u00ae (conjugated estrogens/medroxyprogesterone acetate) tablets",
           "covered": true,
           "group": null,
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
           "diseaseStates": []
+        },
+        {
+          "name": "PREVNAR 13\u00ae Pneumococcal 13-valent Conjugate Vaccine [Diphtheria",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Infectious Disease"
+          ]
         },
         {
           "name": "PREVNAR 20\u2122 (Pneumococcal 20-valent Conjugate Vaccine)",
@@ -5311,12 +5569,19 @@
         },
         {
           "name": "RETACRIT\u00ae (epoetin alfa-epbx) injection",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
+        },
+        {
+          "name": "Revatio (sildenafil)",
+          "covered": false,
+          "group": "B",
+          "url": null,
+          "diseaseStates": []
         },
         {
           "name": "SOMAVERT\u00ae (pegvisomant) for injection",
@@ -5367,10 +5632,19 @@
           "diseaseStates": []
         },
         {
-          "name": "TRECATOR\u00ae (ethionamide) tablets",
+          "name": "TRAZIMERA\u2122 (trastuzumab-qyyp) for injection",
           "covered": true,
           "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "TRECATOR\u00ae (ethionamide) tablets",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -5416,9 +5690,9 @@
         },
         {
           "name": "VYNDAQEL\u00ae (tafamidis meglumine) capsules",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -5433,7 +5707,7 @@
           ]
         },
         {
-          "name": "XELJANZ\u00ae (tofacitinib) tablets",
+          "name": "XELJANZ\u00ae (tofacitinib) oral solution",
           "covered": false,
           "group": null,
           "url": null,
@@ -5442,7 +5716,7 @@
           ]
         },
         {
-          "name": "XELJANZ\u00ae (tofacitinib) oral solution",
+          "name": "XELJANZ\u00ae (tofacitinib) tablets",
           "covered": false,
           "group": null,
           "url": null,
@@ -5475,6 +5749,15 @@
           "url": "http://magicmedsrx.com/pdf/external/Pfizer_updated_application_03.20.23.pdf",
           "diseaseStates": [
             "Neurology & Psychiatry"
+          ]
+        },
+        {
+          "name": "ZAVZPRET\u2122 (zavegepant) nasal spray",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizerrxpathways.com/available-medications-pdf",
+          "diseaseStates": [
+            "Neurology / Migraine"
           ]
         }
       ]
@@ -5522,10 +5805,28 @@
       "refillProcess": "",
       "medications": [
         {
-          "name": "BOSULIF (bosutinib)",
+          "name": "ADCETRIS\u00ae (brentuximab vedotin)",
           "covered": true,
           "group": null,
           "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "BESPONSA (inotuzumab)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "BOSULIF (bosutinib)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -5541,6 +5842,15 @@
         },
         {
           "name": "DAURISMO (glasdegib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "ELREXFIO\u00ae (elranatamab-bcmm) [REMS]",
           "covered": true,
           "group": null,
           "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
@@ -5585,6 +5895,42 @@
           ]
         },
         {
+          "name": "MYLOTARG (gemtuzumab)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "NYVEPRIA (pegfilgrastim-apgf)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "RETACRIT (epoetin alfa-epbx)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "RUXIENCE (rituximab-pvvr)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "TALZENNA (talazoparib)",
           "covered": true,
           "group": null,
@@ -5594,10 +5940,37 @@
           ]
         },
         {
-          "name": "VIZIMPRO (dacaomitinib)",
+          "name": "TIVDAK\u00ae (tisotumab vedotin-tftv)",
           "covered": true,
           "group": null,
           "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "TRAZIMERA (trastuzumab-qyyp)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "TUKYSA\u00ae (tucatinib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "VIZIMPRO (dacaomitinib)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -5612,64 +5985,10 @@
           ]
         },
         {
-          "name": "BESPONSA (inotuzumab)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "MYLOTARG (gemtuzumab)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "NYVEPRIA (pegfilgrastim-apgf)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "RETACRIT (epoetin alfa-epbx)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "RUXIENCE (rituximab-pvvr)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "TRAZIMERA (trastuzumab-qyyp)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
           "name": "ZIRABEV (bevacizumab-bvzr)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.pfizeroncologytogether.com/hcp/enrollment",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -5775,7 +6094,7 @@
       "refillProcess": "",
       "medications": [
         {
-          "name": "Actemra (tocilizumab)1",
+          "name": "Actemra (tocilizumab)1 [Closing to new enrollees Jan 1, 2027]",
           "covered": true,
           "group": null,
           "url": "https://www.genentech-access.com/hcp/brands/actemra/find-patient-assistance.html",
@@ -5793,7 +6112,7 @@
           ]
         },
         {
-          "name": "Alcensa (alectinib)",
+          "name": "Alecensa (alectinib)",
           "covered": true,
           "group": null,
           "url": "https://www.genentech-access.com/hcp/brands/alecensa/find-patient-assistance.html",
@@ -5818,7 +6137,25 @@
           "diseaseStates": []
         },
         {
-          "name": "Cotellic (cobimetinib)",
+          "name": "CELLCEPT\u00ae (mycophenolate mofetil) [Separate Foundation Process: 888-754-7651]",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Transplant"
+          ]
+        },
+        {
+          "name": "COLUMVI\u2122 (glofitamab-gxbm)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "Cotellic (cobimetinib) [Closing to new enrollees Jan 1, 2027]",
           "covered": true,
           "group": null,
           "url": "https://www.genentech-access.com/hcp/brands/cotellic/find-patient-assistance.html",
@@ -5846,9 +6183,9 @@
         },
         {
           "name": "Esbriet (pirfenidone)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.gene.com/patients/patient-foundation",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -5863,10 +6200,17 @@
           ]
         },
         {
-          "name": "Gavreto (pralsetinib)",
-          "covered": true,
+          "name": "Fuzeon (enfuvirtide)",
+          "covered": false,
           "group": null,
-          "url": "https://www.gene.com/patients/patient-foundation",
+          "url": null,
+          "diseaseStates": []
+        },
+        {
+          "name": "Gavreto (pralsetinib)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -5908,6 +6252,15 @@
           ]
         },
         {
+          "name": "ITOVEBI\u2122 (inavolisib)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "Kadcyla (ado-trastuzumab emtansine)",
           "covered": true,
           "group": null,
@@ -5926,6 +6279,22 @@
           ]
         },
         {
+          "name": "LUNSUMIO\u2122 (mosunetuzumab-axgb)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "Nutropin (somatropin)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": []
+        },
+        {
           "name": "Ocrevus (orelizumab)",
           "covered": true,
           "group": null,
@@ -5935,8 +6304,17 @@
           ]
         },
         {
-          "name": "Pegasys (peginterferon alfa-2a)",
+          "name": "OCREVUS ZUNOVO\u2122 (ocrelizumab and hyaluronidase-ocsq)",
           "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Neurology"
+          ]
+        },
+        {
+          "name": "Pegasys (peginterferon alfa-2a)",
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -5963,6 +6341,15 @@
           ]
         },
         {
+          "name": "PiaSky\u2122 (crovalimab-akkz)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Hematology"
+          ]
+        },
+        {
           "name": "Polivy (polatuzumab vedotin-piiq)",
           "covered": true,
           "group": null,
@@ -5981,10 +6368,10 @@
           ]
         },
         {
-          "name": "Rituxan (rituximab) for rheumatoid arthritis1",
+          "name": "Rituxan (rituximab) for granulomatosis with polyangiitis (GPA), microscopic polyangiitis (MPA) or",
           "covered": true,
           "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/rituxan-ra.html",
+          "url": "https://www.genentech-access.com/hcp/brands/rituxan-gpampa-pv.html",
           "diseaseStates": [
             "Auto-Immune",
             "Oncology"
@@ -6001,21 +6388,12 @@
           ]
         },
         {
-          "name": "Rituxan (rituximab) for granulomatosis with polyangiitis (GPA), microscopic polyangiitis (MPA) or",
+          "name": "Rituxan (rituximab) for rheumatoid arthritis1",
           "covered": true,
           "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/rituxan-gpampa-pv.html",
+          "url": "https://www.genentech-access.com/hcp/brands/rituxan-ra.html",
           "diseaseStates": [
             "Auto-Immune",
-            "Oncology"
-          ]
-        },
-        {
-          "name": "pemphigus vulgaris (PV)",
-          "covered": true,
-          "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/rituxan-gpampa-pv.html",
-          "diseaseStates": [
             "Oncology"
           ]
         },
@@ -6055,6 +6433,15 @@
           ]
         },
         {
+          "name": "TECENTRIQ HYBREZA\u2122 (atezolizumab and hyaluronidase-tqjs)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
           "name": "TNKase (Tenecteplase)",
           "covered": true,
           "group": null,
@@ -6071,6 +6458,13 @@
           "diseaseStates": []
         },
         {
+          "name": "Valcyte (valganciclovir)",
+          "covered": false,
+          "group": null,
+          "url": null,
+          "diseaseStates": []
+        },
+        {
           "name": "Venclexta (venetoclax tablets)",
           "covered": true,
           "group": null,
@@ -6080,10 +6474,19 @@
           ]
         },
         {
-          "name": "Xeloda (capecitabine)",
+          "name": "WILSERDLY\u2122 (giredestrant)",
           "covered": true,
           "group": null,
-          "url": "https://www.genentech-access.com/hcp/brands/xeloda.html",
+          "url": "https://www.gene.com/patients/patient-foundation/our-participating-medicines",
+          "diseaseStates": [
+            "Oncology"
+          ]
+        },
+        {
+          "name": "Xeloda (capecitabine)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
@@ -6098,26 +6501,10 @@
           ]
         },
         {
-          "name": "Zelboraf (vemurafenib)",
+          "name": "Zelboraf (vemurafenib) [Closing to new enrollees Jan 1, 2027]",
           "covered": true,
           "group": null,
           "url": "https://www.genentech-access.com/hcp/brands/zelboraf.html",
-          "diseaseStates": [
-            "Oncology"
-          ]
-        },
-        {
-          "name": "assistance",
-          "covered": true,
-          "group": null,
-          "url": null,
-          "diseaseStates": []
-        },
-        {
-          "name": "**Additional programs for Cellcept, Evrysdi, Valcyte, Fuzeon, Nutropin available***",
-          "covered": true,
-          "group": null,
-          "url": "https://www.gene.com/patients/patient-foundation/other-support-programs",
           "diseaseStates": [
             "Oncology"
           ]
@@ -6232,9 +6619,9 @@
         },
         {
           "name": "Lovenox\u00ae (enoxaparin sodium injection)1",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
+          "url": null,
           "diseaseStates": [
             "Blood Thinners"
           ]
@@ -6283,17 +6670,10 @@
           ]
         },
         {
-          "name": "Haemophilus b Conjugate (Tetanus Toxoid Conjugate) Vaccine",
-          "covered": true,
-          "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
-          "diseaseStates": []
-        },
-        {
           "name": "Priftin\u00ae (rifapentine) Tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
+          "url": null,
           "diseaseStates": [
             "Infectious Disease"
           ]
@@ -6315,6 +6695,15 @@
           "diseaseStates": []
         },
         {
+          "name": "Synvisc\u00ae (hylan G-F 20) 3-injection series",
+          "covered": true,
+          "group": null,
+          "url": "https://www.sanofipatientconnection.com/media/pdf/Synvisc_Application.pdf",
+          "diseaseStates": [
+            "Orthopedics / Rheumatology"
+          ]
+        },
+        {
           "name": "Tenivac\u00ae (tetanus and diphtheria toxoids adsorbed",
           "covered": true,
           "group": null,
@@ -6331,7 +6720,7 @@
           "diseaseStates": []
         },
         {
-          "name": "Thryogen (thyrotropin alfa) for injection",
+          "name": "Thyrogen\u00ae (thyrotropin alfa) for injection",
           "covered": true,
           "group": null,
           "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
@@ -6345,27 +6734,6 @@
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
-        },
-        {
-          "name": "claim, denial, flow sheet(s) and drug dispensing log (with",
-          "covered": true,
-          "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "injection. Max SoloStar\u00ae is packaged as 2 pens per pack 900 units/pen; dials up to 160 units per single",
-          "covered": true,
-          "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
-          "diseaseStates": []
-        },
-        {
-          "name": "injection; Max pen dials in 2-unit increments",
-          "covered": true,
-          "group": null,
-          "url": "https://www.sanofipatientconnection.com/media/pdf/SPC_Application.pdf",
-          "diseaseStates": []
         }
       ]
     },
@@ -6470,25 +6838,25 @@
       "medications": [
         {
           "name": "Amitiza (lubiprostone)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "Carbatrol (carbamazepine extended-release) capsules",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
           "name": "Colcrys (colchicine) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -6507,9 +6875,9 @@
         },
         {
           "name": "Fosrenol (lanthanum carbonate)",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
@@ -6523,9 +6891,9 @@
         },
         {
           "name": "Kazano (alogliptin/metformin) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
@@ -6541,41 +6909,41 @@
         },
         {
           "name": "Motegrity (prucalopride) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "Mydayis (amphetamine) ER capsules",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
         },
         {
           "name": "Nesina (alogliptin) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Diabetes & Insulin"
           ]
         },
         {
           "name": "Oseni (alogliptin/pioglitazone) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "Pentasa (mesalamine) ER capsules",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
@@ -6589,9 +6957,9 @@
         },
         {
           "name": "Rozerem (ramelteon) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -6607,9 +6975,9 @@
         },
         {
           "name": "Vyvanse (lisdexamfetamine) capsules and tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://www.helpathandpap.com/api/ProductFiles/hah_application.pdf",
+          "url": null,
           "diseaseStates": [
             "Neurology & Psychiatry"
           ]
@@ -6656,17 +7024,44 @@
       "refillProcess": "",
       "medications": [
         {
-          "name": "BENDEKA (bendamustine)",
+          "name": "AJOVY\u00ae (fremanezumab-vfrm)",
           "covered": true,
           "group": null,
-          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
+          "url": "https://www.tevacares.org/medicines/",
+          "diseaseStates": [
+            "Neurology / Migraine"
+          ]
+        },
+        {
+          "name": "AUSTEDO\u00ae (deutetrabenazine)",
+          "covered": true,
+          "group": null,
+          "url": "https://www.tevacares.org/medicines/",
+          "diseaseStates": [
+            "Neurology"
+          ]
+        },
+        {
+          "name": "AUSTEDO\u00ae XR (deutetrabenazine) ER tablets",
+          "covered": true,
+          "group": null,
+          "url": "https://www.tevacares.org/medicines/",
+          "diseaseStates": [
+            "Neurology"
+          ]
+        },
+        {
+          "name": "BENDEKA (bendamustine)",
+          "covered": false,
+          "group": null,
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "Clozapine",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6675,25 +7070,25 @@
         },
         {
           "name": "Cyclosporine capsules modified",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
         },
         {
           "name": "Cyclosporine oral solution modified",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
+          "url": null,
           "diseaseStates": [
             "Auto-Immune"
           ]
         },
         {
           "name": "GABITRIL (tigabine hydrochloride) tablets",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6702,23 +7097,23 @@
         },
         {
           "name": "GALZIN (zinc acetate) capsules",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
+          "url": null,
           "diseaseStates": []
         },
         {
           "name": "GRANIX (tbo-filgrastim) injection",
-          "covered": true,
+          "covered": false,
           "group": null,
-          "url": "https://tevacares.org/globalassets/teva-cares/text-files/tevacares-form-application_02052025.pdf",
+          "url": null,
           "diseaseStates": [
             "Oncology"
           ]
         },
         {
           "name": "HERZUMA (trastuzumab-pkrb) injection",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6727,14 +7122,14 @@
         },
         {
           "name": "NUVIGIL (armodafinil) tablets [C-IV]",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": []
         },
         {
-          "name": "ProAir RespiClick (albuterol sulfate) inhalation aerosol",
-          "covered": true,
+          "name": "ProAir HFA (albuterol sulfate) inhalation aerosol",
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6742,8 +7137,8 @@
           ]
         },
         {
-          "name": "ProAir HFA (albuterol sulfate) inhalation aerosol",
-          "covered": true,
+          "name": "ProAir RespiClick (albuterol sulfate) inhalation aerosol",
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6759,7 +7154,7 @@
         },
         {
           "name": "QNASL (beclomethasone) nasal aerosol",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6768,7 +7163,7 @@
         },
         {
           "name": "QVAR RediHaler (beclomethasone dipropionate HFA) inhalation aerosol",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6777,7 +7172,7 @@
         },
         {
           "name": "SYNRIBO (omacetaxine) for injection",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6786,7 +7181,7 @@
         },
         {
           "name": "TREANDA (bedamustine) for injection",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6795,7 +7190,7 @@
         },
         {
           "name": "TRISENOX (arsenice trioxide) injection",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
@@ -6804,11 +7199,29 @@
         },
         {
           "name": "TRUXIMA (rituximab-abbs) injection",
-          "covered": true,
+          "covered": false,
           "group": null,
           "url": null,
           "diseaseStates": [
             "Auto-Immune"
+          ]
+        },
+        {
+          "name": "UZEDY\u00ae (risperidone) ER injectable suspension",
+          "covered": true,
+          "group": null,
+          "url": "https://www.tevacares.org/medicines/",
+          "diseaseStates": [
+            "Psychiatry / CNS"
+          ]
+        },
+        {
+          "name": "WELTRUZA\u00ae (olanzapine) ER injectable suspension",
+          "covered": true,
+          "group": null,
+          "url": "https://www.tevacares.org/medicines/",
+          "diseaseStates": [
+            "Psychiatry / CNS"
           ]
         }
       ]
@@ -6818,13 +7231,13 @@
       "name": "Tolmar",
       "programTitle": "Tolmar Total solutions",
       "incomeDocRequired": "Yes",
-      "delivery": "Home",
+      "delivery": "HCP Office",
       "fplPercents": [
         500
       ],
       "fixedIncome": null,
       "fplNote": null,
-      "insurance": "Uninsured or Medicare",
+      "insurance": "Uninsured / non-government insurance (Medicare/Medicaid coverage for Eligard may not qualify; Fensolvi \u2264500% FPL)",
       "medicareOopRule": null,
       "flags": [],
       "contacts": [
@@ -6835,9 +7248,16 @@
       ],
       "applicationLinks": [
         {
-          "label": "Tolmar Application / Portal",
-          "url": "https://eligardhcp.com/coverage-reimbursement",
-          "auditStatus": 200
+          "label": "Eligard Patient Services Form (07/2025 PDF)",
+          "url": "https://eligardhcp.com/wp-content/uploads/2025/07/patient-services-form.pdf"
+        },
+        {
+          "label": "Eligard HCP Resources",
+          "url": "https://eligardhcp.com/patient-care-partner-resources/"
+        },
+        {
+          "label": "Fensolvi TotalSolutions PAP Form (10/2025 PDF)",
+          "url": "https://fensolvihcp.com/wp-content/uploads/2025/10/23.3844_v1-_Fen_PAP_Form_ScriptsRx_MF-1.pdf"
         }
       ],
       "reEnrollment": "",
@@ -6847,9 +7267,18 @@
           "name": "Eligard (leuprolide)",
           "covered": true,
           "group": null,
-          "url": "https://eligardhcp.com/sites/default/files/pdfs/TTS_Pat_Serv_From_M1.pdf",
+          "url": "https://eligardhcp.com/wp-content/uploads/2025/07/patient-services-form.pdf",
           "diseaseStates": [
             "Oncology"
+          ]
+        },
+        {
+          "name": "FENSOLVI\u00ae (leuprolide acetate) injectable suspension [\u2264500% FPL]",
+          "covered": true,
+          "group": null,
+          "url": "https://fensolvihcp.com/wp-content/uploads/2025/10/23.3844_v1-_Fen_PAP_Form_ScriptsRx_MF-1.pdf",
+          "diseaseStates": [
+            "Endocrinology"
           ]
         }
       ]
@@ -6869,7 +7298,7 @@
       "medicareOopRule": null,
       "flags": [],
       "contacts": [
-        "Contact info-Phone: 1-8888-623-7092 Fax: 1-888-623-7092"
+        "Contact info \u2014 Phone: 1-844-870-7597 \u00b7 Fax: 1-888-623-7092"
       ],
       "notes": [
         "a. Requires copy of ONE of the following:",
@@ -6877,12 +7306,16 @@
       ],
       "applicationLinks": [
         {
-          "label": "Veltassa Access & Savings / Konnect (HCP)",
+          "label": "Veltassa Konnect PAP Enrollment Form (Direct Official PDF)",
+          "url": "https://www.veltassa.com/hcp/sites/g/files/brlbcj3701/files/2024-09/Veltassa%20Patient%20Assistance%20Program%20Enrollment%20Updated%20Pediatric%205.15.2024%20(2).pdf"
+        },
+        {
+          "label": "Veltassa Access & Savings (HCP)",
           "url": "https://www.veltassa.com/hcp/access-savings"
         },
         {
-          "label": "Veltassa Patient Savings & Assistance",
-          "url": "https://www.veltassa.com/patient/savings-affordability"
+          "label": "Veltassa Electronic Consent",
+          "url": "https://www.VELTASSAeconsent.com"
         }
       ],
       "reEnrollment": "",
@@ -6892,7 +7325,7 @@
           "name": "Veltassa (patiromer)",
           "covered": true,
           "group": null,
-          "url": "https://www.veltassa.com/hcp/access-savings",
+          "url": "https://www.veltassa.com/hcp/sites/g/files/brlbcj3701/files/2024-09/Veltassa%20Patient%20Assistance%20Program%20Enrollment%20Updated%20Pediatric%205.15.2024%20(2).pdf",
           "diseaseStates": [
             "Cardiovascular"
           ]
