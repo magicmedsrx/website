@@ -568,7 +568,7 @@ function renderCards() {
 			<p style="margin-top:0;color:var(--ink-muted);">${esc(cards.freeTrialCards.note)}</p>
 			<div class="feature-grid">${ftActiveHtml}</div>
 			<details class="program-details">
-				<summary>Discontinued Free Trial Cards &amp; Generic Cash Alternatives (Brilinta, Entresto, Farxiga)</summary>
+				<summary>Discontinued Free Trial Cards &amp; Generic Cash Alternatives (Xarelto, Brilinta, Entresto, Farxiga)</summary>
 				<ul style="margin:0.65rem 0 0 1.2rem;font-size:0.9rem;">${ftDiscHtml}</ul>
 			</details>
 		</div>

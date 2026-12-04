@@ -1,22 +1,30 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-04",
   "freeTrialCards": {
-    "note": "Initial 30-day free trial offers. Currently only Eliquis and Xarelto remain active.",
+    "note": "Initial 30-day free trial offers. Currently only Eliquis remains active.",
     "active": [
       {
         "name": "Eliquis\u00ae (apixaban)",
         "drugClass": "Anticoagulant (DOAC)",
         "eligibility": "Initial 30-day free trial offer (check terms on voucher for insurance eligibility)",
         "url": "https://mprsetrial.mckesson.com/6822/landingPage.html?src=NWM"
-      },
-      {
-        "name": "Xarelto\u00ae (rivaroxaban) Tablets or Oral Suspension",
-        "drugClass": "Anticoagulant (DOAC)",
-        "eligibility": "Initial 30-day free trial offer",
-        "url": "https://sservices.trialcard.com/Coupon/xareltotrialoffer"
       }
     ],
     "discontinuedOrGeneric": [
+      {
+        "name": "Xarelto\u00ae (rivaroxaban) Tablets or Oral Suspension",
+        "note": "Free trial card discontinued December 2026 (offer link now redirects to a generic microsite). Xarelto & retail Rx meds still issue a pharmacy card (BIN/ID/Group) through the J&J Patient Assistance Program; commercial patients can use the Xarelto copay card.",
+        "links": [
+          {
+            "label": "J&J Patient Assistance Portal",
+            "url": "https://www.jjpatientassistance.com/"
+          },
+          {
+            "label": "Xarelto Commercial Copay Card",
+            "url": "https://www.xarelto-us.com/xarelto-cost#commercial-insurance"
+          }
+        ]
+      },
       {
         "name": "Brilinta\u00ae (ticagrelor)",
         "note": "Generic ticagrelor available (as of 2025): GoodRx (~$32/mo at CVS) or Cost Plus Drugs (~$28.98 / 90 days).",
